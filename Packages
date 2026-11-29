@@ -1320,3 +1320,106 @@ SHA256: 0b46440502189dd0bb89bf5f8697c7517adfa3df2961d04d91c6420b8ff6ade5
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.rootful.html?v=e357fbda5500
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=cd7af4ff5b69
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=cd7af4ff5b69
+
+Package: com.h4x.threadspulse
+Name: ThreadsPulse
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Maintainer: h4x_0x30vm
+Author: h4x_0x30vm
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.33.0+2
+Installed-Size: 2396
+Homepage: https://github.com/5hux1n/ThreadsPulse
+Icon: https://apt.mjh.im/assets/com.h4x.threadspulse/icon.png
+Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.html
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json
+Filename: ./pkg/43e9f57fe09d/ThreadsPulse_1.33.0+2_arm64.deb
+Size: 804614
+MD5sum: 5c952b993d2130acefb801b357377563
+SHA1: b983991e540f5f940932bb3f38ef9b1a1c04976f
+SHA256: 43e9f57fe09d90b2aee5a5a280b1862b56fd61e296f4bccbd11d79963ddd1bd1
+
+Package: com.h4x.threadspulse.roothide
+Name: ThreadsPulse (Roothide)
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Maintainer: h4x_0x30vm
+Author: h4x_0x30vm
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.33.0+2
+Installed-Size: 2428
+Homepage: https://github.com/5hux1n/ThreadsPulse
+Icon: https://apt.mjh.im/assets/com.h4x.threadspulse.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json
+Filename: ./pkg/3de293ed5f9a/ThreadsPulse_1.33.0+2_arm64e.deb
+Size: 807404
+MD5sum: 409169519d5946682e865f496548fba4
+SHA1: b2009d5aaf2b5fdbaff39b9726f93ccd5b8031cf
+SHA256: 3de293ed5f9a06890d23e7a803cbb754b2a22befb419a2790fb3aeddd15ef728
+
+Package: com.huamidev.xhsnative
+Name: XHSNative
+Description: 为小红书提供悬浮液态玻璃底栏、顶栏、笔记与视频控件玻璃效果，支持底栏标签排序、隐藏及玻璃不透明度调节。
+Maintainer: huami1314
+Author: huami1314
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
+Architecture: iphoneos-arm
+Version: 1.5+1
+Installed-Size: 636
+Homepage: https://github.com/5hux1n/XHSNative
+Icon: https://apt.mjh.im/assets/com.huamidev.xhsnative/icon.png
+Depiction: https://apt.mjh.im/depiction/web/com.huamidev.xhsnative.html
+SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
+ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
+Filename: ./pkg/768ecd0d43a5/XHSNative-1.5+1_rootful.deb
+Size: 146004
+MD5sum: 0227349d429862880ef7279b43055e8c
+SHA1: d1f9491b336d3f69e9c5c1772f2652a458780b32
+SHA256: 768ecd0d43a5d7501035add537e53c68c89af4af1ea42531b4bc0779f7224b50
+
+Package: com.huamidev.xhsnative.roothide
+Name: XHSNative (Roothide)
+Description: 为小红书提供悬浮液态玻璃底栏、顶栏、笔记与视频控件玻璃效果，支持底栏标签排序、隐藏及玻璃不透明度调节。
+Maintainer: huami1314
+Author: huami1314
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64e
+Version: 1.5+1
+Installed-Size: 636
+Homepage: https://github.com/5hux1n/XHSNative
+Icon: https://apt.mjh.im/assets/com.huamidev.xhsnative.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/com.huamidev.xhsnative.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.roothide.json
+Filename: ./pkg/8badeb8f9a09/XHSNative-1.5+1_roothide.deb
+Size: 146142
+MD5sum: 2b4b4b019e24324161981647695b2d62
+SHA1: a98cf9d9f025c7075b88d870cc222ef48fd9684c
+SHA256: 8badeb8f9a09aa4f5a79e75523b6f762aba16e5a6cf4d862dbd7b9e680bc5bce
+
+Package: com.huamidev.xhsnative
+Name: XHSNative
+Description: 为小红书提供悬浮液态玻璃底栏、顶栏、笔记与视频控件玻璃效果，支持底栏标签排序、隐藏及玻璃不透明度调节。
+Maintainer: huami1314
+Author: huami1314
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 15.0)
+Architecture: iphoneos-arm64
+Version: 1.5+1
+Installed-Size: 636
+Homepage: https://github.com/5hux1n/XHSNative
+Icon: https://apt.mjh.im/assets/com.huamidev.xhsnative/icon.png
+Depiction: https://apt.mjh.im/depiction/web/com.huamidev.xhsnative.html
+SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
+ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
+Filename: ./pkg/f6fd70270bf6/XHSNative-1.5+1_rootless.deb
+Size: 145514
+MD5sum: 9f0c99e8b752815c9e1a73dd16d980e4
+SHA1: f4e4abfc51c13fdf311df9740c2775329f7c78f5
+SHA256: f6fd70270bf6011692a96cb0d5bbfad42e84405c2592d285851429a7e928f8a0
