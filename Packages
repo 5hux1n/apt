@@ -1592,3 +1592,41 @@ Size: 1575548
 MD5sum: 1aa8eb0e6ff5ca70f293b8e0ae934b4e
 SHA1: 9a56ee90d41c358e83acbf4ac69f9a6bdaacd727
 SHA256: b4dcb0f690ba54763e640ff3d1510adcb368419493a230485ab323a0aa26a31b
+
+Package: im.mjh.bodianadkiller.roothide
+Name: 波点音乐去广告 (Roothide)
+Description: 波点音乐开屏广告和首页横幅广告拦截。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.1
+Installed-Size: 72
+Icon: https://apt.mjh.im/assets/im.mjh.bodianadkiller.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.bodianadkiller.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.bodianadkiller.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.bodianadkiller.roothide.json
+Filename: ./pkg/a9166c76bd9d/im.mjh.bodianadkiller.roothide_1.0.1_iphoneos-arm64e.deb
+Size: 5736
+MD5sum: edb3bbf40380a8713811a2fdb3e16131
+SHA1: 3f5bd7e0f6ac616e35103b918b78add851a2aa05
+SHA256: a9166c76bd9db6585f9f01543901b2b52932df85818abf1afbae9b143b8447b7
+
+Package: im.mjh.bodianadkiller
+Name: 波点音乐去广告
+Description: 波点音乐开屏广告和首页横幅广告拦截。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.1
+Installed-Size: 72
+Icon: https://apt.mjh.im/assets/im.mjh.bodianadkiller/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.bodianadkiller.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.bodianadkiller.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.bodianadkiller.json
+Filename: ./pkg/320f5480b691/im.mjh.bodianadkiller_1.0.1_iphoneos-arm64.deb
+Size: 5632
+MD5sum: e92843f58af1dc268896bb4e0c2c04de
+SHA1: b26b47902151fff694fc580506b67bd03c430861
+SHA256: 320f5480b6914168263e166aec162628cc711a235c95617cd305ae4b6bf07040
