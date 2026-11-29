@@ -1434,7 +1434,7 @@ Name: 弹幕助手 (Roothide)
 Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Maintainer: junhong
 Author: junhong
-Section: Roothide
+Section: Tweaks
 Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64e
 Version: 2.1.0
@@ -1443,11 +1443,11 @@ Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html
 SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
 ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
-Filename: ./pkg/3b427775786e/danmutool.roothide_2.1.0_iphoneos-arm64e.deb
-Size: 391364
-MD5sum: 0b157bf72ccb8cb737bfbc7b5f1492fc
-SHA1: c025b3c534b961f696524e576bec47476b832db4
-SHA256: 3b427775786e0bc620e409303657b0d3b480a108b31fdfb15b2c3c45f172a75a
+Filename: ./pkg/f9082c0a30aa/danmutool.roothide_2.1.0_iphoneos-arm64e.deb
+Size: 391368
+MD5sum: 1bca7301fa3f25ecb3c333706a6209ad
+SHA1: 5519f1921e95e53b28dc5f73c9c0cdcb4769efd4
+SHA256: f9082c0a30aaf75d5abac2446bf47c0601b5e4c7a2177f61508d1b9ab0af2adf
 Homepage: https://dmzs.goforit.si/
 Conflicts: im.mjh.danmutool.roothide
 Replaces: im.mjh.danmutool.roothide
