@@ -1099,6 +1099,7 @@ SHA256: ee8c72bb5f3ca50639d82e54e0f1d764d667ce432b15ef01a140e312dc4abb8b
 Depiction: https://apt.mjh.im/depiction/web/com.mjh.threadsglass.html?v=85268a03c016
 SileoDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.json?v=23ceb2f57c07
 ModernDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.json?v=23ceb2f57c07
+Icon: https://apt.mjh.im/assets/com.mjh.threadsglass/icon.png
 
 Package: com.mjh.threadsglass.roothide
 Name: Threads 仿液态玻璃 (Roothide)
@@ -1117,6 +1118,7 @@ SHA256: 78927b280ed5f2c5be19ae5d19ade2531d03065297de2ffc854037c93a1dfc91
 Depiction: https://apt.mjh.im/depiction/web/com.mjh.threadsglass.roothide.html?v=8f44035aefec
 SileoDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.roothide.json?v=615d0c140198
 ModernDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.roothide.json?v=615d0c140198
+Icon: https://apt.mjh.im/assets/com.mjh.threadsglass.roothide/icon.png
 
 Package: hongguofn
 Version: 2.2.8
@@ -1270,6 +1272,7 @@ SHA256: 1c7c0bc30a8a21e9fea45939080b38a345aeaf7b76a14bbc9be2ef44ac47c51c
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=28f37fcd25ec
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
+Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
 
 Package: im.mjh.wctabbarglass.roothide
 Name: 微信底栏玻璃 (Roothide)
@@ -1295,6 +1298,7 @@ SHA256: 0000516abf5d482aa08b6d795bc82bd1636eec0f41ee72a06da352619d440ad1
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html?v=eb3d97043434
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
+Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass.roothide/icon.png
 
 Package: im.mjh.wctabbarglass
 Name: 微信底栏玻璃
@@ -1320,6 +1324,7 @@ SHA256: 0b46440502189dd0bb89bf5f8697c7517adfa3df2961d04d91c6420b8ff6ade5
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.rootful.html?v=0709a390e057
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=a34c29256173
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=a34c29256173
+Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
 
 Package: com.h4x.threadspulse
 Name: ThreadsPulse
