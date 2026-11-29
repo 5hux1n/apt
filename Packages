@@ -1317,9 +1317,9 @@ Size: 1316528
 MD5sum: 238aa1d76b9f7b63ef70adf20f20f690
 SHA1: 09b7a57f4753f76f5ac6f7297ee7d2c8ccfdf9bc
 SHA256: 0b46440502189dd0bb89bf5f8697c7517adfa3df2961d04d91c6420b8ff6ade5
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.rootful.html?v=e357fbda5500
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=cd7af4ff5b69
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=cd7af4ff5b69
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.rootful.html?v=0709a390e057
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=a34c29256173
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=a34c29256173
 
 Package: com.h4x.threadspulse
 Name: ThreadsPulse
