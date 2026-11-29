@@ -898,7 +898,7 @@ SHA256: 80bcffda22fbed65ad1061017aff06ba4dfe0411bff742cd526c9c8d00446f0b
 Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=4a712a16cf2a
 SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=b1eb82341cc3
 ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=b1eb82341cc3
-Icon: https://apt.mjh.im/assets/fanqiefn/icon.png
+Icon: https://apt.mjh.im/assets/fanqiefn/icon.png?v=e02edf92012a
 
 Package: fanqiefn.roothide
 Name: 番茄净化 (Roothide)
@@ -922,7 +922,7 @@ SHA256: fd818d647c6260ee3ba659f85ec43806994b3c8c54cc39bef59a69ed76b068f4
 Depiction: https://apt.mjh.im/depiction/web/fanqiefn.roothide.html?v=f4e6b3c3cbee
 SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=d2536e4b134c
 ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=d2536e4b134c
-Icon: https://apt.mjh.im/assets/fanqiefn.roothide/icon.png
+Icon: https://apt.mjh.im/assets/fanqiefn.roothide/icon.png?v=e02edf92012a
 
 Package: im.mjh.xiaoyingclean
 Name: 小鹰看看去广告
@@ -1139,7 +1139,7 @@ Tags: compatible_min::ios15.0
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
-Icon: https://apt.mjh.im/assets/hongguofn/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
 Version: 2.2.8
@@ -1160,7 +1160,7 @@ Tags: compatible_min::ios15.0
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
-Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
 Version: 2.2.7
@@ -1181,7 +1181,7 @@ Tags: compatible_min::ios15.0
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
-Icon: https://apt.mjh.im/assets/hongguofn/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
 Version: 2.2.7
@@ -1202,7 +1202,7 @@ Tags: compatible_min::ios15.0
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
-Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
 Version: 2.2.6
@@ -1224,7 +1224,7 @@ Tags: compatible_min::ios15.0
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
-Icon: https://apt.mjh.im/assets/hongguofn/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
 Version: 2.2.6
@@ -1246,7 +1246,7 @@ Tags: compatible_min::ios15.0
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
-Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: im.mjh.wctabbarglass
 Name: 微信底栏玻璃
@@ -1701,7 +1701,7 @@ Homepage: https://hongguo.goforit.si
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
-Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 Filename: ./pkg/52840732c2ea/红果净化_2.2.12_roothide.deb
 Size: 8045222
 SHA256: 52840732c2ea33d7ef254fd2a2d4783c0538f8c1ba613e96f9a6d9ca47606a8a
@@ -1721,7 +1721,7 @@ Homepage: https://hongguo.goforit.si
 Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
 SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
 ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
-Icon: https://apt.mjh.im/assets/hongguofn/icon.png
+Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 Filename: ./pkg/eaccff7bd6d9/红果净化_2.2.12_rootless.deb
 Size: 8183038
 SHA256: eaccff7bd6d90ae1fb91e239ffa4e672ec1d7233a9a9ce18900ab11302e85111
