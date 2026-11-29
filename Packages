@@ -1424,7 +1424,7 @@ MD5sum: 9f0c99e8b752815c9e1a73dd16d980e4
 SHA1: f4e4abfc51c13fdf311df9740c2775329f7c78f5
 SHA256: f6fd70270bf6011692a96cb0d5bbfad42e84405c2592d285851429a7e928f8a0
 
-Package: im.mjh.danmutool.roothide
+Package: danmutool.roothide
 Name: 弹幕助手 (Roothide)
 Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Maintainer: junhong
@@ -1434,21 +1434,21 @@ Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64e
 Version: 2.1.0
 Installed-Size: 1536
-Icon: https://apt.mjh.im/assets/im.mjh.danmutool.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.danmutool.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.danmutool.roothide.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.danmutool.roothide.json
-Filename: ./pkg/b57c58ea31bf/im.mjh.danmutool.roothide_2.1.0_iphoneos-arm64e.deb
-Size: 391314
-MD5sum: 1f9ae15fc9de748c9a4fe484ea37abd9
-SHA1: 39ae916e5ff343c35fbc5a72a7b32a3126b41daa
-SHA256: b57c58ea31bf8c5c19f158652f5b6ba4469bc8a7923b070cb9313b7c55e44676
+Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json
+Filename: ./pkg/3b427775786e/danmutool.roothide_2.1.0_iphoneos-arm64e.deb
+Size: 391364
+MD5sum: 0b157bf72ccb8cb737bfbc7b5f1492fc
+SHA1: c025b3c534b961f696524e576bec47476b832db4
+SHA256: 3b427775786e0bc620e409303657b0d3b480a108b31fdfb15b2c3c45f172a75a
 Homepage: https://dmzs.goforit.si/
-Conflicts: danmutool.roothide
-Replaces: danmutool.roothide
-Provides: danmutool.roothide
+Conflicts: im.mjh.danmutool.roothide
+Replaces: im.mjh.danmutool.roothide
+Provides: im.mjh.danmutool.roothide
 
-Package: im.mjh.danmutool
+Package: danmutool
 Name: 弹幕助手
 Description: 弹幕助手：支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Maintainer: junhong
@@ -1458,19 +1458,19 @@ Depends: mobilesubstrate (>= 0.9.5000)
 Architecture: iphoneos-arm64
 Version: 2.1.0
 Installed-Size: 1520
-Icon: https://apt.mjh.im/assets/im.mjh.danmutool/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.danmutool.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.danmutool.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.danmutool.json
-Filename: ./pkg/2207d206f333/im.mjh.danmutool_2.1.0_iphoneos-arm64.deb
-Size: 387638
-MD5sum: 8d360b2e063ca00fc28278369ff351b5
-SHA1: 9470416de2743c514d40c33a781bd238e34f2076
-SHA256: 2207d206f333977bb43ca2cd3893bace81dbfa77fddd71033c6cf14af18af560
+Icon: https://apt.mjh.im/assets/danmutool/icon.png
+Depiction: https://apt.mjh.im/depiction/web/danmutool.html
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json
+Filename: ./pkg/2e5a7e0b7199/danmutool_2.1.0_iphoneos-arm64.deb
+Size: 387686
+MD5sum: af359e87e8f0a4865e7f39d4bb0dcb64
+SHA1: 31382ae873e712bcf2f802586ed612e3c1f67d7e
+SHA256: 2e5a7e0b7199f18b3f9291ebaa01cf4bab686d70db6881f7365f968537b2dd4f
 Homepage: https://dmzs.goforit.si/
-Conflicts: danmutool
-Replaces: danmutool
-Provides: danmutool
+Conflicts: im.mjh.danmutool
+Replaces: im.mjh.danmutool
+Provides: im.mjh.danmutool
 
 Package: im.mjh.qishuiadkiller.roothide
 Name: 汽水音乐去广告 (Roothide)
