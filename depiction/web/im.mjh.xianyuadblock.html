@@ -1,18 +1,12 @@
 <!DOCTYPE html>
 
 <html lang="zh-CN">
-
 <head>
-
-    <meta charset="utf-8">
-
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <title>闲鱼助手</title>
-
-    <link rel="stylesheet" type="text/css" href="../../web/index.css">
-
-    <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>闲鱼助手</title>
+<link href="../../web/index.css" rel="stylesheet" type="text/css"/>
+<style>
 
         a, .tint, .table-btn:after { color: #27BEF5; }
 
@@ -503,349 +497,198 @@
         }
 
     </style>
-
-    <script src="../../web/index.js?v=20261120" defer></script>
-
-    <meta name="description" content="闲鱼助手 · 开发者：Junhong · 14.0 以上">
-
-    <meta property="og:title" content="闲鱼助手">
-
-    <meta property="og:description" content="闲鱼助手 · 开发者：Junhong · 14.0 以上">
-
-    <meta property="og:image" content="https://apt.mjh.im/assets/im.mjh.xianyuadblock/banner.png">
-
-    <meta name="twitter:card" content="summary_large_image">
-
-    <meta name="twitter:title" content="闲鱼助手">
-
-    <meta name="twitter:description" content="闲鱼助手 · 开发者：Junhong · 14.0 以上">
-
-    <meta name="twitter:image" content="https://apt.mjh.im/assets/im.mjh.xianyuadblock/banner.png">
-
-    <meta name="theme-color" content="#27BEF5">
-
+<script defer="" src="../../web/index.js?v=20261120"></script>
+<meta content="闲鱼助手 · 开发者：Junhong · 14.0 以上" name="description"/>
+<meta content="闲鱼助手" property="og:title"/>
+<meta content="闲鱼助手 · 开发者：Junhong · 14.0 以上" property="og:description"/>
+<meta content="https://apt.mjh.im/assets/im.mjh.xianyuadblock/banner.png" property="og:image"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="闲鱼助手" name="twitter:title"/>
+<meta content="闲鱼助手 · 开发者：Junhong · 14.0 以上" name="twitter:description"/>
+<meta content="https://apt.mjh.im/assets/im.mjh.xianyuadblock/banner.png" name="twitter:image"/>
+<meta content="#27BEF5" name="theme-color"/>
 </head>
-
 <body>
-
-    <div class="body">
-
-        <div style="background-image: url(../../assets/im.mjh.xianyuadblock/banner.png)" class="banner_underlay" aria-hidden="true"></div>
-
-        <div class="package package_head">
-
-            <img src="../../assets/im.mjh.xianyuadblock/icon.png" alt="闲鱼助手 图标" width="75" height="75">
-
-            <div class="package_info">
-
-                <h1 class="package_name">闲鱼助手</h1>
-
-                <div class="detail-tags" aria-label="版本与适配信息">
-
-                    <span class="detail-tag">v3.2.5</span>
-
-                    <span class="detail-tag">Rootless · arm64</span>
-
-                    <span class="detail-tag">iOS 14+</span>
-
-                </div>
-
-                <p class="detail-updated">更新时间：2026-11-20</p>
-
-            </div>
-
-        </div>
-
-        <div class="nav" role="tablist" aria-label="插件详情">
-
-            <button class="nav_btn active tweak_info_btn" id="details-tab" type="button" role="tab" aria-controls="details-panel" aria-selected="true" tabindex="0">详情</button>
-
-            <button class="nav_btn changelog_btn" id="changelog-tab" type="button" role="tab" aria-controls="changelog-panel" aria-selected="false" tabindex="-1">更新日志</button>
-
-        </div>
-
-            <div class="resource-grid">
-
-                <a href="https://xianyu.goforit.si/" class="resource-button" target="_blank" rel="noopener noreferrer">插件官网</a>
-
-                <a href="https://pingme.pm/xianyu" class="resource-button" target="_blank" rel="noopener noreferrer">提交反馈</a>
-
-                <a href="alipays://platformapi/startapp?saId=10000007&amp;qrcode=https%3A%2F%2Fqr.alipay.com%2Ffkx180736inoxop5mkbqh83%3F_s%3Dweb-other&amp;launchKey=c7f8d186-3e05-4668-a7eb-8cf336c2108f-1780370320745" class="resource-button donation-button">赏杯咖啡</a>
-
-            </div>
-
-<div class="resource-grid">
-
-                <a href="https://t.me/junhongdev" class="resource-button" target="_blank" rel="noopener noreferrer">加入 TG 频道</a>
-
-                <a href="https://t.me/junhongdevchat" class="resource-button" target="_blank" rel="noopener noreferrer">加入 TG 群组</a>
-
-            </div>
-
-        <div class="tweak_info" id="details-panel" role="tabpanel" aria-labelledby="details-tab" tabindex="0">
-
-
-
-            <div class="summary-box">闲鱼广告与页面净化、自动好评与商品任务、虚拟商品交付、配置迁移及运行记录。</div>
-
-            <div class="md_view"><h2>广告与页面净化</h2>
-
-<ul>
-
-<li>去除冷启动开屏广告</li>
-
-<li>去除切后台再回前台的热启动广告</li>
-
-<li>过滤搜索结果中的淘宝广告商品</li>
-
-<li>隐藏「我的」页面「闲鱼回收」卡片</li>
-
-</ul>
-
-<h2>商品与日常任务</h2>
-
-<ul>
-
-<li>自动翻新在售商品，今日已完成时跳过</li>
-
-<li>自动领取会员经验，已领取时跳过</li>
-
-<li>自动普通擦亮，今日已擦亮时跳过</li>
-
-<li>卖家、买家自动好评，评价文案与执行间隔可调</li>
-
-</ul>
-
-<h2>虚拟商品交付</h2>
-
-<ul>
-
-<li>按商品配置自动检查订单并交付</li>
-
-<li>支持固定文本、卡密与接口交付</li>
-
-<li>卡密导入、库存与交付记录</li>
-
-</ul>
-
-<h2>配置管理</h2>
-
-<ul>
-
-<li>导出、导入与清空插件配置</li>
-
-<li>配置可经加密文件或剪贴板迁移</li>
-
-</ul>
-
-<h2>关注开发者</h2>
-
-<ul>
-
-<li>首次进入助手可自愿关注开发者</li>
-
-<li>跳过或关注失败都不影响功能</li>
-
-</ul>
-
-<h2>任务控制与运行记录</h2>
-
-<ul>
-
-<li>显示任务总数、当前数量、成功、失败与跳过数量</li>
-
-<li>支持暂停、继续、终止、重新开始和失败重试</li>
-
-<li>按商品短标题查看成功、失败与跳过记录</li>
-
-<li>商品运行记录支持结果筛选、按日期分组、清空历史和分页查看</li>
-
-<li>擦亮与会员经验显示当日状态，记录支持日期分组和一键清空</li>
-
-<li>固定高度的近期日志，可独立滚动</li>
-
-</ul>
-
-<h2>使用入口</h2>
-
-<ul>
-
-<li>「我的」页顶部助手入口</li>
-
-<li>插件源与官网入口</li>
-
-</ul>
-
-<p>支持 iOS 14.0 以上。</p>
-
+<div class="body">
+<div aria-hidden="true" class="banner_underlay" style="background-image: url(../../assets/im.mjh.xianyuadblock/banner.png)"></div>
+<div class="package package_head">
+<img alt="闲鱼助手 图标" height="75" src="../../assets/im.mjh.xianyuadblock/icon.png" width="75"/>
+<div class="package_info">
+<h1 class="package_name">闲鱼助手</h1>
+<div aria-label="版本与适配信息" class="detail-tags">
+<span class="detail-tag">v3.2.6</span>
+<span class="detail-tag">Rootless · arm64</span>
+<span class="detail-tag">iOS 14+</span>
 </div>
+<p class="detail-updated">更新时间：2026-11-30</p>
+</div>
+</div>
+<div aria-label="插件详情" class="nav" role="tablist">
+<button aria-controls="details-panel" aria-selected="true" class="nav_btn active tweak_info_btn" id="details-tab" role="tab" tabindex="0" type="button">详情</button>
+<button aria-controls="changelog-panel" aria-selected="false" class="nav_btn changelog_btn" id="changelog-tab" role="tab" tabindex="-1" type="button">更新日志</button>
+</div>
+<div class="resource-grid">
+<a class="resource-button" href="https://xianyu.goforit.si/" rel="noopener noreferrer" target="_blank">插件官网</a>
+<a class="resource-button" href="https://pingme.pm/xianyu" rel="noopener noreferrer" target="_blank">提交反馈</a>
+<a class="resource-button donation-button" href="alipays://platformapi/startapp?saId=10000007&amp;qrcode=https%3A%2F%2Fqr.alipay.com%2Ffkx180736inoxop5mkbqh83%3F_s%3Dweb-other&amp;launchKey=c7f8d186-3e05-4668-a7eb-8cf336c2108f-1780370320745">赏杯咖啡</a>
+</div>
+<div class="resource-grid">
+<a class="resource-button" href="https://t.me/junhongdev" rel="noopener noreferrer" target="_blank">加入 TG 频道</a>
+<a class="resource-button" href="https://t.me/junhongdevchat" rel="noopener noreferrer" target="_blank">加入 TG 群组</a>
+</div>
+<div aria-labelledby="details-tab" class="tweak_info" id="details-panel" role="tabpanel" tabindex="0">
+<div class="summary-box">闲鱼广告与页面净化、自动好评与商品任务、虚拟商品交付、配置迁移及运行记录。</div>
+<div class="md_view"><h2>广告与页面净化</h2>
+<ul>
+<li>去除冷启动开屏广告</li>
+<li>去除切后台再回前台的热启动广告</li>
+<li>过滤搜索结果中的淘宝广告商品</li>
+<li>隐藏「我的」页面「闲鱼回收」卡片</li>
+</ul>
+<h2>商品与日常任务</h2>
+<ul>
+<li>自动翻新在售商品，今日已完成时跳过</li>
+<li>自动领取会员经验，已领取时跳过</li>
+<li>自动普通擦亮，今日已擦亮时跳过</li>
+<li>卖家、买家自动好评，评价文案与执行间隔可调</li>
+</ul>
+<h2>虚拟商品交付</h2>
+<ul>
+<li>按商品配置自动检查订单并交付</li>
+<li>支持固定文本、卡密与接口交付</li>
+<li>卡密导入、库存与交付记录</li>
+</ul>
+<h2>配置管理</h2>
+<ul>
+<li>导出、导入与清空插件配置</li>
+<li>配置可经加密文件或剪贴板迁移</li>
+</ul>
+<h2>关注开发者</h2>
+<ul>
+<li>首次进入助手可自愿关注开发者</li>
+<li>跳过或关注失败都不影响功能</li>
+</ul>
+<h2>任务控制与运行记录</h2>
+<ul>
+<li>显示任务总数、当前数量、成功、失败与跳过数量</li>
+<li>支持暂停、继续、终止、重新开始和失败重试</li>
+<li>按商品短标题查看成功、失败与跳过记录</li>
+<li>商品运行记录支持结果筛选、按日期分组、清空历史和分页查看</li>
+<li>擦亮与会员经验显示当日状态，记录支持日期分组和一键清空</li>
+<li>固定高度的近期日志，可独立滚动</li>
+</ul>
+<h2>使用入口</h2>
+<ul>
+<li>「我的」页顶部助手入口</li>
+<li>插件源与官网入口</li>
+</ul>
+<p>支持 iOS 14.0 以上。</p>
+</div>
+</div>
+<div aria-labelledby="changelog-tab" class="changelog" hidden="" id="changelog-panel" role="tabpanel" tabindex="0"><div class="changelog_entry"><h4><span class="changelog_version">3.2.6</span><span class="changelog_date">2026-11-30</span></h4><div class="md_view"><p>更新版本</p></div></div>
+<div class="changelog_entry">
+<h4><span class="changelog_version">3.2.5</span><span class="changelog_date">2026-11-20</span></h4>
+<div class="md_view"><p>1、新增闲鱼多开客户端支持。<br/>
 
-
-
-
-
-
-
-        </div>
-
-        <div class="changelog" id="changelog-panel" role="tabpanel" aria-labelledby="changelog-tab" tabindex="0" hidden>
-
-            <div class="changelog_entry">
-
-                <h4><span class="changelog_version">3.2.5</span><span class="changelog_date">2026-11-20</span></h4>
-
-                <div class="md_view"><p>1、新增闲鱼多开客户端支持。<br />
-
-2、优化各类自动任务的独立调度。<br />
+2、优化各类自动任务的独立调度。<br/>
 
 3、优化失败任务的重试间隔。</p>
-
 </div>
-
-            </div><div class="changelog_entry">
-
-                <h4><span class="changelog_version">3.2.4</span><span class="changelog_date">2026-11-08</span></h4>
-
-                <div class="md_view"><p>1、优化自动发货流程<br />
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.2.4</span><span class="changelog_date">2026-11-08</span></h4>
+<div class="md_view"><p>1、优化自动发货流程<br/>
 
 2、修复自动发货附加文本链路</p>
-
 </div>
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.2.3</span><span class="changelog_date">2026-11-07</span></h4>
+<div class="md_view"><p>1、新增普通擦亮定时，可设置每天的执行时间，并选择错过设定时间后是否补执行。<br/>
 
-            </div><div class="changelog_entry">
+2、优化自动发货流程。订单确认发货后，再通过聊天发送附加内容；聊天暂不可用时，发货可继续，附加内容等待补发。发货结果未确认时，会自动复核订单状态，避免重复提交。<br/>
 
-                <h4><span class="changelog_version">3.2.3</span><span class="changelog_date">2026-11-07</span></h4>
+3、修复待发货订单较多时反复超时的问题。补发前核对买家会话，无法确认商品归属时暂缓发送卡密或其他附加内容。<br/>
 
-                <div class="md_view"><p>1、新增普通擦亮定时，可设置每天的执行时间，并选择错过设定时间后是否补执行。<br />
+4、修复「收货后评价」未生效的问题。已交付订单在买家确认收货后检查评价资格，支持每条交付规则配置多条好评文案，逐单随机选用。<br/>
 
-2、优化自动发货流程。订单确认发货后，再通过聊天发送附加内容；聊天暂不可用时，发货可继续，附加内容等待补发。发货结果未确认时，会自动复核订单状态，避免重复提交。<br />
+5、优化自动任务调度。自动发货运行时，翻新、擦亮等任务会暂时让路；当天已翻新的商品会直接跳过，减少重复检查。<br/>
 
-3、修复待发货订单较多时反复超时的问题。补发前核对买家会话，无法确认商品归属时暂缓发送卡密或其他附加内容。<br />
-
-4、修复「收货后评价」未生效的问题。已交付订单在买家确认收货后检查评价资格，支持每条交付规则配置多条好评文案，逐单随机选用。<br />
-
-5、优化自动任务调度。自动发货运行时，翻新、擦亮等任务会暂时让路；当天已翻新的商品会直接跳过，减少重复检查。<br />
-
-6、下线第三方服务交付，保留固定内容和卡密库存两种交付方式。<br />
+6、下线第三方服务交付，保留固定内容和卡密库存两种交付方式。<br/>
 
 7、调整「关于与支持」布局，将开发者关注入口移至页脚，并新增保存微信赞赏码到相册的功能。</p>
-
 </div>
-
-            </div><div class="changelog_entry">
-
-                <h4><span class="changelog_version">3.2.2</span><span class="changelog_date">2026-10-20</span></h4>
-
-                <div class="md_view"><p>1、修复屏蔽启动广告时偶发闪退的问题。</p>
-
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.2.2</span><span class="changelog_date">2026-10-20</span></h4>
+<div class="md_view"><p>1、修复屏蔽启动广告时偶发闪退的问题。</p>
 </div>
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.2.1</span><span class="changelog_date">2026-10-19</span></h4>
+<div class="md_view"><p>1、修复部分场景下热启动广告拦截失效的问题。<br/>
 
-            </div><div class="changelog_entry">
+2、修复搜索过滤导致商品误隐藏、布局异常及关闭后显示不恢复的问题。<br/>
 
-                <h4><span class="changelog_version">3.2.1</span><span class="changelog_date">2026-10-19</span></h4>
-
-                <div class="md_view"><p>1、修复部分场景下热启动广告拦截失效的问题。<br />
-
-2、修复搜索过滤导致商品误隐藏、布局异常及关闭后显示不恢复的问题。<br />
-
-3、优化「闲鱼回收」卡片隐藏的稳定性。<br />
+3、优化「闲鱼回收」卡片隐藏的稳定性。<br/>
 
 4、优化部分注入环境下广告拦截的兼容性。</p>
-
 </div>
-
-            </div><div class="changelog_entry">
-
-                <h4><span class="changelog_version">3.2.0</span><span class="changelog_date">2026-10-18</span></h4>
-
-                <div class="md_view"><p>1、修复巨魔环境注入卡死的 bug，如仍存在请降级插件版本。<br />
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.2.0</span><span class="changelog_date">2026-10-18</span></h4>
+<div class="md_view"><p>1、修复巨魔环境注入卡死的 bug，如仍存在请降级插件版本。<br/>
 
 2、兼容 iOS 14 及以上。</p>
-
 </div>
-
-            </div><div class="changelog_entry">
-
-                <h4><span class="changelog_version">3.1.2+2</span><span class="changelog_date">2026-10-18</span></h4>
-
-                <div class="md_view"><p>1、自动发货关闭时不再随启动接入聊天观测。<br />
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.1.2+2</span><span class="changelog_date">2026-10-18</span></h4>
+<div class="md_view"><p>1、自动发货关闭时不再随启动接入聊天观测。<br/>
 
 2、发货进度条默认关闭，需手动开启。</p>
-
 </div>
-
-            </div><div class="changelog_entry">
-
-                <h4><span class="changelog_version">3.1.1</span><span class="changelog_date">2026-10-17</span></h4>
-
-                <div class="md_view"><p>1、修复部分注入环境下启动闪退或卡死。<br />
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.1.1</span><span class="changelog_date">2026-10-17</span></h4>
+<div class="md_view"><p>1、修复部分注入环境下启动闪退或卡死。<br/>
 
 2、修复安装时出现的解包警告。</p>
-
 </div>
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.1.0</span><span class="changelog_date">2026-10-17</span></h4>
+<div class="md_view"><p>1、新增卖家、买家自动好评，可分别设置评价文案和执行间隔。<br/>
 
-            </div><div class="changelog_entry">
+2、新增虚拟商品交付：按商品配置自动发货，支持卡密导入与交付记录。<br/>
 
-                <h4><span class="changelog_version">3.1.0</span><span class="changelog_date">2026-10-17</span></h4>
+3、新增配置导出、导入与清空，配置可经加密文件或剪贴板迁移。<br/>
 
-                <div class="md_view"><p>1、新增卖家、买家自动好评，可分别设置评价文案和执行间隔。<br />
-
-2、新增虚拟商品交付：按商品配置自动发货，支持卡密导入与交付记录。<br />
-
-3、新增配置导出、导入与清空，配置可经加密文件或剪贴板迁移。<br />
-
-4、翻新商品、会员经验、普通擦亮改为独立任务，可分别检查、暂停和查看记录。<br />
+4、翻新商品、会员经验、普通擦亮改为独立任务，可分别检查、暂停和查看记录。<br/>
 
 5、自动任务可分别设置执行间隔。</p>
-
 </div>
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">3.0.0</span><span class="changelog_date">2026-10-07</span></h4>
+<div class="md_view"><p>1、新增后台原样编辑商品，今日已完成的商品自动跳过。<br/>
 
-            </div><div class="changelog_entry">
+2、新增会员经验自动领取与普通擦亮开关。<br/>
 
-                <h4><span class="changelog_version">3.0.0</span><span class="changelog_date">2026-10-07</span></h4>
+3、新增任务数量统计、暂停、继续、终止、重新开始与失败重试。<br/>
 
-                <div class="md_view"><p>1、新增后台原样编辑商品，今日已完成的商品自动跳过。<br />
+4、新增带商品短标题的运行记录、结果筛选、日期分组、清空历史与分页浏览。<br/>
 
-2、新增会员经验自动领取与普通擦亮开关。<br />
+5、新增「闲鱼回收」卡片隐藏开关。<br/>
 
-3、新增任务数量统计、暂停、继续、终止、重新开始与失败重试。<br />
-
-4、新增带商品短标题的运行记录、结果筛选、日期分组、清空历史与分页浏览。<br />
-
-5、新增「闲鱼回收」卡片隐藏开关。<br />
-
-6、新增「我的」页顶部助手入口，以及版本、官网和插件源信息。<br />
+6、新增「我的」页顶部助手入口，以及版本、官网和插件源信息。<br/>
 
 7、新增官网与 Rootless、RootHide 安装包下载入口。</p>
-
 </div>
-
-            </div><div class="changelog_entry">
-
-                <h4><span class="changelog_version">2.0</span><span class="changelog_date">2026-09-21</span></h4>
-
-                <div class="md_view"><p>1、新增拦截「切后台再回前台」时弹出的启动广告<br />
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">2.0</span><span class="changelog_date">2026-09-21</span></h4>
+<div class="md_view"><p>1、新增拦截「切后台再回前台」时弹出的启动广告<br/>
 
 2、更名为「闲鱼去广告助手」，包名同步变更（旧版会被替换）</p>
-
 </div>
-
-            </div><div class="changelog_entry">
-
-                <h4><span class="changelog_version">1.0.0</span><span class="changelog_date">2026-06-14</span></h4>
-
-                <div class="md_view"><p>首个版本：去除开屏广告，过滤搜索结果中的淘宝广告商品</p>
-
+</div><div class="changelog_entry">
+<h4><span class="changelog_version">1.0.0</span><span class="changelog_date">2026-06-14</span></h4>
+<div class="md_view"><p>首个版本：去除开屏广告，过滤搜索结果中的淘宝广告商品</p>
 </div>
-
-            </div>
-
-        </div>
-
-        <div class="caption center footer">junhong&#x27;s repo</div>
-
-    </div>
-
+</div>
+</div>
+<div class="caption center footer">junhong's repo</div>
+</div>
 </body>
-
 </html>

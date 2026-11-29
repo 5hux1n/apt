@@ -12,9 +12,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.4
 Installed-Size: 2536
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/1db84d57cbd5/XianYuHelperRootful_3.2.4_arm64.deb
 Size: 836958
 MD5sum: 04a8c8e56ac9e0963815f1875882ef63
@@ -35,9 +35,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.4
 Installed-Size: 2536
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/adbd6896c747/XianYuHelper_3.2.4_arm64.deb
 Size: 842472
 MD5sum: 5ef5febd1ae1d616e8752d29d91b82d5
@@ -58,9 +58,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.4
 Installed-Size: 2536
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Filename: ./pkg/8ffe65ea16a0/XianYuHelper_3.2.4_arm64e.deb
 Size: 838294
 MD5sum: ef549cac00b8701f5d6f8672e43fb715
@@ -81,9 +81,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.3
 Installed-Size: 2504
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/80e657fccd6b/XianYuHelperRootful_3.2.3_arm64.deb
 Size: 832260
 MD5sum: d61d33dbc8a2f4791c244dcdbbea82a3
@@ -104,9 +104,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.3
 Installed-Size: 2504
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/0a68325a5147/XianYuHelper_3.2.3_arm64.deb
 Size: 829844
 MD5sum: a28099f6befb62a4be209b1286a3d00c
@@ -127,9 +127,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.3
 Installed-Size: 2504
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Filename: ./pkg/f749618fb063/XianYuHelper_3.2.3_arm64e.deb
 Size: 834582
 MD5sum: 908fbfcbd11f1f321f1a5788b8bf5d59
@@ -150,9 +150,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.2
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/c8e5abf8373b/XianYuHelperRootful_3.2.2_arm64.deb
 Size: 571054
 MD5sum: 49f93f09b4b54b9d5fae71cb6666ee7f
@@ -173,9 +173,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.2
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/9638dfb97707/XianYuHelper_3.2.2_arm64.deb
 Size: 572324
 MD5sum: a11e4cc8001ee909c05262c8419600ce
@@ -196,9 +196,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.2
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Filename: ./pkg/ae47c8891b67/XianYuHelper_3.2.2_arm64e.deb
 Size: 572782
 MD5sum: 7a7390546e48127b10269b88c4aa219a
@@ -219,9 +219,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.1
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/6137da153d4a/XianYuHelperRootful_3.2.1_arm64.deb
 Size: 570494
 MD5sum: c5fde29f2b391f8522bb59db3c584fae
@@ -242,9 +242,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.1
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/d59e53da8f22/XianYuHelper_3.2.1_arm64.deb
 Size: 572918
 MD5sum: d60858bd390fe98a188e1e7ce10cc3a3
@@ -265,9 +265,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.1
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Filename: ./pkg/0a05319e054f/XianYuHelper_3.2.1_arm64e.deb
 Size: 570470
 MD5sum: ac09b66dab5ee1e71298b62847e60d4b
@@ -413,9 +413,9 @@ Section: Tweaks
 Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度索要。
 Author: Junhong
 Name: 虚拟权限 · Fake Permission
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=bc7b19bd0f16
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=b82224179bd7
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=b82224179bd7
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=74e06e311899
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
 
 Package: im.mjh.fakeperm.roothide
@@ -433,9 +433,9 @@ Section: Tweaks
 Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度索要。
 Author: Junhong
 Name: 虚拟权限 · Fake Permission (Roothide)
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=a7e4eda33de8
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=10dee4c5f671
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=10dee4c5f671
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=16ff3ad69f27
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
 
 Package: im.mjh.wclocate
@@ -574,9 +574,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.0
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/af182d5d8d2c/XianYuHelperRootful_3.2.0_arm64.deb
 Size: 565692
 MD5sum: 4251b49a4cf38f9b90eef622c14405a1
@@ -597,9 +597,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.0
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/7368f35f049a/XianYuHelper_3.2.0_arm64.deb
 Size: 566334
 MD5sum: 1b22ed67b08a8c9042d06b4f46d7b5cf
@@ -620,9 +620,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.0
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Filename: ./pkg/2fdf3d1de5da/XianYuHelper_3.2.0_arm64e.deb
 Size: 563020
 MD5sum: 01e8259eea8fce37eecc070974abfebb
@@ -643,9 +643,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.1.2+2
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/a603a5338b9d/XianYuHelper_3.1.2+2_arm64.deb
 Size: 559872
 MD5sum: ce5e319992db2717817b68af305e77b5
@@ -666,9 +666,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.0.0
 Installed-Size: 488
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Filename: ./pkg/3af6dd88273d/im.mjh.xianyuadblock_3.0.0_iphoneos-arm64.deb
 Size: 82542
 MD5sum: 9e8b896222364564ed9bcaa797f261a2
@@ -689,9 +689,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.1.2+2
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Filename: ./pkg/f5637b2074d4/XianYuHelper_3.1.2+2_arm64e.deb
 Size: 557826
 MD5sum: a11ed8506d28d8ae82ecb4b157104ae4
@@ -712,9 +712,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.0.0
 Installed-Size: 488
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Filename: ./pkg/eab72d017293/XianYuHelper_3.0.0_arm64e.deb
 Size: 82322
 MD5sum: 8fe1283a5ac18b63e3b0f74b400a29a8
@@ -1058,9 +1058,9 @@ Section: Tweaks
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
 Name: 闲鱼助手
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7c55c7486f4c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=6554625d718e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 
 Package: im.mjh.xianyuadblock.roothide
@@ -1077,9 +1077,9 @@ Section: Tweaks
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
 Name: 闲鱼助手 (Roothide)
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=7cd29d9ed473
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=cf6a295911a1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 
 Package: com.mjh.threadsglass
@@ -1136,9 +1136,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=c2190f9f432f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=f51d52d8303d
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=f51d52d8303d
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png
 
 Package: hongguofn.roothide
@@ -1157,9 +1157,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=94c4af07ac12
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=45fed2de724a
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=45fed2de724a
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
 
 Package: hongguofn
@@ -1178,9 +1178,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=c2190f9f432f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=e9a9c9840e51
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=e9a9c9840e51
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png
 
 Package: hongguofn.roothide
@@ -1199,9 +1199,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=94c4af07ac12
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=45f0d29929d4
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=45f0d29929d4
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
 
 Package: hongguofn
@@ -1221,9 +1221,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=c2190f9f432f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=f7690c64f4c6
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=f7690c64f4c6
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png
 
 Package: hongguofn.roothide
@@ -1243,9 +1243,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=94c4af07ac12
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=439eaa2a58e4
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=439eaa2a58e4
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
 
 Package: im.mjh.wctabbarglass
@@ -1630,3 +1630,166 @@ Size: 5632
 MD5sum: e92843f58af1dc268896bb4e0c2c04de
 SHA1: b26b47902151fff694fc580506b67bd03c430861
 SHA256: 320f5480b6914168263e166aec162628cc711a235c95617cd305ae4b6bf07040
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.2.6
+Installed-Size: 2584
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/57274865fcdb/闲鱼助手_3.2.6_rootful.deb
+Size: 857022
+SHA256: 57274865fcdb69eac56dd66badaf1e2a59cbf81635bd3f189c5f3768e9f7377f
+SHA1: e83ad1dd7256a40e0ed4c00a710ea6999f829cb7
+MD5sum: a745dafc1065e476fa868016b3a4f9a6
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.2.6
+Installed-Size: 2584
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ff32396d52dd
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/d8d4929f53ae/闲鱼助手_3.2.6_rootless.deb
+Size: 864528
+SHA256: d8d4929f53ae884917d7301dd7046814c5b074bc3312d9d8d42db86cabd60980
+SHA1: 3aad2a882f4b8e816ff29e64a064b71162550cb8
+MD5sum: d3c6c5bfbb7f475b5d6032527556c174
+
+Package: im.mjh.xianyuadblock.roothide
+Name: 闲鱼助手 (Roothide)
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.2.6
+Installed-Size: 2584
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=6640186df9e0
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
+Filename: ./pkg/1e20b00e708c/闲鱼助手_3.2.6_roothide.deb
+Size: 862484
+SHA256: 1e20b00e708c576931b70d75ab4c0229e34da149b525399ee4ce0c9adae28164
+SHA1: b5b15b019368201a6f1a2639afa81c3204fc0d79
+MD5sum: cea302698fe909a5b6b339e8269ce299
+
+Package: hongguofn.roothide
+Name: 红果净化 (Roothide)
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.2.12
+Installed-Size: 15824
+Homepage: https://hongguo.goforit.si
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
+Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png
+Filename: ./pkg/52840732c2ea/红果净化_2.2.12_roothide.deb
+Size: 8045222
+SHA256: 52840732c2ea33d7ef254fd2a2d4783c0538f8c1ba613e96f9a6d9ca47606a8a
+SHA1: 62bedce634cfd45dd1f9bae77a956b2a06121ee2
+MD5sum: 54000e70b0a030d9f9bab882e977e912
+
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.2.12
+Installed-Size: 16128
+Homepage: https://hongguo.goforit.si
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
+Icon: https://apt.mjh.im/assets/hongguofn/icon.png
+Filename: ./pkg/eaccff7bd6d9/红果净化_2.2.12_rootless.deb
+Size: 8183038
+SHA256: eaccff7bd6d90ae1fb91e239ffa4e672ec1d7233a9a9ce18900ab11302e85111
+SHA1: 309da0976c3d5534c0ee364d25f84048fb3ec24b
+MD5sum: 9f6538af9a5e77ee1509e5f7ece52192
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 14.0), preferenceloader
+Architecture: iphoneos-arm
+Version: 9.0.2
+Installed-Size: 7596
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=74e06e311899
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
+Filename: ./pkg/f756c7749205/虚拟权限_9.0.2_rootful.deb
+Size: 3416892
+SHA256: f756c7749205163eccd0a0f3c46b1201a0f4923057b3bd2a80cebee146280a56
+SHA1: 56bf1e68dd0fe219492b37244093ff68a26aa3dd
+MD5sum: f5e1a5268c2359f91d0532ccbf97b83f
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 9.0.2
+Installed-Size: 7580
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=74e06e311899
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
+Filename: ./pkg/8d9ab4df4fff/虚拟权限_9.0.2_rootless.deb
+Size: 3408512
+SHA256: 8d9ab4df4fff359d6af553d83359d5a6304da9a40caa49565583924578091eb8
+SHA1: 12705737608ef8416cc6a8c88a7572828ce8397e
+MD5sum: 94ecef86fa478dd70e5ba9d353642693
+
+Package: im.mjh.fakeperm.roothide
+Name: 虚拟权限 · Fake Permission (Roothide)
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 9.0.2
+Installed-Size: 7564
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=16ff3ad69f27
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
+Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
+Filename: ./pkg/ef855d04c422/虚拟权限_9.0.2_roothide.deb
+Size: 3406748
+SHA256: ef855d04c4228047bb48f848e09b2167f4e0d09fdf0433d971f74da2daba24c0
+SHA1: ef5fb9a61318aca7b37d4ccb67008ee4f26b7f5d
+MD5sum: 2e2b290612a8263ea8813c16b3511e84
