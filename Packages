@@ -290,8 +290,8 @@ Description: 支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Author: Junhong
 Name: 弹幕助手
 Depiction: https://apt.mjh.im/depiction/web/danmutool.html?v=da9f331b6703
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=c0a97abb54f6
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=c0a97abb54f6
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
 Icon: https://apt.mjh.im/assets/danmutool/icon.png
 
 Package: danmutool.roothide
@@ -310,8 +310,8 @@ Description: 支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Author: Junhong
 Name: 弹幕助手 (Roothide)
 Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html?v=c6b419579870
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=db5648adf068
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=db5648adf068
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
 Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
 
 Package: hypicfix
@@ -1268,8 +1268,8 @@ MD5sum: ece459796d0fcf686f46cdfdc9143d77
 SHA1: ee82d2bc6bc444bbaff4be72edbf14d95433d2d4
 SHA256: 1c7c0bc30a8a21e9fea45939080b38a345aeaf7b76a14bbc9be2ef44ac47c51c
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=28f37fcd25ec
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=cd7af4ff5b69
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=cd7af4ff5b69
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
 
 Package: im.mjh.wctabbarglass.roothide
 Name: 微信底栏玻璃 (Roothide)
@@ -1293,8 +1293,8 @@ MD5sum: 23fbf2c3cf2fd97b74952d718255ee8d
 SHA1: b0d45de845f5cd2518928c480caba18f72298694
 SHA256: 0000516abf5d482aa08b6d795bc82bd1636eec0f41ee72a06da352619d440ad1
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html?v=eb3d97043434
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=cd7af4ff5b69
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=cd7af4ff5b69
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
 
 Package: im.mjh.wctabbarglass
 Name: 微信底栏玻璃
@@ -1333,8 +1333,8 @@ Installed-Size: 2396
 Homepage: https://github.com/5hux1n/ThreadsPulse
 Icon: https://apt.mjh.im/assets/com.h4x.threadspulse/icon.png
 Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.html
-SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json
-ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=0fe798efd015
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=0fe798efd015
 Filename: ./pkg/43e9f57fe09d/ThreadsPulse_1.33.0+2_arm64.deb
 Size: 804614
 MD5sum: 5c952b993d2130acefb801b357377563
@@ -1353,8 +1353,8 @@ Installed-Size: 2428
 Homepage: https://github.com/5hux1n/ThreadsPulse
 Icon: https://apt.mjh.im/assets/com.h4x.threadspulse.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json
-ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=3758fb95718c
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=3758fb95718c
 Filename: ./pkg/3de293ed5f9a/ThreadsPulse_1.33.0+2_arm64e.deb
 Size: 807404
 MD5sum: 409169519d5946682e865f496548fba4
@@ -1374,8 +1374,8 @@ Installed-Size: 636
 Homepage: https://github.com/5hux1n/XHSNative
 Icon: https://apt.mjh.im/assets/com.huamidev.xhsnative/icon.png
 Depiction: https://apt.mjh.im/depiction/web/com.huamidev.xhsnative.html
-SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
-ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
+SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json?v=acce380f344f
+ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json?v=acce380f344f
 Filename: ./pkg/768ecd0d43a5/XHSNative-1.5+1_rootful.deb
 Size: 146004
 MD5sum: 0227349d429862880ef7279b43055e8c
@@ -1395,8 +1395,8 @@ Installed-Size: 636
 Homepage: https://github.com/5hux1n/XHSNative
 Icon: https://apt.mjh.im/assets/com.huamidev.xhsnative.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/com.huamidev.xhsnative.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.roothide.json
-ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.roothide.json
+SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.roothide.json?v=a2c0aa8d4a42
+ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.roothide.json?v=a2c0aa8d4a42
 Filename: ./pkg/8badeb8f9a09/XHSNative-1.5+1_roothide.deb
 Size: 146142
 MD5sum: 2b4b4b019e24324161981647695b2d62
@@ -1416,8 +1416,8 @@ Installed-Size: 636
 Homepage: https://github.com/5hux1n/XHSNative
 Icon: https://apt.mjh.im/assets/com.huamidev.xhsnative/icon.png
 Depiction: https://apt.mjh.im/depiction/web/com.huamidev.xhsnative.html
-SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
-ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json
+SileoDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json?v=acce380f344f
+ModernDepiction: https://apt.mjh.im/depiction/native/com.huamidev.xhsnative.json?v=acce380f344f
 Filename: ./pkg/f6fd70270bf6/XHSNative-1.5+1_rootless.deb
 Size: 145514
 MD5sum: 9f0c99e8b752815c9e1a73dd16d980e4
@@ -1436,8 +1436,8 @@ Version: 2.1.0
 Installed-Size: 1536
 Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
 Filename: ./pkg/3b427775786e/danmutool.roothide_2.1.0_iphoneos-arm64e.deb
 Size: 391364
 MD5sum: 0b157bf72ccb8cb737bfbc7b5f1492fc
@@ -1460,8 +1460,8 @@ Version: 2.1.0
 Installed-Size: 1520
 Icon: https://apt.mjh.im/assets/danmutool/icon.png
 Depiction: https://apt.mjh.im/depiction/web/danmutool.html
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
 Filename: ./pkg/2e5a7e0b7199/danmutool_2.1.0_iphoneos-arm64.deb
 Size: 387686
 MD5sum: af359e87e8f0a4865e7f39d4bb0dcb64
@@ -1483,8 +1483,8 @@ Version: 1.0.0
 Installed-Size: 92
 Icon: https://apt.mjh.im/assets/im.mjh.qishuiadkiller.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.qishuiadkiller.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.roothide.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.roothide.json
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.roothide.json?v=8a1126ff6d21
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.roothide.json?v=8a1126ff6d21
 Filename: ./pkg/849ef6ac1426/im.mjh.qishuiadkiller.roothide_1.0.0_iphoneos-arm64e.deb
 Size: 10566
 MD5sum: f078dfc05a8ab9fd952226d4446362b0
@@ -1502,8 +1502,8 @@ Version: 1.0.0
 Installed-Size: 76
 Icon: https://apt.mjh.im/assets/im.mjh.qishuiadkiller/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.qishuiadkiller.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.json
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.json?v=fa50bef19770
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.qishuiadkiller.json?v=fa50bef19770
 Filename: ./pkg/7e00f62a3a1d/im.mjh.qishuiadkiller_1.0.0_iphoneos-arm64.deb
 Size: 9924
 MD5sum: c5fa83554b5914118d3696556e108541
@@ -1528,8 +1528,8 @@ Version: 1.0.3
 Installed-Size: 6332
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
 Filename: ./pkg/dea6cb7905ae/im.mjh.wctabbarglass_1.0.3_iphoneos-arm.deb
 Size: 3181372
 MD5sum: d21ceeceab9882c3983dd7e699dc5a48
@@ -1554,8 +1554,8 @@ Version: 1.0.3
 Installed-Size: 3308
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
 Filename: ./pkg/cf7fffc0c6ae/im.mjh.wctabbarglass.roothide_1.0.3_iphoneos-arm64e.deb
 Size: 1718530
 MD5sum: 93cb3d6dc2cba146243ed8f6e299ae50
@@ -1580,8 +1580,8 @@ Version: 1.0.3
 Installed-Size: 3116
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
 Filename: ./pkg/b4dcb0f690ba/im.mjh.wctabbarglass_1.0.3_iphoneos-arm64.deb
 Size: 1575548
 MD5sum: 1aa8eb0e6ff5ca70f293b8e0ae934b4e
