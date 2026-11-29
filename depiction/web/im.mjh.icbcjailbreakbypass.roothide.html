@@ -529,18 +529,8 @@
 <a class="resource-button" href="https://t.me/junhongdevchat" rel="noopener noreferrer" target="_blank">加入 TG 群组</a>
 </div>
 <div aria-labelledby="details-tab" class="tweak_info" id="details-panel" role="tabpanel" tabindex="0"><div class="summary-box">中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。</div><div class="md_view"><p>面向中国工商银行 3.1.50，运行时注入，不修改 App 包、不重新签名。</p>
-<h2>覆盖范围</h2>
-<ul>
-<li>核心检测器返回无风险，风险回调换成空实现</li>
-<li>旧检测链的越狱判定、越狱工具、危险环境与危险链接文件返回空</li>
-<li>埋点评分中的越狱项统一归零</li>
-<li>拦截首页「安全提示」弹窗</li>
-<li>阻断危险环境触发的延迟自毁，避免无原因退出</li>
-</ul>
 <h2>安装注意</h2>
-<p>只能用插件包安装，不要手工把 dylib 放进 App 包：App 会校验包内文件完整性，改包会导致启动即崩。之前注入过的，先删掉 App 内的旧 dylib 再安装。</p>
-<h2>已知边界</h2>
-<p>只覆盖主程序，其余扩展未纳入。App 升级后类名与方法可能变化，需要重新适配。</p></div></div>
+<p>只能用插件包安装，不要手工把 dylib 放进 App 包：App 会校验包内文件完整性，改包会导致启动即崩。之前注入过的，先删掉 App 内的旧 dylib 再安装。</p></div></div>
 <div aria-labelledby="changelog-tab" class="changelog" hidden="" id="changelog-panel" role="tabpanel" tabindex="0"><div class="changelog_entry"><h4><span class="changelog_version">1.0.0</span><span class="changelog_date">2026-11-30</span></h4><div class="md_view"><p>首次发布：屏蔽工行 App 的越狱检测与「安全提示」弹窗。</p></div></div></div>
 <div class="caption center footer">junhong's repo</div>
 </div>
