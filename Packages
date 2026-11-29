@@ -1793,3 +1793,190 @@ Size: 3406748
 SHA256: ef855d04c4228047bb48f848e09b2167f4e0d09fdf0433d971f74da2daba24c0
 SHA1: ef5fb9a61318aca7b37d4ccb67008ee4f26b7f5d
 MD5sum: 2e2b290612a8263ea8813c16b3511e84
+
+Package: im.mjh.abcjailbreakbypass
+Name: 农行越狱检测屏蔽
+Description: 中国农业银行 App 屏蔽越狱检测，阻止越狱风险提示与异常终止。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 236
+Icon: https://apt.mjh.im/assets/im.mjh.abcjailbreakbypass/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.abcjailbreakbypass.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.abcjailbreakbypass.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.abcjailbreakbypass.json
+Filename: ./pkg/de179d3b34e9/im.mjh.abcjailbreakbypass_1.0.0_iphoneos-arm64.deb
+Size: 62384
+SHA256: de179d3b34e969b99a5ebff2cc1447839111f7bba38bda403047e187909fc409
+SHA1: 120f85665360daa461f82e0599f49714a326a00e
+MD5sum: 34810069eba70cddce7c31050d8bb016
+
+Package: im.mjh.abcjailbreakbypass.roothide
+Name: 农行越狱检测屏蔽 (Roothide)
+Description: 中国农业银行 App 屏蔽越狱检测，阻止越狱风险提示与异常终止。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 236
+Icon: https://apt.mjh.im/assets/im.mjh.abcjailbreakbypass.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.abcjailbreakbypass.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.abcjailbreakbypass.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.abcjailbreakbypass.roothide.json
+Filename: ./pkg/db2980994115/im.mjh.abcjailbreakbypass.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 57372
+SHA256: db2980994115b461a34d4210081822fc45ae5f38df06f60c78809bafbf42e737
+SHA1: eced672b807f14fff670b3d7d526154696975600
+MD5sum: 3006179754e78412463a1cc1dc829e8a
+
+Package: im.mjh.icbcjailbreakbypass
+Name: 工商银行越狱检测屏蔽
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 168
+Icon: https://apt.mjh.im/assets/im.mjh.icbcjailbreakbypass/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.icbcjailbreakbypass.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.icbcjailbreakbypass.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.icbcjailbreakbypass.json
+Filename: ./pkg/03bea7d33c17/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm64.deb
+Size: 22682
+SHA256: 03bea7d33c177eadcff96fa266b6839f02669c48b2be0cf1d892d8227cf55861
+SHA1: f7c79b0539669d8d12613c474a9aba16d7442757
+MD5sum: 8836dbc21ded4e0c5522a7b94db04ff9
+
+Package: im.mjh.icbcjailbreakbypass
+Name: 工商银行越狱检测屏蔽
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 184
+Icon: https://apt.mjh.im/assets/im.mjh.icbcjailbreakbypass/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.icbcjailbreakbypass.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.icbcjailbreakbypass.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.icbcjailbreakbypass.json
+Filename: ./pkg/7c457235dc94/im.mjh.icbcjailbreakbypass_1.0.0_iphoneos-arm.deb
+Size: 23382
+SHA256: 7c457235dc94fe2e2229328d305b520ac0e0d723113d353c2f00263277eff8fb
+SHA1: 952133c36b5ea3256f6bf6bdcf031a02cf196e8f
+MD5sum: b955878fe24a37284ac52d8de16b548f
+
+Package: im.mjh.icbcjailbreakbypass.roothide
+Name: 工商银行越狱检测屏蔽 (Roothide)
+Description: 中国工商银行 App 屏蔽越狱检测，阻止「安全提示」弹窗及退出进程。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 200
+Icon: https://apt.mjh.im/assets/im.mjh.icbcjailbreakbypass.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.icbcjailbreakbypass.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.icbcjailbreakbypass.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.icbcjailbreakbypass.roothide.json
+Filename: ./pkg/7f044d8042d1/im.mjh.icbcjailbreakbypass.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 28316
+SHA256: 7f044d8042d1282be0f0d7fae464afa0d457a750da20c6992379a1978c3e8a61
+SHA1: beccb2d79645c4bbef5a21b49a9533afc5a228f2
+MD5sum: bc57c3f04671a2b675f82773a5285cf5
+
+Package: im.mjh.appbuyer
+Name: AppBuyer
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.2
+Icon: https://apt.mjh.im/assets/im.mjh.appbuyer/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.appbuyer.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.appbuyer.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.appbuyer.json
+Filename: ./pkg/7852f268be99/im.mjh.appbuyer_1.0.2_iphoneos-arm64.deb
+Size: 1131836
+SHA256: 7852f268be9951ed4f9d270df13933c283577ecc32de01fe0d36db5397bc70fc
+SHA1: ef026437450a7f5d71e33898224435ad189e9644
+MD5sum: 43638a70a4cf26dc7370714901588a85
+
+Package: im.mjh.appbuyer
+Name: AppBuyer
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0.2
+Icon: https://apt.mjh.im/assets/im.mjh.appbuyer/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.appbuyer.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.appbuyer.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.appbuyer.json
+Filename: ./pkg/2a58917770df/im.mjh.appbuyer_1.0.2_iphoneos-arm.deb
+Size: 1132030
+SHA256: 2a58917770dfa5af76d2e5f0215f49ee2ef011ef0e7e5590e12a68b10f691a83
+SHA1: 01ce7f219e3dc9245626ba21e5e44cfac2d67568
+MD5sum: da937e7acc0716c354566738b01ac1a5
+
+Package: im.mjh.appbuyer.roothide
+Name: AppBuyer (Roothide)
+Description: 在系统商店购买流程中调整兼容性信息，辅助获取应用许可。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.2
+Icon: https://apt.mjh.im/assets/im.mjh.appbuyer.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.appbuyer.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.appbuyer.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.appbuyer.roothide.json
+Filename: ./pkg/fb4e9eb722bb/im.mjh.appbuyer.roothide_1.0.2_iphoneos-arm64e.deb
+Size: 1131632
+SHA256: fb4e9eb722bbb96df9504d0f3715e1a3faeb3cbba676f8ecf61817a4ed9ee5a9
+SHA1: bfe8a17ae13b350afd8723e91c290842fbe5074c
+MD5sum: 2e6dcb6a28c43e59e00abe921039e264
+
+Package: im.mjh.spdbadblock
+Name: 浦大喜奔去开屏广告
+Description: 浦大喜奔 App 屏蔽越狱检测，移除开屏广告。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 0.2.0
+Installed-Size: 92
+Icon: https://apt.mjh.im/assets/im.mjh.spdbadblock/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.spdbadblock.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.spdbadblock.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.spdbadblock.json
+Filename: ./pkg/bc4633df43d2/im.mjh.spdbadblock_0.2.0_iphoneos-arm64.deb
+Size: 26964
+SHA256: bc4633df43d2da81309387b7264812687e12c244e92b359ac981e288445fde01
+SHA1: cb9dc6c28600cc9db16bccfff0d57451c9249092
+MD5sum: 0d7915942d36446bc1f3c77c3f1e807d
+
+Package: im.mjh.spdbadblock.roothide
+Name: 浦大喜奔去开屏广告 (Roothide)
+Description: 浦大喜奔 App 屏蔽越狱检测，移除开屏广告。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 0.2.0
+Installed-Size: 92
+Icon: https://apt.mjh.im/assets/im.mjh.spdbadblock.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.spdbadblock.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.spdbadblock.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.spdbadblock.roothide.json
+Filename: ./pkg/162a632ff3e6/im.mjh.spdbadblock.roothide_0.2.0_iphoneos-arm64e.deb
+Size: 23052
+SHA256: 162a632ff3e67c8fdac671bd07edbde85a0f301fd167920631bfb61ec6cb8d68
+SHA1: 050f2870d6b512ac672d8a724c1759441d092ea0
+MD5sum: 269127939ac95eaf346a3af9072f88bd
