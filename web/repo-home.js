@@ -23,7 +23,7 @@
         var count = 0;
         var otherResults = [];
         panels.forEach(function (panel) {
-            panel.hidden = panel.dataset.sectionName !== active.dataset.environment;
+            panel.hidden = panel.dataset.sectionName.toLowerCase() !== active.dataset.environment.toLowerCase();
             var matches = panel.querySelectorAll('.package-entry:not([hidden])').length;
             if (!panel.hidden) count += matches;
             else if (matches) otherResults.push(panel.dataset.sectionName + ' ' + matches + ' 个');
