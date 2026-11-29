@@ -850,9 +850,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.myeyeclean/icon.png
 Architecture: iphoneos-arm64
 Version: 0.2.0
 Installed-Size: 168
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.myeyeclean.html?v=791eefeb3bed
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.json?v=533a6e3e5dca
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.json?v=533a6e3e5dca
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.myeyeclean.html?v=63241adf28dc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.json?v=59a69d0bc686
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.json?v=59a69d0bc686
 Filename: ./pkg/27048d8fa3ae/im.mjh.myeyeclean_0.2.0-1_iphoneos-arm64.deb
 Size: 7856
 MD5sum: 33eaa0952433691f9ecb43a5aa014008
@@ -870,9 +870,9 @@ Icon: https://apt.mjh.im/assets/im.mjh.myeyeclean.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 0.2.0
 Installed-Size: 168
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.myeyeclean.roothide.html?v=3c3275e77537
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.roothide.json?v=533a6e3e5dca
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.roothide.json?v=533a6e3e5dca
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.myeyeclean.roothide.html?v=f9d990ac839e
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.roothide.json?v=5adab5fe5c9a
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.myeyeclean.roothide.json?v=5adab5fe5c9a
 Filename: ./pkg/c429f309c375/im.mjh.myeyeclean_0.2.0-2_iphoneos-arm64e.deb
 Size: 7818
 MD5sum: 83296c94d2e4bbbb8aee8cc1acc8a440
