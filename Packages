@@ -414,8 +414,8 @@ Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度�
 Author: Junhong
 Name: 虚拟权限 · Fake Permission
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=bc7b19bd0f16
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=1f4f07fa47f0
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=1f4f07fa47f0
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=b82224179bd7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=b82224179bd7
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
 
 Package: im.mjh.fakeperm.roothide
@@ -434,8 +434,8 @@ Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度�
 Author: Junhong
 Name: 虚拟权限 · Fake Permission (Roothide)
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=a7e4eda33de8
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=2f20622ff587
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=2f20622ff587
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=10dee4c5f671
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=10dee4c5f671
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
 
 Package: im.mjh.wclocate
@@ -454,8 +454,8 @@ Description: 微信虚拟定位 — 支持巨魔/越狱/证书自签，地图选
 Author: Junhong
 Name: 微信虚拟定位
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.wclocate.html?v=7ad8e6560058
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wclocate.json?v=78f13689b396
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wclocate.json?v=78f13689b396
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wclocate.json?v=efce6aedb3e5
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wclocate.json?v=efce6aedb3e5
 Icon: https://apt.mjh.im/assets/im.mjh.wclocate/icon.png
 
 Package: im.mjh.fakenotify
@@ -920,8 +920,8 @@ MD5sum: f4942545ea2f090a178dfea29802c2c1
 SHA1: 12bb3a8cbcae288b5b409346ebde5e307c5d031f
 SHA256: fd818d647c6260ee3ba659f85ec43806994b3c8c54cc39bef59a69ed76b068f4
 Depiction: https://apt.mjh.im/depiction/web/fanqiefn.roothide.html?v=f4e6b3c3cbee
-SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=371d193ec4ad
-ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=371d193ec4ad
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=d2536e4b134c
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=d2536e4b134c
 Icon: https://apt.mjh.im/assets/fanqiefn.roothide/icon.png
 
 Package: im.mjh.xiaoyingclean
@@ -1096,9 +1096,9 @@ Size: 216088
 MD5sum: 948352ebce76edb31b673f353170e7ae
 SHA1: 8bf05a0a0f69f244683d4aaa10d86bb7a87f0397
 SHA256: ee8c72bb5f3ca50639d82e54e0f1d764d667ce432b15ef01a140e312dc4abb8b
-Depiction: https://apt.mjh.im/depiction/web/com.mjh.threadsglass.html?v=2c828f2ea23d
-SileoDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.json?v=a48a69311c47
-ModernDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.json?v=a48a69311c47
+Depiction: https://apt.mjh.im/depiction/web/com.mjh.threadsglass.html?v=85268a03c016
+SileoDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.json?v=23ceb2f57c07
+ModernDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.json?v=23ceb2f57c07
 
 Package: com.mjh.threadsglass.roothide
 Name: Threads 仿液态玻璃 (Roothide)
@@ -1114,9 +1114,9 @@ Size: 218458
 MD5sum: 767684a93c70be65663fee46e6f52039
 SHA1: 0d98f89267f671e3d465049036000c7042d100e9
 SHA256: 78927b280ed5f2c5be19ae5d19ade2531d03065297de2ffc854037c93a1dfc91
-Depiction: https://apt.mjh.im/depiction/web/com.mjh.threadsglass.roothide.html?v=8b200170ed9d
-SileoDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.roothide.json?v=a48a69311c47
-ModernDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.roothide.json?v=a48a69311c47
+Depiction: https://apt.mjh.im/depiction/web/com.mjh.threadsglass.roothide.html?v=8f44035aefec
+SileoDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.roothide.json?v=615d0c140198
+ModernDepiction: https://apt.mjh.im/depiction/native/com.mjh.threadsglass.roothide.json?v=615d0c140198
 
 Package: hongguofn
 Version: 2.2.8
