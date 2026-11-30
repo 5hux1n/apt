@@ -2045,17 +2045,17 @@ Maintainer: Junhong
 Author: Junhong
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 1.0.7
-Installed-Size: 208
+Version: 1.0.0
+Installed-Size: 480
 Icon: https://apt.mjh.im/assets/im.mjh.ccbjailbreakshield/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.ccbjailbreakshield.html
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.json
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.json
-Filename: ./pkg/4addbc9647d8/im.mjh.ccbjailbreakshield_1.0.7_iphoneos-arm64.deb
-Size: 20788
-SHA256: 4addbc9647d89370e0ee32d0180efa8d6e0441542e37c149d66351f5e26f06ac
-SHA1: 3858988932d73ff3f181cb57c7dadc08d3cabe79
-MD5sum: b18338cef1aaa45b2524b8e8468677a4
+Filename: ./pkg/a79acbd658bb/im.mjh.ccbjailbreakshield_1.0.0_iphoneos-arm64.deb
+Size: 191134
+SHA256: a79acbd658bb9845c166d9e5cec5dbd85e23a807bc179c465d0a17e35835fd7f
+SHA1: c61c071394d04f67a6400e4d633145ce4b68928d
+MD5sum: 641bdb9c564af4e3324fcc0f7604147f
 
 Package: im.mjh.ccbjailbreakshield.roothide
 Name: 建行越狱检测屏蔽 (Roothide)
@@ -2064,14 +2064,14 @@ Maintainer: Junhong
 Author: Junhong
 Section: Tweaks
 Architecture: iphoneos-arm64e
-Version: 1.0.7
-Installed-Size: 208
+Version: 1.0.0
+Installed-Size: 464
 Icon: https://apt.mjh.im/assets/im.mjh.ccbjailbreakshield.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.ccbjailbreakshield.roothide.html
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.roothide.json
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.roothide.json
-Filename: ./pkg/42252a6ca676/im.mjh.ccbjailbreakshield.roothide_1.0.7_iphoneos-arm64e.deb
-Size: 20712
-SHA256: 42252a6ca676bb6ccb0cb6d8d0cbfe714f8ff842ea171768b2b63ceb181d7cc2
-SHA1: aacd0aff9428fc6743915ca58aa030f0e9e2482c
-MD5sum: 89260427037934a51afd2b4ee7cf881e
+Filename: ./pkg/971b2a0ddeac/im.mjh.ccbjailbreakshield.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 191236
+SHA256: 971b2a0ddeac52ebb28f3ceef75cb521ab2e18d83c300e35169fbb835a1b5c25
+SHA1: 34d0e1f908e4a7e76f7c63fd2e99d2ff794fbfe2
+MD5sum: 2e4b002d581e53ded6b6da8bffc6df0b
