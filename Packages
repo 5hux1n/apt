@@ -1988,17 +1988,17 @@ Maintainer: Junhong
 Author: Junhong
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 1.0.3
+Version: 1.0.4
 Installed-Size: 496
 Icon: https://apt.mjh.im/assets/im.mjh.ccbjailbreakshield/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.ccbjailbreakshield.html
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.json
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.json
-Filename: ./pkg/8b6c4dc431de/im.mjh.ccbjailbreakshield_1.0.3_iphoneos-arm64.deb
-Size: 205854
-SHA256: 8b6c4dc431de1aca22c641b5e6b95742aff7c58931be62fa6b2279fa567da56f
-SHA1: 50c9176433f9048e897e641e8956dbc8ea603200
-MD5sum: 1e3155a5459a4d768f74b8b8afa89058
+Filename: ./pkg/1dba92b4966d/im.mjh.ccbjailbreakshield_1.0.4_iphoneos-arm64.deb
+Size: 206954
+SHA256: 1dba92b4966de8a051ffe80a65b42d7affe40e734257ee01436d4e18a78501e5
+SHA1: 7311af0807faaa47c7238e6607098753d1e5634b
+MD5sum: 6aa455a4a97d8d3ee58ce9f085ee479f
 
 Package: im.mjh.ccbjailbreakshield.roothide
 Name: 建行越狱检测屏蔽 (Roothide)
@@ -2007,14 +2007,14 @@ Maintainer: Junhong
 Author: Junhong
 Section: Tweaks
 Architecture: iphoneos-arm64e
-Version: 1.0.3
-Installed-Size: 480
+Version: 1.0.4
+Installed-Size: 512
 Icon: https://apt.mjh.im/assets/im.mjh.ccbjailbreakshield.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.ccbjailbreakshield.roothide.html
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.roothide.json
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.roothide.json
-Filename: ./pkg/0d38251975d7/im.mjh.ccbjailbreakshield.roothide_1.0.3_iphoneos-arm64e.deb
-Size: 200326
-SHA256: 0d38251975d787b180ad51d501a782db388b62c7d3058331bbd7b03bf4ef5636
-SHA1: 10f724d0a72e45e07f4ae91617ea2e5064f6265c
-MD5sum: a6b98a902b09a1fd8f6a1da7ef5ebdd1
+Filename: ./pkg/5cc9225a0d3e/im.mjh.ccbjailbreakshield.roothide_1.0.4_iphoneos-arm64e.deb
+Size: 217624
+SHA256: 5cc9225a0d3e2440d2c683e0af229ff38afc495d1e3f6f85060c6cf3e2f6ba3c
+SHA1: 8ddb662667334bd02d9f39efb22d7398a2c6baee
+MD5sum: a464b6b3a91bd94aa74358059463080f
