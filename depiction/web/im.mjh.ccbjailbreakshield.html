@@ -515,7 +515,7 @@
 <img alt="建行越狱检测屏蔽 图标" height="75" src="../../assets/im.mjh.ccbjailbreakshield/icon.png" width="75"/>
 <div class="package_info">
 <h1 class="package_name">建行越狱检测屏蔽</h1>
-<div aria-label="版本与适配信息" class="detail-tags"><span class="detail-tag">v1.0.0</span><span class="detail-tag">Rootless</span><span class="detail-tag">iOS 15.0+</span></div>
+<div aria-label="版本与适配信息" class="detail-tags"><span class="detail-tag">v1.0.1</span><span class="detail-tag">Rootless</span><span class="detail-tag">iOS 15.0+</span></div>
 <p class="detail-updated">更新时间：2026-11-30</p>
 </div>
 </div>
@@ -531,7 +531,7 @@
 <div aria-labelledby="details-tab" class="tweak_info" id="details-panel" role="tabpanel" tabindex="0"><div class="summary-box">基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入</div><div class="md_view"><p>面向中国建设银行 9.8.22，运行时注入，不修改 App 包、不重新签名。</p>
 <h2>兼容</h2>
 <p>只通过越狱插件安装，不支持巨魔 / IPA 注入。</p></div></div>
-<div aria-labelledby="changelog-tab" class="changelog" hidden="" id="changelog-panel" role="tabpanel" tabindex="0"><div class="changelog_entry"><h4><span class="changelog_version">1.0.0</span><span class="changelog_date">2026-11-30</span></h4><div class="md_view"><p>首次发布：屏蔽建行 App 的越狱检测与风险提示，运行时注入，不修改 App 包。</p></div></div></div>
+<div aria-labelledby="changelog-tab" class="changelog" hidden="" id="changelog-panel" role="tabpanel" tabindex="0"><div class="changelog_entry"><h4><span class="changelog_version">1.0.1</span><span class="changelog_date">2026-11-30</span></h4><div class="md_view"><p>修复启动即闪退：App 在 dyld 初始化期会用 hmacSHA*DataWithKey_: 进入原生保护链做镜像归属核验，部分设备在这一步直接终止；现改为直接计算摘要，跳过该保护调用。</p></div></div><div class="changelog_entry"><h4><span class="changelog_version">1.0.0</span><span class="changelog_date">2026-11-30</span></h4><div class="md_view"><p>首次发布：屏蔽建行 App 的越狱检测与风险提示，运行时注入，不修改 App 包。</p></div></div></div>
 <div class="caption center footer">junhong's repo</div>
 </div>
 </body>
