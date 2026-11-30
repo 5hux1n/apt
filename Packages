@@ -1980,3 +1980,41 @@ Size: 23052
 SHA256: 162a632ff3e67c8fdac671bd07edbde85a0f301fd167920631bfb61ec6cb8d68
 SHA1: 050f2870d6b512ac672d8a724c1759441d092ea0
 MD5sum: 269127939ac95eaf346a3af9072f88bd
+
+Package: im.mjh.ccbjailbreakshield
+Name: 建行越狱检测屏蔽
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 480
+Icon: https://apt.mjh.im/assets/im.mjh.ccbjailbreakshield/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.ccbjailbreakshield.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.json
+Filename: ./pkg/a79acbd658bb/im.mjh.ccbjailbreakshield_1.0.0_iphoneos-arm64.deb
+Size: 191134
+SHA256: a79acbd658bb9845c166d9e5cec5dbd85e23a807bc179c465d0a17e35835fd7f
+SHA1: c61c071394d04f67a6400e4d633145ce4b68928d
+MD5sum: 641bdb9c564af4e3324fcc0f7604147f
+
+Package: im.mjh.ccbjailbreakshield.roothide
+Name: 建行越狱检测屏蔽 (Roothide)
+Description: 基于最新版 9.8.22 版本 APP 开发，屏蔽越狱检测，不支持巨魔注入
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 464
+Icon: https://apt.mjh.im/assets/im.mjh.ccbjailbreakshield.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.ccbjailbreakshield.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.ccbjailbreakshield.roothide.json
+Filename: ./pkg/971b2a0ddeac/im.mjh.ccbjailbreakshield.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 191236
+SHA256: 971b2a0ddeac52ebb28f3ceef75cb521ab2e18d83c300e35169fbb835a1b5c25
+SHA1: 34d0e1f908e4a7e76f7c63fd2e99d2ff794fbfe2
+MD5sum: 2e4b002d581e53ded6b6da8bffc6df0b
