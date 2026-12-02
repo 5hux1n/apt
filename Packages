@@ -1804,17 +1804,17 @@ Author: Junhong
 Section: Tweaks
 Depends: firmware (>= 14.0), preferenceloader
 Architecture: iphoneos-arm
-Version: 9.0.2
-Installed-Size: 7596
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=74e06e311899
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+Version: 9.0.3
+Installed-Size: 7564
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ce7f6c0b3bb6
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
-Filename: ./pkg/f756c7749205/虚拟权限_9.0.2_rootful.deb
-Size: 3416892
-SHA256: f756c7749205163eccd0a0f3c46b1201a0f4923057b3bd2a80cebee146280a56
-SHA1: 56bf1e68dd0fe219492b37244093ff68a26aa3dd
-MD5sum: f5e1a5268c2359f91d0532ccbf97b83f
+Filename: ./pkg/11713f67f19d/虚拟权限_9.0.3_rootful.deb
+Size: 3406052
+SHA256: 11713f67f19d87e02f6e045eba7e5bf8d54b24282e91b2a5e4fcbb2f0ba91d78
+SHA1: 99e8343f4f987cf6eef7158552c977ac1a29b728
+MD5sum: 95a5cc5d15a4a0fc9330036e42ef4d7e
 
 Package: im.mjh.fakeperm
 Name: 虚拟权限 · Fake Permission
@@ -1826,17 +1826,17 @@ Author: Junhong
 Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader
 Architecture: iphoneos-arm64
-Version: 9.0.2
-Installed-Size: 7580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=74e06e311899
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+Version: 9.0.3
+Installed-Size: 7596
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ce7f6c0b3bb6
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
-Filename: ./pkg/8d9ab4df4fff/虚拟权限_9.0.2_rootless.deb
-Size: 3408512
-SHA256: 8d9ab4df4fff359d6af553d83359d5a6304da9a40caa49565583924578091eb8
-SHA1: 12705737608ef8416cc6a8c88a7572828ce8397e
-MD5sum: 94ecef86fa478dd70e5ba9d353642693
+Filename: ./pkg/abeac4e924a0/虚拟权限_9.0.3_rootless.deb
+Size: 3419568
+SHA256: abeac4e924a0d9718833dc5903f627ab6e3c21ffe4ce5aba46cce3b0e3b67d95
+SHA1: 1577d98c449c1c6168c18df09037ce2ea2f99cf2
+MD5sum: 0894150a2b1a1b1019f867f68ff36597
 
 Package: im.mjh.fakeperm.roothide
 Name: 虚拟权限 · Fake Permission (Roothide)
@@ -1848,17 +1848,17 @@ Author: Junhong
 Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader
 Architecture: iphoneos-arm64e
-Version: 9.0.2
-Installed-Size: 7564
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=16ff3ad69f27
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
+Version: 9.0.3
+Installed-Size: 7580
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=34fb4d8087fe
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=8da21a9f29da
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=8da21a9f29da
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
-Filename: ./pkg/ef855d04c422/虚拟权限_9.0.2_roothide.deb
-Size: 3406748
-SHA256: ef855d04c4228047bb48f848e09b2167f4e0d09fdf0433d971f74da2daba24c0
-SHA1: ef5fb9a61318aca7b37d4ccb67008ee4f26b7f5d
-MD5sum: 2e2b290612a8263ea8813c16b3511e84
+Filename: ./pkg/40310a2950a4/虚拟权限_9.0.3_roothide.deb
+Size: 3414080
+SHA256: 40310a2950a4195374e9cde2a9719eeaecc64a241e1400c83a202aa8bece34aa
+SHA1: b9ab34e61d858e9118ca29816139f802ad4b52c8
+MD5sum: 81529fe9d8efcfc6e9721b0b24438a4a
 
 Package: im.mjh.abcjailbreakbypass
 Name: 农行越狱检测屏蔽
