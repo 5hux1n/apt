@@ -1,3 +1,31 @@
+Package: im.mjh.uuvipunlock
+Name: uu 远程会员解锁
+Description: uu 远程会员解锁，基于最新版4.49.2开发，解锁切换画质，高帧率。全球远控中转节点，自定义/vip隐私屏保等 svip 功能。
+Author: Junhong
+Maintainer: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 228
+Filename: ./pkg/fe613b3b0925/UUVipUnlock_1.0.0_arm64.deb
+Size: 52808
+MD5sum: b592ca443abdbf25af18ff2ec2c01fbc
+SHA256: fe613b3b09251f295c04e2d8e25e8676aebeb39fd83636b92451bb10bb9e0be5
+
+Package: im.mjh.uuvipunlock.roothide
+Name: uu 远程会员解锁 (Roothide)
+Description: uu 远程会员解锁，基于最新版4.49.2开发，解锁切换画质，高帧率。全球远控中转节点，自定义/vip隐私屏保等 svip 功能。
+Author: Junhong
+Maintainer: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 228
+Filename: ./pkg/6cf8cd58cf34/UUVipUnlock_1.0.0_arm64e.deb
+Size: 53214
+MD5sum: 627f80b726b3bf0a9db8bdba5b79d9d0
+SHA256: 6cf8cd58cf3467ac19cfce0bdeca29e3e6ff10e9fec6594c180f5bdad9912fa3
+
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手 Rootful
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
