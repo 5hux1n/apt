@@ -2141,3 +2141,60 @@ Size: 191236
 SHA256: 971b2a0ddeac52ebb28f3ceef75cb521ab2e18d83c300e35169fbb835a1b5c25
 SHA1: 34d0e1f908e4a7e76f7c63fd2e99d2ff794fbfe2
 MD5sum: 2e4b002d581e53ded6b6da8bffc6df0b
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.2.8
+Installed-Size: 2632
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=4fd022d5a8aa
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/4d1435efc172/XianYuHelper_3.2.8_rootful.deb
+Size: 884990
+SHA256: 4d1435efc17294d19381fef83d60f9f283cdd5a936b3bfca725ec83cb79f7ebc
+SHA1: 88d98e7753d0c4e8cfd90fbf03b5b83843f93732
+MD5sum: 4c86237fcc6a2420bb36c14cf04d3ac6
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.2.8
+Installed-Size: 2648
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=4fd022d5a8aa
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/9adda6930187/XianYuHelper_3.2.8_rootless.deb
+Size: 885316
+SHA256: 9adda6930187e174073e23a274ce51f26af029a781c3d7d2c9198f1b3a8bdf8b
+SHA1: 3e818196ac626d4fa4d6a863de004236a615754a
+MD5sum: ac156829654bacc9e731278d79efbee3
+
+Package: im.mjh.xianyuadblock.roothide
+Name: 闲鱼助手 (Roothide)
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.2.8
+Installed-Size: 2648
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=0c44110a198c
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3b8a56db26f1
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3b8a56db26f1
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
+Filename: ./pkg/c3535afee629/XianYuHelper_3.2.8_roothide.deb
+Size: 882864
+SHA256: c3535afee6298d853832c3fe792e2c3a7915a787d2d805f703d437e72facc532
+SHA1: a83e27961a98b6cfc0681554ea15d83ef0421595
+MD5sum: e7a199f5d9271f6eab8686dd235702e1
