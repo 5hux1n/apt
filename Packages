@@ -2237,7 +2237,7 @@ SHA1: d4598b86a01df3fbac342cea2618c9cddad35481
 SHA256: 862bddc0d60697b31e3fc75f1344899993a47290081e6076cc5a300340afb9f4
 
 Package: im.mjh.gifclean.roothide
-Name: GIF净化 (Roothide)
+Name: GIF Master 净化 (Roothide)
 Description: 去除启动广告和水印
 Maintainer: Junhong
 Author: Junhong
@@ -2248,8 +2248,8 @@ Icon: https://apt.mjh.im/assets/im.mjh.gifclean.roothide/icon.png
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.gifclean.roothide.html
 SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.gifclean.roothide.json
 ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.gifclean.roothide.json
-Filename: ./pkg/bfa7b9b0445c/im.mjh.gifclean.roothide_1.0.0_iphoneos-arm64e.deb
-Size: 25254
-MD5sum: 2fc9fddbf9b896788a7ec695092ad87e
-SHA1: 37f475af1a43097696515d2a7df524c85823dc6a
-SHA256: bfa7b9b0445c1044b447cf001f4d3b1d738b76a62c5697e5e1f05e78a66d3311
+Filename: ./pkg/e12b8ad04e79/im.mjh.gifclean.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 25270
+MD5sum: 466ddf15bd2ce84de66077db3814bfe3
+SHA1: 05c34c02580a62b4e62f2f9c4acfad6b617b1e5a
+SHA256: e12b8ad04e794a63c037acc166a046293276d9ef9a9086051ca638cc48c7b014
