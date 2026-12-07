@@ -2198,3 +2198,58 @@ Size: 882864
 SHA256: c3535afee6298d853832c3fe792e2c3a7915a787d2d805f703d437e72facc532
 SHA1: a83e27961a98b6cfc0681554ea15d83ef0421595
 MD5sum: e7a199f5d9271f6eab8686dd235702e1
+
+Package: im.mjh.tgm
+Name: TGM
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
+Filename: ./pkg/f0480af1e42e/im.mjh.tgm_1.0.0_iphoneos-arm64.deb
+Size: 2270132
+MD5sum: f8b313fe5f450f0c97ebd10fe458a1a5
+SHA1: 3b8dba8e17fe32b1a84c8ee343bfb51964cb9f63
+SHA256: f0480af1e42e1c3459486a3925e7d276bb3fc0de7f5dd10c2401aab96f0ef1e3
+
+Package: im.mjh.duolingofocus.roothide
+Name: 多邻国专注 (Roothide)
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 212
+Icon: https://apt.mjh.im/assets/im.mjh.duolingofocus.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.duolingofocus.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.duolingofocus.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.duolingofocus.roothide.json
+Filename: ./pkg/862bddc0d606/im.mjh.duolingofocus.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 18426
+MD5sum: dc2a3a3560ecb874d4b39f7a15ea5258
+SHA1: d4598b86a01df3fbac342cea2618c9cddad35481
+SHA256: 862bddc0d60697b31e3fc75f1344899993a47290081e6076cc5a300340afb9f4
+
+Package: im.mjh.gifclean.roothide
+Name: GIF净化 (Roothide)
+Description: 去除启动广告和水印
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Icon: https://apt.mjh.im/assets/im.mjh.gifclean.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.gifclean.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.gifclean.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.gifclean.roothide.json
+Filename: ./pkg/bfa7b9b0445c/im.mjh.gifclean.roothide_1.0.0_iphoneos-arm64e.deb
+Size: 25254
+MD5sum: 2fc9fddbf9b896788a7ec695092ad87e
+SHA1: 37f475af1a43097696515d2a7df524c85823dc6a
+SHA256: bfa7b9b0445c1044b447cf001f4d3b1d738b76a62c5697e5e1f05e78a66d3311
