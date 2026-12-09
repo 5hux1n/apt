@@ -1761,18 +1761,18 @@ Author: Junhong
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Section: Tweaks
 Architecture: iphoneos-arm64e
-Version: 2.2.12
-Installed-Size: 15824
+Version: 2.2.13
+Installed-Size: 16016
 Homepage: https://hongguo.goforit.si
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=502971e63bd0
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=ba04a5f1fd8e
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=42b96aa4e5fd
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=42b96aa4e5fd
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
-Filename: ./pkg/52840732c2ea/红果净化_2.2.12_roothide.deb
-Size: 8045222
-SHA256: 52840732c2ea33d7ef254fd2a2d4783c0538f8c1ba613e96f9a6d9ca47606a8a
-SHA1: 62bedce634cfd45dd1f9bae77a956b2a06121ee2
-MD5sum: 54000e70b0a030d9f9bab882e977e912
+Filename: ./pkg/1e961ec6406f/红果净化_2.2.13_roothide.deb
+Size: 8138978
+MD5sum: 72388480ef6ce21b016c4ca810491654
+SHA1: c03d953d96fec2493224d15a97dcc8e1a5eda857
+SHA256: 1e961ec6406f35715e8bc344d2f28ff92f35713078a8825cce6dd191494c3963
 
 Package: hongguofn
 Name: 红果净化
@@ -1781,18 +1781,18 @@ Author: Junhong
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 2.2.12
-Installed-Size: 16128
+Version: 2.2.13
+Installed-Size: 16112
 Homepage: https://hongguo.goforit.si
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=87c7155b3345
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ccbbdb35e349
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=7716a22c44c4
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=7716a22c44c4
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
-Filename: ./pkg/eaccff7bd6d9/红果净化_2.2.12_rootless.deb
-Size: 8183038
-SHA256: eaccff7bd6d90ae1fb91e239ffa4e672ec1d7233a9a9ce18900ab11302e85111
-SHA1: 309da0976c3d5534c0ee364d25f84048fb3ec24b
-MD5sum: 9f6538af9a5e77ee1509e5f7ece52192
+Filename: ./pkg/57c21137f468/红果净化_2.2.13_rootless.deb
+Size: 8173782
+MD5sum: cac7362e3be4b7cb63d48528abc60526
+SHA1: be922d8a57d7ffe8e0232e63c6d2965dce395373
+SHA256: 57c21137f468b1ab8a9c0d33ee222044935d8974d70da12b323a8a8c431ce23b
 
 Package: im.mjh.fakeperm
 Name: 虚拟权限 · Fake Permission
@@ -2149,17 +2149,17 @@ Author: junhong
 Maintainer: junhong
 Section: Tweaks
 Architecture: iphoneos-arm
-Version: 3.2.8
-Installed-Size: 2632
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=4fd022d5a8aa
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
+Version: 3.2.9
+Installed-Size: 2716
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=dc289fcd126a
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ffcf237eba87
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ffcf237eba87
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: ./pkg/4d1435efc172/XianYuHelper_3.2.8_rootful.deb
-Size: 884990
-SHA256: 4d1435efc17294d19381fef83d60f9f283cdd5a936b3bfca725ec83cb79f7ebc
-SHA1: 88d98e7753d0c4e8cfd90fbf03b5b83843f93732
-MD5sum: 4c86237fcc6a2420bb36c14cf04d3ac6
+Filename: ./pkg/795d5e4beb9b/闲鱼助手Rootful_3.2.9_arm64.deb
+Size: 906720
+MD5sum: 1ab81f2d2bc7f6c8892559002d4de787
+SHA1: 668ffe8e5bcfa96ae900ea90adfa63dff0e53c2a
+SHA256: 795d5e4beb9b610125d45bbcb78497a98147a8dcdf660ea1304517883df6a93f
 
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手
@@ -2168,17 +2168,17 @@ Author: junhong
 Maintainer: junhong
 Section: Tweaks
 Architecture: iphoneos-arm64
-Version: 3.2.8
-Installed-Size: 2648
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=4fd022d5a8aa
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=4a2625b8891e
+Version: 3.2.9
+Installed-Size: 2716
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=dc289fcd126a
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ffcf237eba87
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=ffcf237eba87
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
-Filename: ./pkg/9adda6930187/XianYuHelper_3.2.8_rootless.deb
-Size: 885316
-SHA256: 9adda6930187e174073e23a274ce51f26af029a781c3d7d2c9198f1b3a8bdf8b
-SHA1: 3e818196ac626d4fa4d6a863de004236a615754a
-MD5sum: ac156829654bacc9e731278d79efbee3
+Filename: ./pkg/8eede01ec6b4/闲鱼助手_3.2.9_arm64.deb
+Size: 903412
+MD5sum: 9760b6cff9aec894ff74c9950b51cea8
+SHA1: 15296139e70ef42d5c83e3ca1658d9cd85f112b2
+SHA256: 8eede01ec6b4696157f0b0ecfe4a929c9920606226f954ea491e4ac85cd4f1de
 
 Package: im.mjh.xianyuadblock.roothide
 Name: 闲鱼助手 (Roothide)
@@ -2187,35 +2187,17 @@ Author: junhong
 Maintainer: junhong
 Section: Tweaks
 Architecture: iphoneos-arm64e
-Version: 3.2.8
-Installed-Size: 2648
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=0c44110a198c
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3b8a56db26f1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=3b8a56db26f1
+Version: 3.2.9
+Installed-Size: 2716
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=8246791a080d
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=b63947597c77
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=b63947597c77
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
-Filename: ./pkg/c3535afee629/XianYuHelper_3.2.8_roothide.deb
-Size: 882864
-SHA256: c3535afee6298d853832c3fe792e2c3a7915a787d2d805f703d437e72facc532
-SHA1: a83e27961a98b6cfc0681554ea15d83ef0421595
-MD5sum: e7a199f5d9271f6eab8686dd235702e1
-
-Package: im.mjh.tgm
-Name: TGM
-Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
-Maintainer: Junhong
-Author: Junhong
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 1.0.0
-Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
-Filename: ./pkg/f0480af1e42e/im.mjh.tgm_1.0.0_iphoneos-arm64.deb
-Size: 2270132
-MD5sum: f8b313fe5f450f0c97ebd10fe458a1a5
-SHA1: 3b8dba8e17fe32b1a84c8ee343bfb51964cb9f63
-SHA256: f0480af1e42e1c3459486a3925e7d276bb3fc0de7f5dd10c2401aab96f0ef1e3
+Filename: ./pkg/f0d75e964001/闲鱼助手_3.2.9_arm64e.deb
+Size: 904778
+MD5sum: b632b69e96149424d97f2482f0d07a34
+SHA1: cfd96968bd3e3b86966d71d08018631bf28b0f97
+SHA256: f0d75e96400151a1e47c7a742371ce5090642dff21db06773884d270ec613fdc
 
 Package: im.mjh.duolingofocus.roothide
 Name: 多邻国专注 (Roothide)
@@ -2253,3 +2235,76 @@ Size: 25270
 MD5sum: 466ddf15bd2ce84de66077db3814bfe3
 SHA1: 05c34c02580a62b4e62f2f9c4acfad6b617b1e5a
 SHA256: e12b8ad04e794a63c037acc166a046293276d9ef9a9086051ca638cc48c7b014
+
+Package: im.mjh.tgm
+Name: TGM
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
+Filename: ./pkg/1451187ea789/im.mjh.tgm_1.1.0_iphoneos-arm64.deb
+Size: 2107264
+MD5sum: 889072730fa6f6eeb8c06adfd1a7dda3
+SHA1: 2ab97031a495d20a625443cca0cadb0761fa0490
+SHA256: 1451187ea7891d79bbf93b3a2176da4a5da72c1860a1d6fce9ce557a50818039
+
+Package: im.mjh.tgm.roothide
+Name: TGM (Roothide)
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Icon: https://apt.mjh.im/assets/im.mjh.tgm.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json
+Filename: ./pkg/c1078bd28b32/im.mjh.tgm.roothide_1.1.0_iphoneos-arm64e.deb
+Size: 2108436
+MD5sum: 9b942ebc07a8b5ec31a16e147d66459a
+SHA1: 01ee90ec6e2849d530e3b756ca42894473a95f05
+SHA256: c1078bd28b32cda9f7ee7c0854f51b9c8a59c04b1e6a1128c30889b7bdcf80bb
+
+Package: im.mjh.duolingofocus
+Name: 多邻国专注
+Description: 减少学习结算广告与会员推广，提供学习不扣能量开关。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 212
+Icon: https://apt.mjh.im/assets/im.mjh.duolingofocus/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.duolingofocus.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.duolingofocus.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.duolingofocus.json
+Filename: ./pkg/f0f6b0c35656/im.mjh.duolingofocus_1.0.0_iphoneos-arm64.deb
+Size: 18466
+MD5sum: 04d8ad3a05765ad6a738402ca5a6c11d
+SHA1: 44d3e154919b67eb43e6ae8c36e0150966472319
+SHA256: f0f6b0c35656306dbb82eb439b0a5d2f865ed31ddef339efe8d66e0f1b8aa425
+
+Package: im.mjh.gifclean.rootless
+Name: GIF Master 净化
+Description: 去除启动广告和水印
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Icon: https://apt.mjh.im/assets/im.mjh.gifclean.rootless/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.gifclean.rootless.html
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.gifclean.rootless.json
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.gifclean.rootless.json
+Filename: ./pkg/c3676ff813b0/im.mjh.gifclean.rootless_1.0.0_iphoneos-arm64.deb
+Size: 25306
+MD5sum: debc5665c9657726e043749a92e9034a
+SHA1: 55c0154a9f4843f5c0d97c62b566193cfad0704a
+SHA256: c3676ff813b09598dabb2b21343125cdbd5307835f315ec620cf296be9142e7d
