@@ -1,3 +1,63 @@
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 3.3.0
+Installed-Size: 2732
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+Homepage: https://xianyu.weiaifadian.com
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/5b83e91a2f9f/闲鱼助手_3.3.0_rootful.deb
+Size: 918450
+MD5sum: 3e4b5f0797e0f5610fa4148d70303b72
+SHA1: e93b22faaa0fd3222aef9cd2f1d4a72a135f8093
+SHA256: 5b83e91a2f9fdf16daddd7ffff720daca68681d89e34e9290d844b73f1e2cd1f
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.3.0
+Installed-Size: 2732
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+Homepage: https://xianyu.weiaifadian.com
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/bffb0521db5b/闲鱼助手_3.3.0_rootless.deb
+Size: 913766
+MD5sum: 9b66ce727a2de40b7d560183f6501766
+SHA1: 7374ea6aa878260711c79a0e98720f922b8b688a
+SHA256: bffb0521db5bafc8a1c3b20fa292c191e980812b84bb3f7e0e1dbda85d6f6914
+
+Package: im.mjh.xianyuadblock.roothide
+Name: 闲鱼助手 (Roothide)
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.3.0
+Installed-Size: 2732
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+Homepage: https://xianyu.weiaifadian.com
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
+Filename: ./pkg/683c1f9b7cad/闲鱼助手_3.3.0_roothide.deb
+Size: 915832
+MD5sum: 9ccb91b98815cb2d984bb7e3828d137e
+SHA1: c29da4a74f3b6495493d71341ad59a08c458474c
+SHA256: 683c1f9b7cad526bf98501296c12aafc70d120b1b314772f05801ebd7c98335f
+
 Package: im.mjh.uuvipunlock
 Name: uu 远程会员解锁
 Description: uu 远程会员解锁，基于最新版4.49.2开发，解锁切换画质，高帧率。全球远控中转节点，自定义/vip隐私屏保等 svip 功能。
@@ -35,14 +95,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.4
 Installed-Size: 2536
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/1db84d57cbd5/XianYuHelperRootful_3.2.4_arm64.deb
 Size: 836958
 MD5sum: 04a8c8e56ac9e0963815f1875882ef63
@@ -58,14 +118,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.4
 Installed-Size: 2536
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/adbd6896c747/XianYuHelper_3.2.4_arm64.deb
 Size: 842472
 MD5sum: 5ef5febd1ae1d616e8752d29d91b82d5
@@ -81,14 +141,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.4
 Installed-Size: 2536
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Filename: ./pkg/8ffe65ea16a0/XianYuHelper_3.2.4_arm64e.deb
 Size: 838294
 MD5sum: ef549cac00b8701f5d6f8672e43fb715
@@ -104,14 +164,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.3
 Installed-Size: 2504
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/80e657fccd6b/XianYuHelperRootful_3.2.3_arm64.deb
 Size: 832260
 MD5sum: d61d33dbc8a2f4791c244dcdbbea82a3
@@ -127,14 +187,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.3
 Installed-Size: 2504
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/0a68325a5147/XianYuHelper_3.2.3_arm64.deb
 Size: 829844
 MD5sum: a28099f6befb62a4be209b1286a3d00c
@@ -150,14 +210,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.3
 Installed-Size: 2504
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Filename: ./pkg/f749618fb063/XianYuHelper_3.2.3_arm64e.deb
 Size: 834582
 MD5sum: 908fbfcbd11f1f321f1a5788b8bf5d59
@@ -173,14 +233,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.2
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/c8e5abf8373b/XianYuHelperRootful_3.2.2_arm64.deb
 Size: 571054
 MD5sum: 49f93f09b4b54b9d5fae71cb6666ee7f
@@ -196,14 +256,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.2
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/9638dfb97707/XianYuHelper_3.2.2_arm64.deb
 Size: 572324
 MD5sum: a11e4cc8001ee909c05262c8419600ce
@@ -219,14 +279,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.2
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Filename: ./pkg/ae47c8891b67/XianYuHelper_3.2.2_arm64e.deb
 Size: 572782
 MD5sum: 7a7390546e48127b10269b88c4aa219a
@@ -242,14 +302,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.1
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/6137da153d4a/XianYuHelperRootful_3.2.1_arm64.deb
 Size: 570494
 MD5sum: c5fde29f2b391f8522bb59db3c584fae
@@ -265,14 +325,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.1
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/d59e53da8f22/XianYuHelper_3.2.1_arm64.deb
 Size: 572918
 MD5sum: d60858bd390fe98a188e1e7ce10cc3a3
@@ -288,14 +348,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.1
 Installed-Size: 1580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Filename: ./pkg/0a05319e054f/XianYuHelper_3.2.1_arm64e.deb
 Size: 570470
 MD5sum: ac09b66dab5ee1e71298b62847e60d4b
@@ -597,14 +657,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm
 Version: 3.2.0
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/af182d5d8d2c/XianYuHelperRootful_3.2.0_arm64.deb
 Size: 565692
 MD5sum: 4251b49a4cf38f9b90eef622c14405a1
@@ -620,14 +680,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.2.0
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/7368f35f049a/XianYuHelper_3.2.0_arm64.deb
 Size: 566334
 MD5sum: 1b22ed67b08a8c9042d06b4f46d7b5cf
@@ -643,14 +703,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 14.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.2.0
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Filename: ./pkg/2fdf3d1de5da/XianYuHelper_3.2.0_arm64e.deb
 Size: 563020
 MD5sum: 01e8259eea8fce37eecc070974abfebb
@@ -666,14 +726,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.1.2+2
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/a603a5338b9d/XianYuHelper_3.1.2+2_arm64.deb
 Size: 559872
 MD5sum: ce5e319992db2717817b68af305e77b5
@@ -689,14 +749,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Architecture: iphoneos-arm64
 Version: 3.0.0
 Installed-Size: 488
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Filename: ./pkg/3af6dd88273d/im.mjh.xianyuadblock_3.0.0_iphoneos-arm64.deb
 Size: 82542
 MD5sum: 9e8b896222364564ed9bcaa797f261a2
@@ -712,14 +772,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.1.2+2
 Installed-Size: 1560
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Filename: ./pkg/f5637b2074d4/XianYuHelper_3.1.2+2_arm64e.deb
 Size: 557826
 MD5sum: a11ed8506d28d8ae82ecb4b157104ae4
@@ -735,14 +795,14 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 15.0)
 Conflicts: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
 Replaces: im.mjh.xianyuhelper, im.mjh.xianyuhelper.roothide
-Homepage: https://xianyu.goforit.si
+Homepage: https://xianyu.weiaifadian.com
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Architecture: iphoneos-arm64e
 Version: 3.0.0
 Installed-Size: 488
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Filename: ./pkg/eab72d017293/XianYuHelper_3.0.0_arm64e.deb
 Size: 82322
 MD5sum: 8fe1283a5ac18b63e3b0f74b400a29a8
@@ -1124,10 +1184,11 @@ Section: Tweaks
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
 Name: 闲鱼助手
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.xianyuadblock.roothide
 Version: 3.2.5
@@ -1143,10 +1204,11 @@ Section: Tweaks
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
 Author: junhong
 Name: 闲鱼助手 (Roothide)
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
+Homepage: https://xianyu.weiaifadian.com
 
 Package: com.mjh.threadsglass
 Name: Threads 仿液态玻璃
@@ -1706,15 +1768,16 @@ Section: Tweaks
 Architecture: iphoneos-arm
 Version: 3.2.6
 Installed-Size: 2584
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Filename: ./pkg/57274865fcdb/闲鱼助手_3.2.6_rootful.deb
 Size: 857022
 SHA256: 57274865fcdb69eac56dd66badaf1e2a59cbf81635bd3f189c5f3768e9f7377f
 SHA1: e83ad1dd7256a40e0ed4c00a710ea6999f829cb7
 MD5sum: a745dafc1065e476fa868016b3a4f9a6
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手
@@ -1725,15 +1788,16 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 3.2.6
 Installed-Size: 2584
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=2cd2751872ca
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Filename: ./pkg/d8d4929f53ae/闲鱼助手_3.2.6_rootless.deb
 Size: 864528
 SHA256: d8d4929f53ae884917d7301dd7046814c5b074bc3312d9d8d42db86cabd60980
 SHA1: 3aad2a882f4b8e816ff29e64a064b71162550cb8
 MD5sum: d3c6c5bfbb7f475b5d6032527556c174
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.xianyuadblock.roothide
 Name: 闲鱼助手 (Roothide)
@@ -1744,15 +1808,16 @@ Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 3.2.6
 Installed-Size: 2584
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=e9c030a18346
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Filename: ./pkg/1e20b00e708c/闲鱼助手_3.2.6_roothide.deb
 Size: 862484
 SHA256: 1e20b00e708c576931b70d75ab4c0229e34da149b525399ee4ce0c9adae28164
 SHA1: b5b15b019368201a6f1a2639afa81c3204fc0d79
 MD5sum: cea302698fe909a5b6b339e8269ce299
+Homepage: https://xianyu.weiaifadian.com
 
 Package: hongguofn.roothide
 Name: 红果净化 (Roothide)
@@ -2056,15 +2121,16 @@ Section: Tweaks
 Architecture: iphoneos-arm
 Version: 3.2.7
 Installed-Size: 2584
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7a70f05439ec
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Filename: ./pkg/13b3cabb4187/XianYuHelper_3.2.7_rootful.deb
 Size: 861570
 SHA256: 13b3cabb41878b3dfd362e430891c6e38508482faf0bdf905d3851d19feccc81
 SHA1: 11e5631d5bf841314c8ad0fa09655e43a73f0ee7
 MD5sum: f2d3cc0cfb7ea90a5af9cac3fcd4bf21
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手
@@ -2075,15 +2141,16 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 3.2.7
 Installed-Size: 2584
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=7a70f05439ec
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Filename: ./pkg/bb002543c497/XianYuHelper_3.2.7_rootless.deb
 Size: 864698
 SHA256: bb002543c497a794b9524b82089f94c267e71b8c9de785de465ad1fc4eec39ad
 SHA1: b5d2d230f266f74d2dce4116d5376b3f27373627
 MD5sum: 933aa691625b8e6319730fb6b53583fc
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.xianyuadblock.roothide
 Name: 闲鱼助手 (Roothide)
@@ -2094,15 +2161,16 @@ Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 3.2.7
 Installed-Size: 2584
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=db449118d2bc
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Filename: ./pkg/0d0147626f5e/XianYuHelper_3.2.7_roothide.deb
 Size: 867554
 SHA256: 0d0147626f5eaa9dda1db3ce5b6fc51c5697d5123f81ce5208225ce0e07ca08c
 SHA1: 6ff870f7ac51709419ea11714f5e0e3904c85c88
 MD5sum: 09d118da48b48b55cda9b6584d97360e
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.ccbjailbreakshield
 Name: 建行越狱检测屏蔽
@@ -2151,15 +2219,16 @@ Section: Tweaks
 Architecture: iphoneos-arm
 Version: 3.2.9
 Installed-Size: 2716
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=dc289fcd126a
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Filename: ./pkg/795d5e4beb9b/闲鱼助手Rootful_3.2.9_arm64.deb
 Size: 906720
 MD5sum: 1ab81f2d2bc7f6c8892559002d4de787
 SHA1: 668ffe8e5bcfa96ae900ea90adfa63dff0e53c2a
 SHA256: 795d5e4beb9b610125d45bbcb78497a98147a8dcdf660ea1304517883df6a93f
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手
@@ -2170,15 +2239,16 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 3.2.9
 Installed-Size: 2716
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=dc289fcd126a
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=41a684f5f735
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=33805d31aa19
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
 Filename: ./pkg/8eede01ec6b4/闲鱼助手_3.2.9_arm64.deb
 Size: 903412
 MD5sum: 9760b6cff9aec894ff74c9950b51cea8
 SHA1: 15296139e70ef42d5c83e3ca1658d9cd85f112b2
 SHA256: 8eede01ec6b4696157f0b0ecfe4a929c9920606226f954ea491e4ac85cd4f1de
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.xianyuadblock.roothide
 Name: 闲鱼助手 (Roothide)
@@ -2189,15 +2259,16 @@ Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 3.2.9
 Installed-Size: 2716
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=8246791a080d
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=d80befaf79e1
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=ae29f9f478ee
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=33b5671243f7
 Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
 Filename: ./pkg/f0d75e964001/闲鱼助手_3.2.9_arm64e.deb
 Size: 904778
 MD5sum: b632b69e96149424d97f2482f0d07a34
 SHA1: cfd96968bd3e3b86966d71d08018631bf28b0f97
 SHA256: f0d75e96400151a1e47c7a742371ce5090642dff21db06773884d270ec613fdc
+Homepage: https://xianyu.weiaifadian.com
 
 Package: im.mjh.duolingofocus.roothide
 Name: 多邻国专注 (Roothide)
