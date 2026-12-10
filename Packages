@@ -2316,9 +2316,9 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 1.2.0
 Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=58c728e75488
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=3759f0f310cc
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=3759f0f310cc
 Homepage: https://tgm.weiaifadian.com/
 Filename: ./pkg/56ed5a096e46/im.mjh.tgm_1.2.0_iphoneos-arm64.deb
 Size: 2157388
@@ -2335,9 +2335,9 @@ Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 1.2.0
 Icon: https://apt.mjh.im/assets/im.mjh.tgm.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=625ec9ae26c2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=3759f0f310cc
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=3759f0f310cc
 Homepage: https://tgm.weiaifadian.com/
 Filename: ./pkg/4a1184b35b5e/im.mjh.tgm.roothide_1.2.0_iphoneos-arm64e.deb
 Size: 2152160
