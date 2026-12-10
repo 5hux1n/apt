@@ -43,4 +43,4 @@
 
 支持 iOS 14.0 以上。
 
-官网：https://xianyu.goforit.si/
+官网：https://xianyu.weiaifadian.com/
