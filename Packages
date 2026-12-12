@@ -2381,3 +2381,201 @@ Size: 25306
 MD5sum: debc5665c9657726e043749a92e9034a
 SHA1: 55c0154a9f4843f5c0d97c62b566193cfad0704a
 SHA256: c3676ff813b09598dabb2b21343125cdbd5307835f315ec620cf296be9142e7d
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64
+Version: 9.0.4
+Installed-Size: 1812
+Filename: ./pkg/0fe9396d57cc/虚拟权限_9.0.4_rootless.deb
+Size: 355648
+SHA256: 0fe9396d57cc146b56210155675dc0fb7e923e4cb9d14e451c5fa427ab247d37
+SHA1: 874b13e472e59a9905dcbfd15eb3b4593482aa31
+MD5sum: fe9fc966f3baf0bb9559341cbbfed132
+Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ea64b301ecfc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
+
+Package: im.mjh.fakeperm
+Name: 虚拟权限 · Fake Permission
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 14.0), preferenceloader
+Architecture: iphoneos-arm
+Version: 9.0.4
+Installed-Size: 1812
+Filename: ./pkg/13c54087d43e/虚拟权限_9.0.4_rootful.deb
+Size: 354260
+SHA256: 13c54087d43ed9535af2a081c7c7dad6363404e62f59c4c3a84d3c5fa5517262
+SHA1: 4d85ebab4ca0307a3e6e66192386f8b78a15bfb0
+MD5sum: ce70f4b95a27da730e03e2087034d65c
+Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ea64b301ecfc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
+
+Package: im.mjh.fakeperm.roothide
+Name: 虚拟权限 · Fake Permission (Roothide)
+Description: 虚拟权限 · Fake Permission — 针对任意 App 单独配置虚拟权限，防止隐私被过度索取。
+ 支持: 通知伪装、推送伪装、定位伪装(地图选点/地址搜索/海拔/历史记录)、相册伪装、通讯录伪装、日历伪装、相机伪装(强制相册/虚拟拍照)、麦克风伪装、蓝牙伪装、剪贴板伪装、传感器防摇一摇、WiFi模拟(标识/地址/DNS/无线参数/一键随机/历史)、屏蔽代理检测、机型伪装、iOS版本伪装、地区伪装、语言伪装、时区伪装、时间伪装、NFC权限模拟、开发者模式模拟、健康与步数屏蔽、电池用量详情隐藏、UUID标识符伪装(IDFV/IDFA)、App版本伪装、屏蔽截图/录屏检测、配置导入导出、App暂停/恢复。
+ Per-app fake permission control: notification, push, location (map picker/address search/altitude/history), photos, contacts, calendar, camera (force photo library/fake capture), microphone, bluetooth, clipboard, sensor (shake-ad blocking), WiFi spoofing (identity/addresses/DNS/radio parameters/random profiles/history), proxy detection blocking, device model spoofing, iOS version spoofing (built-in database), region spoofing (built-in picker), language spoofing (built-in picker), time zone spoofing, time spoofing, NFC blocking, developer mode spoofing, health & pedometer blocking, battery usage hiding, identifier spoofing (IDFV/IDFA), app version spoofing, screenshot/recording detection blocking, config import/export, app pause/resume.
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader
+Architecture: iphoneos-arm64e
+Version: 9.0.4
+Installed-Size: 1812
+Filename: ./pkg/58652813c779/虚拟权限_9.0.4_roothide.deb
+Size: 355024
+SHA256: 58652813c779384a05cf1dd0fb7bdca210d02aa1f51a7a2965c54b33ac8d5b15
+SHA1: 7d849fb8d69a80834082cc3cd6409c1f621f8ba9
+MD5sum: 7f9c8a62b3cb4986d024f1a1d7db8798
+Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=11de5f38e829
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=2b2629972fb2
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=2b2629972fb2
+
+Package: im.mjh.tgm.roothide
+Name: TGM (Roothide)
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.3.0
+Homepage: https://tgm.weiaifadian.com/
+Filename: ./pkg/5111534ce453/TGM_1.3.0_roothide.deb
+Size: 2230004
+SHA256: 5111534ce453db5f9527598a3d2ec51f77bdded1e381e96003724c3caf798a52
+SHA1: 33a10fafd9e17faa4b9e051441f0c8b368246611
+MD5sum: ce8b9872029e91f434c7838078d1edd3
+Icon: https://apt.mjh.im/assets/im.mjh.tgm.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=2b869051e1aa
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=912a69e8d35f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=912a69e8d35f
+
+Package: im.mjh.tgm
+Name: TGM
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.3.0
+Homepage: https://tgm.weiaifadian.com/
+Filename: ./pkg/5565f136c18b/TGM_1.3.0_rootless.deb
+Size: 2236008
+SHA256: 5565f136c18bb9f841469a93b7f2de2e09ae7b6af9e8d124b658236b52fcf621
+SHA1: ef1fad28dbe1f2d4629e820b92e69a5b41cc2af1
+MD5sum: ad27857bf814ba2b580efab51f421c6d
+Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=bb4d9bcbc54b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=912a69e8d35f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=912a69e8d35f
+
+Package: im.mjh.tgm
+Name: TGM
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.3.0
+Homepage: https://tgm.weiaifadian.com/
+Filename: ./pkg/4611c3f60630/TGM_1.3.0_rootful.deb
+Size: 2231012
+SHA256: 4611c3f606303c9eac4b27dec6c389a73d528e8f862e618e10f2e3b46ea00df2
+SHA1: d79afe2788235e9d575291203a46bf194a0b677f
+MD5sum: 7274b9d43a87c6d44e8640d8282669b6
+Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=bb4d9bcbc54b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=912a69e8d35f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=912a69e8d35f
+
+Package: im.mjh.antitgupdate
+Name: 屏蔽telegram更新
+Version: 0.1.0+1
+Architecture: iphoneos-arm64
+Description: 屏蔽 Telegram 应用内的更新提示。
+Maintainer: Junhong
+Author: Unknown
+Section: Tweaks
+Filename: ./pkg/72442a234485/屏蔽telegram更新_0.1.0+1_rootless.deb
+Size: 6536
+SHA256: 72442a234485618f3337c267de11825175195be6736f92e2bf90eb62eced8833
+SHA1: 80546f81caa20aed744d91dad06c6842cdfda08a
+MD5sum: 9c13da33e26a5b8fac9fe1ff334c3955
+Icon: https://apt.mjh.im/assets/im.mjh.antitgupdate/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.antitgupdate.html?v=1448b0aaff23
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.antitgupdate.json?v=aba700b1bdfc
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.antitgupdate.json?v=aba700b1bdfc
+
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 2.5.1+3
+Author: Amy While <me@anamy.gay>
+Maintainer: Amy While <me@anamy.gay>
+Description: Sileo 液态玻璃版，提供液态玻璃界面和侧滑返回手势。
+Architecture: iphoneos-arm64
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: Packaging
+Filename: ./pkg/09d98108b3f5/Sileo_2.5.1+3_rootless.deb
+Size: 2630908
+SHA256: 09d98108b3f5a7f19e47410e91b251f8008968dc875a15d9d0e6e2090e49ee74
+SHA1: 45982da293d023cb2b0ba41d557a66fa43ae3b84
+MD5sum: a080e2e1ce4cce571ebc7001c5e16270
+Icon: https://apt.mjh.im/assets/org.coolstar.sileo/icon.png
+Depiction: https://apt.mjh.im/depiction/web/org.coolstar.sileo.html?v=b09e197c0c58
+SileoDepiction: https://apt.mjh.im/depiction/native/org.coolstar.sileo.json?v=cbfd92cff39f
+ModernDepiction: https://apt.mjh.im/depiction/native/org.coolstar.sileo.json?v=cbfd92cff39f
+
+Package: org.coolstar.sileo
+Name: Sileo
+Version: 2.5.1+3
+Author: Amy While <me@anamy.gay>
+Maintainer: Amy While <me@anamy.gay>
+Description: Sileo 液态玻璃版，提供液态玻璃界面和侧滑返回手势。
+Architecture: iphoneos-arm
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: Packaging
+Filename: ./pkg/bf54770e0000/Sileo_2.5.1+3_rootful.deb
+Size: 2627788
+SHA256: bf54770e0000158ff09df6d6993042ab1e9838ccb537978901d7b412f8befae6
+SHA1: 36c2084954f64b6ae8fde6496f5595232b068a53
+MD5sum: 85a2b2f225e9e705f27fad9f4937724c
+Icon: https://apt.mjh.im/assets/org.coolstar.sileo/icon.png
+Depiction: https://apt.mjh.im/depiction/web/org.coolstar.sileo.html?v=b09e197c0c58
+SileoDepiction: https://apt.mjh.im/depiction/native/org.coolstar.sileo.json?v=cbfd92cff39f
+ModernDepiction: https://apt.mjh.im/depiction/native/org.coolstar.sileo.json?v=cbfd92cff39f
+
+Package: org.coolstar.sileo
+Name: Sileo (Roothide)
+Version: 2.5.1+17
+Author: Amy While <me@anamy.gay>
+Maintainer: Amy While <me@anamy.gay>
+Description: Sileo 液态玻璃版，提供液态玻璃界面和侧滑返回手势。
+Architecture: iphoneos-arm64e
+Depends: firmware (>= 15.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Section: Packaging
+Filename: ./pkg/122e6b534eb1/Sileo_2.5.1+17_roothide.deb
+Size: 3090520
+SHA256: 122e6b534eb188e33363e9e0ddc8bd6675848c9a591d048ff006dbb501aae792
+SHA1: ce8315e9ec9030fe1497caefbea726944d68b2e0
+MD5sum: 7c18d5de3ca7755f12faa0501c52d4fb
+Icon: https://apt.mjh.im/assets/org.coolstar.sileo/icon.png
+Depiction: https://apt.mjh.im/depiction/web/org.coolstar.sileo.html?v=b09e197c0c58
+SileoDepiction: https://apt.mjh.im/depiction/native/org.coolstar.sileo.json?v=cbfd92cff39f
+ModernDepiction: https://apt.mjh.im/depiction/native/org.coolstar.sileo.json?v=cbfd92cff39f
