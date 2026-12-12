@@ -377,9 +377,9 @@ Section: Tweaks
 Description: 支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Author: Junhong
 Name: 弹幕助手
-Depiction: https://apt.mjh.im/depiction/web/danmutool.html?v=da9f331b6703
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
+Depiction: https://apt.mjh.im/depiction/web/danmutool.html?v=be5c749d6e40
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
 Icon: https://apt.mjh.im/assets/danmutool/icon.png
 
 Package: danmutool.roothide
@@ -397,9 +397,9 @@ Section: Tweaks
 Description: 支持抖音/小红书/快手/视频号直播弹幕快捷发送
 Author: Junhong
 Name: 弹幕助手 (Roothide)
-Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html?v=c6b419579870
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
+Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html?v=d06bf9c53c9a
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
 Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
 
 Package: hypicfix
@@ -501,9 +501,9 @@ Section: Tweaks
 Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度索要。
 Author: Junhong
 Name: 虚拟权限 · Fake Permission
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=74e06e311899
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=ad665db52a97
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=59f222e75e87
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
 
 Package: im.mjh.fakeperm.roothide
@@ -521,9 +521,9 @@ Section: Tweaks
 Description: 针对任意 App 单独配置虚拟权限，防止隐私被过度索要。
 Author: Junhong
 Name: 虚拟权限 · Fake Permission (Roothide)
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=16ff3ad69f27
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=bb70694b6fa7
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=7b9639c3a8c4
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=06a30f5c820f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=06a30f5c820f
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
 
 Package: im.mjh.wclocate
@@ -561,9 +561,9 @@ Size: 78132
 MD5sum: d7ff654f48a7792bb886d89ed7f9aeb7
 SHA1: ce373d9045d9aeb637fb210e29a5cac2dc3105ad
 SHA256: e928665b3982038f83fad5c7945b3fa34cd649fbe9432823d674c9213822be5c
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakenotify.html?v=5a6768ff25b4
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.json?v=95b1640716db
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.json?v=95b1640716db
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakenotify.html?v=74d09c9f35ae
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.json?v=946d41097d7e
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.json?v=946d41097d7e
 Icon: https://apt.mjh.im/assets/im.mjh.fakenotify/icon.png
 
 Package: im.mjh.fakenotify.roothide
@@ -583,9 +583,9 @@ Size: 78742
 MD5sum: 514073af111a49b810ecfde2f4f56fe6
 SHA1: ed8551a83c2b95f97f34e816dc7194a9ec9a4039
 SHA256: 3aafaadc029ba84f12baa1fea2796f372fc0e83a6479c2941b86fd66b7b47d91
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakenotify.roothide.html?v=0a6a384257fe
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.roothide.json?v=11bff998785e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.roothide.json?v=11bff998785e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakenotify.roothide.html?v=5bf302acc6dd
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.roothide.json?v=c901f4272b37
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakenotify.roothide.json?v=c901f4272b37
 Icon: https://apt.mjh.im/assets/im.mjh.fakenotify.roothide/icon.png
 
 Package: spoofnotify
@@ -612,11 +612,11 @@ Size: 36646
 MD5sum: f2c442b8e1183057234a97d1c0ef3945
 SHA1: e40f23f9191143047099ec188da7e56626163021
 SHA256: 439cda8717aec660983a5cda5d4842e06e73219004b3a1aee8f22fe75812b807
-Depiction: https://apt.mjh.im/depiction/web/spoofnotify.html?v=892b2addee1a
-SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=f5a7e2f38469
-ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=f5a7e2f38469
+Depiction: https://apt.mjh.im/depiction/web/spoofnotify.html?v=1f14a4b1f9ea
+SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=dab9785f2911
+ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.json?v=dab9785f2911
 Icon: https://apt.mjh.im/assets/spoofnotify/icon.png
-Homepage: https://tongzhi.goforit.si/
+Homepage: https://tongzhi.weiaifadian.com/
 
 Package: spoofnotify.roothide
 Name: 通知权限伪装 (Roothide)
@@ -642,11 +642,11 @@ Size: 36562
 MD5sum: 43ac1fce63db713e857ced5aee776208
 SHA1: ea3eff25b67de895a2ee9859d2fcd55d36a04b56
 SHA256: 3251eb15911caa5b9f37b2c09189a23e6214eb7c888258c21b5ecd28580b6726
-Depiction: https://apt.mjh.im/depiction/web/spoofnotify.roothide.html?v=bec7d0eff0fb
-SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=bc1425c588a5
-ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=bc1425c588a5
+Depiction: https://apt.mjh.im/depiction/web/spoofnotify.roothide.html?v=53a8fb5c2424
+SileoDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=6f492c25f9c0
+ModernDepiction: https://apt.mjh.im/depiction/native/spoofnotify.roothide.json?v=6f492c25f9c0
 Icon: https://apt.mjh.im/assets/spoofnotify.roothide/icon.png
-Homepage: https://tongzhi.goforit.si/
+Homepage: https://tongzhi.weiaifadian.com/
 
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手 Rootful
@@ -863,9 +863,9 @@ Size: 82390
 MD5sum: dfb8131b635801bec71bb59b36f11ac7
 SHA1: dc27b0cb417b15aae44c7543c6c1982b1ca4e516
 SHA256: 560bf0e5197676b9d87bc82fda7f54f0a6ee914651b029e322de3e509b98e54a
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=a6a6a1134aba
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=3abd8465e67e
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=3abd8465e67e
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=dc997b544cce
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
 
 Package: uuhelper
@@ -882,9 +882,9 @@ Size: 59372
 MD5sum: 139633516d87c85f204c823e7097aaea
 SHA1: e3f6ed1311bd30589317aa6f946e4f256f083321
 SHA256: a0a727af4a9834ddaefb6b440bdc68e7c37d8c69efd3192c321bcdfb16969bc6
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=9ed265d86670
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=d9a50663ac5b
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=d9a50663ac5b
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=dc997b544cce
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
 
 Package: uuhelper.roothide
@@ -901,9 +901,9 @@ Size: 81956
 MD5sum: 12c60c75a1a40b69a8882f8a56158f75
 SHA1: a9d5c3717bac1d92f0257b564eb02b787b6d96a0
 SHA256: 922b6c2783f067d93dd562bcea86cef4e42982e7af0b283d31b798819293f77e
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=9153fad25288
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=e44d362a73c0
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=e44d362a73c0
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=7a2d56b16e11
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
 
 Package: uuhelper.roothide
@@ -920,9 +920,9 @@ Size: 59374
 MD5sum: 9bdbac087cd9738a466db75badc258ba
 SHA1: 9b97802a5975b004d2ed1eaada7960430334f447
 SHA256: 488d06cae858e0b3087e67beb934d86558078816235ebf6faaecc9bf020e1607
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=bf9f8fe7f817
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=64fda94f5bae
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=64fda94f5bae
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=7a2d56b16e11
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
 
 Package: im.mjh.doleo
@@ -940,9 +940,9 @@ Size: 241674
 MD5sum: 3e63e8e78b9683c0d6a6410e7eded220
 SHA1: c0ece18a8adf925e1f4be5a4c57a23d71887c508
 SHA256: e3830a2bdab2cae5e277e2c033fe793dd4b918f9b55819bb558e01e43e58ea1b
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.html?v=043a7845ba88
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=f8a446502127
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=f8a446502127
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.html?v=eb5f01c2fe2f
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=83cc5f80c1a0
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.json?v=83cc5f80c1a0
 Icon: https://apt.mjh.im/assets/im.mjh.doleo/icon.png
 
 Package: im.mjh.doleo.roothide
@@ -960,9 +960,9 @@ Size: 241568
 MD5sum: 89bef34efce027a460b3fa00b04fcb3a
 SHA1: 48602daddfcd2a58e856d0a7e85db89be2c75388
 SHA256: 9f45f92870db2c43308f8df51e91000e815b90758e12f2b1bafe0572504e92bb
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.roothide.html?v=a3356c102282
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=7442f048ebdb
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=7442f048ebdb
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.doleo.roothide.html?v=4042927fcf89
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=90ef70d74647
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.doleo.roothide.json?v=90ef70d74647
 Icon: https://apt.mjh.im/assets/im.mjh.doleo.roothide/icon.png
 
 Package: im.mjh.myeyeclean
@@ -1012,7 +1012,7 @@ Author: junhong
 Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate
-Homepage: https://fanqie.goforit.si
+Homepage: https://fanqie.weiaifadian.com
 Architecture: iphoneos-arm64
 Version: 3.5.3
 Installed-Size: 5656
@@ -1021,9 +1021,9 @@ Size: 2453752
 MD5sum: 3b1ddb9a5b3aa1b13a0a53c88bd8bc24
 SHA1: 9b5a77f3d8ded354bd92f84a518e23b39bdada3a
 SHA256: 80bcffda22fbed65ad1061017aff06ba4dfe0411bff742cd526c9c8d00446f0b
-Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=4a712a16cf2a
-SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=b1eb82341cc3
-ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=b1eb82341cc3
+Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=7b765faec1ac
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
 Icon: https://apt.mjh.im/assets/fanqiefn/icon.png?v=e02edf92012a
 
 Package: fanqiefn.roothide
@@ -1033,7 +1033,7 @@ Author: junhong
 Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate
-Homepage: https://fanqie.goforit.si
+Homepage: https://fanqie.weiaifadian.com
 Conflicts: fanqiefn
 Replaces: fanqiefn
 Provides: fanqiefn
@@ -1045,9 +1045,9 @@ Size: 2463336
 MD5sum: f4942545ea2f090a178dfea29802c2c1
 SHA1: 12bb3a8cbcae288b5b409346ebde5e307c5d031f
 SHA256: fd818d647c6260ee3ba659f85ec43806994b3c8c54cc39bef59a69ed76b068f4
-Depiction: https://apt.mjh.im/depiction/web/fanqiefn.roothide.html?v=f4e6b3c3cbee
-SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=d2536e4b134c
-ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=d2536e4b134c
+Depiction: https://apt.mjh.im/depiction/web/fanqiefn.roothide.html?v=5aa8444443dd
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=fd65b8834e3c
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=fd65b8834e3c
 Icon: https://apt.mjh.im/assets/fanqiefn.roothide/icon.png?v=e02edf92012a
 
 Package: im.mjh.xiaoyingclean
@@ -1259,14 +1259,14 @@ MD5sum: f13a8e66f0e51f06524abf8ce3bcac31
 SHA1: 2c06365d6f64f1ffc8eebefd9b2a9288783d112d
 SHA256: 93532d877f3b119080679bfe47afbe3d85aee8d569bad0653893cb9223d70370
 Section: Tweaks
-Homepage: https://hongguo.goforit.si
+Homepage: https://hongguo.weiaifadian.com
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=d2bba701c9cd
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1280,14 +1280,14 @@ MD5sum: 4cb176cb77c5785f80c7a4d0afa2f5d6
 SHA1: 492f8e1f596372c28facb42b4aaf0fa896f10bd8
 SHA256: b98bb0d37dbe9db79e916bffd494ca5a69428077e3a7411869f6e64b0c6ab4ec
 Section: Tweaks
-Homepage: https://hongguo.goforit.si
+Homepage: https://hongguo.weiaifadian.com
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dcc2923bc2a4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
@@ -1301,14 +1301,14 @@ MD5sum: 5bb9957a52bf13fa02f9567f35ff68c8
 SHA1: 933dce794c09d08d4cc110b630a59cbba983734e
 SHA256: b60140f4a3b40c48ec3c0f238e4f21bf9813f4f23ddc29a8ebb1b60559ad4e3f
 Section: Tweaks
-Homepage: https://hongguo.goforit.si
+Homepage: https://hongguo.weiaifadian.com
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=d2bba701c9cd
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1322,14 +1322,14 @@ MD5sum: 26eef0aa2d1ea86bddb95152a68631f5
 SHA1: d678c34bf1e8fa95cd3e19a23210b6f811934a5f
 SHA256: fa6a2cedad832622fcdc95c83406e112074ccc4848feaa37155c28edd3b83200
 Section: Tweaks
-Homepage: https://hongguo.goforit.si
+Homepage: https://hongguo.weiaifadian.com
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dcc2923bc2a4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
@@ -1344,14 +1344,14 @@ MD5sum: c9cf25a4237cbfeccfa313b6ee3c6f0c
 SHA1: 99c53511b397cb7432a877e2ede4b5695aea0b1a
 SHA256: 8840502425d753b1708b378f4be73ed5ee6f419010e09881676c956cc8a3bc4e
 Section: Tweaks
-Homepage: https://hongguo.goforit.si
+Homepage: https://hongguo.weiaifadian.com
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ead2bcc1225b
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=d2bba701c9cd
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1366,14 +1366,14 @@ MD5sum: a4bec2aeb76de989df3fa2a01fe6836a
 SHA1: 79e7a1f9e58b195475fd0629f40f3cc1133467a3
 SHA256: eedb60eb24bb6d0a8160c379110c89e8b84785abf5fd4d7c5eed4e874a959880
 Section: Tweaks
-Homepage: https://hongguo.goforit.si
+Homepage: https://hongguo.weiaifadian.com
 Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dc2bb0a376e4
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dcc2923bc2a4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: im.mjh.wctabbarglass
@@ -1568,15 +1568,15 @@ Architecture: iphoneos-arm64e
 Version: 2.1.0
 Installed-Size: 1536
 Icon: https://apt.mjh.im/assets/danmutool.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=27b24f323a19
+Depiction: https://apt.mjh.im/depiction/web/danmutool.roothide.html?v=d06bf9c53c9a
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.roothide.json?v=b65c86255024
 Filename: ./pkg/f9082c0a30aa/danmutool.roothide_2.1.0_iphoneos-arm64e.deb
 Size: 391368
 MD5sum: 1bca7301fa3f25ecb3c333706a6209ad
 SHA1: 5519f1921e95e53b28dc5f73c9c0cdcb4769efd4
 SHA256: f9082c0a30aaf75d5abac2446bf47c0601b5e4c7a2177f61508d1b9ab0af2adf
-Homepage: https://dmzs.goforit.si/
+Homepage: https://dmzs.weiaifadian.com/
 Conflicts: im.mjh.danmutool.roothide
 Replaces: im.mjh.danmutool.roothide
 Provides: im.mjh.danmutool.roothide
@@ -1592,15 +1592,15 @@ Architecture: iphoneos-arm64
 Version: 2.1.0
 Installed-Size: 1520
 Icon: https://apt.mjh.im/assets/danmutool/icon.png
-Depiction: https://apt.mjh.im/depiction/web/danmutool.html
-SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
-ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=f6f87f728915
+Depiction: https://apt.mjh.im/depiction/web/danmutool.html?v=be5c749d6e40
+SileoDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
+ModernDepiction: https://apt.mjh.im/depiction/native/danmutool.json?v=6dfcfa189911
 Filename: ./pkg/2e5a7e0b7199/danmutool_2.1.0_iphoneos-arm64.deb
 Size: 387686
 MD5sum: af359e87e8f0a4865e7f39d4bb0dcb64
 SHA1: 31382ae873e712bcf2f802586ed612e3c1f67d7e
 SHA256: 2e5a7e0b7199f18b3f9291ebaa01cf4bab686d70db6881f7365f968537b2dd4f
-Homepage: https://dmzs.goforit.si/
+Homepage: https://dmzs.weiaifadian.com/
 Conflicts: im.mjh.danmutool
 Replaces: im.mjh.danmutool
 Provides: im.mjh.danmutool
@@ -1828,10 +1828,10 @@ Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 2.2.13
 Installed-Size: 16016
-Homepage: https://hongguo.goforit.si
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=ba04a5f1fd8e
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=c45bd0d5d697
+Homepage: https://hongguo.weiaifadian.com
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=dcc2923bc2a4
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=d24c66f14251
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 Filename: ./pkg/1e961ec6406f/红果净化_2.2.13_roothide.deb
 Size: 8138978
@@ -1848,10 +1848,10 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 2.2.13
 Installed-Size: 16112
-Homepage: https://hongguo.goforit.si
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=ccbbdb35e349
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=ca8fe6d1d4dd
+Homepage: https://hongguo.weiaifadian.com
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=d2bba701c9cd
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=683a9240d737
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 Filename: ./pkg/57c21137f468/红果净化_2.2.13_rootless.deb
 Size: 8173782
@@ -1871,9 +1871,9 @@ Depends: firmware (>= 14.0), preferenceloader
 Architecture: iphoneos-arm
 Version: 9.0.3
 Installed-Size: 7564
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ce7f6c0b3bb6
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=59f222e75e87
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
 Filename: ./pkg/11713f67f19d/虚拟权限_9.0.3_rootful.deb
 Size: 3406052
@@ -1893,9 +1893,9 @@ Depends: firmware (>= 15.0), preferenceloader
 Architecture: iphoneos-arm64
 Version: 9.0.3
 Installed-Size: 7596
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ce7f6c0b3bb6
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=7dc678afb8bd
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=59f222e75e87
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
 Filename: ./pkg/abeac4e924a0/虚拟权限_9.0.3_rootless.deb
 Size: 3419568
@@ -1915,9 +1915,9 @@ Depends: firmware (>= 15.0), preferenceloader
 Architecture: iphoneos-arm64e
 Version: 9.0.3
 Installed-Size: 7580
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=34fb4d8087fe
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=8da21a9f29da
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=8da21a9f29da
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=7b9639c3a8c4
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=06a30f5c820f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=06a30f5c820f
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
 Filename: ./pkg/40310a2950a4/虚拟权限_9.0.3_roothide.deb
 Size: 3414080
@@ -2400,9 +2400,9 @@ SHA256: 0fe9396d57cc146b56210155675dc0fb7e923e4cb9d14e451c5fa427ab247d37
 SHA1: 874b13e472e59a9905dcbfd15eb3b4593482aa31
 MD5sum: fe9fc966f3baf0bb9559341cbbfed132
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ea64b301ecfc
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=59f222e75e87
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
 
 Package: im.mjh.fakeperm
 Name: 虚拟权限 · Fake Permission
@@ -2422,9 +2422,9 @@ SHA256: 13c54087d43ed9535af2a081c7c7dad6363404e62f59c4c3a84d3c5fa5517262
 SHA1: 4d85ebab4ca0307a3e6e66192386f8b78a15bfb0
 MD5sum: ce70f4b95a27da730e03e2087034d65c
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=ea64b301ecfc
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=25373ed5e55f
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.html?v=59f222e75e87
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.json?v=d845a7dc9066
 
 Package: im.mjh.fakeperm.roothide
 Name: 虚拟权限 · Fake Permission (Roothide)
@@ -2444,9 +2444,9 @@ SHA256: 58652813c779384a05cf1dd0fb7bdca210d02aa1f51a7a2965c54b33ac8d5b15
 SHA1: 7d849fb8d69a80834082cc3cd6409c1f621f8ba9
 MD5sum: 7f9c8a62b3cb4986d024f1a1d7db8798
 Icon: https://apt.mjh.im/assets/im.mjh.fakeperm.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=11de5f38e829
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=2b2629972fb2
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=2b2629972fb2
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.fakeperm.roothide.html?v=7b9639c3a8c4
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=06a30f5c820f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.fakeperm.roothide.json?v=06a30f5c820f
 
 Package: im.mjh.tgm.roothide
 Name: TGM (Roothide)

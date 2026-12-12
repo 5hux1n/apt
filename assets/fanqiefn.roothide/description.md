@@ -33,7 +33,7 @@
 
 已适配番茄小说7.3.9。
 
-官网：https://fanqie.goforit.si/
+官网：https://fanqie.weiaifadian.com/
 
 ## 3.0.5
 
