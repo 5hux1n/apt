@@ -62,6 +62,66 @@ Author: junhong
 Maintainer: junhong
 Section: Tweaks
 Architecture: iphoneos-arm
+Version: 3.3.1
+Installed-Size: 2748
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=8d0b46f3dc24
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=1b2ec595bd5b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=1b2ec595bd5b
+Homepage: https://xianyu.weiaifadian.com
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/183c5e11a964/闲鱼助手_3.3.1_rootful.deb
+Size: 918330
+MD5sum: 09a9a5fd9bdc96193d0bf1fbb6ccf31a
+SHA1: 167888fe87b0b27ededb3e6f338b8997d61ee0d9
+SHA256: 183c5e11a964358182fdd327097aaa0c31a6abbd67fcc8c2d584bb7e45193b00
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 3.3.1
+Installed-Size: 2748
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=8d0b46f3dc24
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=1b2ec595bd5b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.json?v=1b2ec595bd5b
+Homepage: https://xianyu.weiaifadian.com
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock/icon.png
+Filename: ./pkg/3bfa36ef2703/闲鱼助手_3.3.1_rootless.deb
+Size: 919284
+MD5sum: f2c3fdccd382e98dbe81f46dcb41526e
+SHA1: 0336547cf750d44e3fda6a1243d45c5975b37e15
+SHA256: 3bfa36ef270360499acaab4262017d00f61da0fe4dede6b4e628973eac4b2433
+
+Package: im.mjh.xianyuadblock.roothide
+Name: 闲鱼助手 (Roothide)
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 3.3.1
+Installed-Size: 2748
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.roothide.html?v=1e1f13ca975d
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=0962dbc5cdec
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.xianyuadblock.roothide.json?v=0962dbc5cdec
+Homepage: https://xianyu.weiaifadian.com
+Icon: https://apt.mjh.im/assets/im.mjh.xianyuadblock.roothide/icon.png
+Filename: ./pkg/2a34a20a7201/闲鱼助手_3.3.1_roothide.deb
+Size: 917360
+MD5sum: b6f2ddd18671df5706badf085f21d13e
+SHA1: 13d1ee7b561d424f541a420d56cab49ceae74082
+SHA256: 2a34a20a720186ef0dee45428fdd52c7a1a55fdc619b9dff7c44e81e33df38bb
+
+Package: im.mjh.xianyuadblock
+Name: 闲鱼助手 Rootful
+Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
+Author: junhong
+Maintainer: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
 Version: 3.3.0
 Installed-Size: 2732
 Depiction: https://apt.mjh.im/depiction/web/im.mjh.xianyuadblock.html?v=ae879850c1cc
