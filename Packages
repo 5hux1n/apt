@@ -2716,9 +2716,9 @@ SHA256: c5fabae4d96379b3aa3a6e33b5e139de6dc4a526a6a66513f9456ae97106413e
 SHA1: e37325b2e839b2ec08976663288148b9a9b65540
 MD5sum: 3ca80f36ea1904d078dfc754aa443410
 Icon: https://apt.mjh.im/assets/im.mjh.sileo/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.sileo.html?v=ec86d1b321a7
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=28ac3e7c700f
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=28ac3e7c700f
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.sileo.html?v=511b7c1d97b2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=bfbde68541e3
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=bfbde68541e3
 
 Package: im.mjh.sileo
 Name: Sileo
@@ -2736,9 +2736,9 @@ SHA256: 2c2596d13aef7baf116fcc888ffa1e5e4d3f1e8ea202c4729c9a567542542a09
 SHA1: 7561b7b7ab945bbf6725e1dc8956110beeaf343d
 MD5sum: 77c72ada4b7a28a777a0386ee250f813
 Icon: https://apt.mjh.im/assets/im.mjh.sileo/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.sileo.html?v=ec86d1b321a7
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=28ac3e7c700f
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=28ac3e7c700f
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.sileo.html?v=511b7c1d97b2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=bfbde68541e3
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=bfbde68541e3
 
 Package: im.mjh.sileo
 Name: Sileo (Roothide)
@@ -2756,6 +2756,6 @@ SHA256: 530f32df7b206b6ab843065a9fd3b20a81d079defc8dcb8b0098dbbc93180c21
 SHA1: 6b8638de3a7527fc9f109b38af3f739d6af13d8e
 MD5sum: 64465b6739edeadb273d8e0a11b5ea58
 Icon: https://apt.mjh.im/assets/im.mjh.sileo/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.sileo.html?v=ec86d1b321a7
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=28ac3e7c700f
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=28ac3e7c700f
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.sileo.html?v=511b7c1d97b2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=bfbde68541e3
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.sileo.json?v=bfbde68541e3
