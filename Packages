@@ -1,3 +1,60 @@
+Package: im.mjh.tgm
+Name: TGM
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.3.2
+Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
+Homepage: https://tgm.weiaifadian.com/
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=e87250030e11
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+Filename: ./pkg/735255767e85/TGM_1.3.2_rootful.deb
+Size: 2230336
+SHA256: 735255767e85487d8b4d1324db6af4f260738923e8c77796e0d380c2cba66b02
+SHA1: 64290f11f8dea09347e4eabf5f726e0394f1ac8d
+MD5sum: bdc305a25a2e96377eff02697a308aaf
+
+Package: im.mjh.tgm
+Name: TGM
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.3.2
+Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
+Homepage: https://tgm.weiaifadian.com/
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=e87250030e11
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+Filename: ./pkg/c8128ff45777/TGM_1.3.2_rootless.deb
+Size: 2235084
+SHA256: c8128ff457772bb36764c696c42c89b3eee9b02f22ef5fd94e62d206cf3ed786
+SHA1: 2e1515c8b7adc28ddeb2b745e55a49cf2b178f62
+MD5sum: 28116ec651b3ac29a90fbd81f06c9530
+
+Package: im.mjh.tgm.roothide
+Name: TGM (Roothide)
+Description: TGM 是一款面向 Telegram 官方客户端的插件，以简洁、流畅的体验为设计方向，延续 Telegram 原生界面风格，内置100+设置项可按需开启，让使用方式更符合个人习惯。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.3.2
+Icon: https://apt.mjh.im/assets/im.mjh.tgm.roothide/icon.png
+Homepage: https://tgm.weiaifadian.com/
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=312f452dfeb2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
+Filename: ./pkg/5f7800f14f99/TGM_1.3.2_roothide.deb
+Size: 2233224
+SHA256: 5f7800f14f9961ab6a33fe51dbf314bd4ee8d5ebe0548bcf063c280803cc8867
+SHA1: 50800cbf4ecb34ec8acefbd40072360ada16cc5d
+MD5sum: 9cbb6ffec73d2eb7508bd1b1031238b2
+
 Package: im.mjh.wctabbarglass
 Name: 微信底栏玻璃
 Description: 为微信底栏添加玻璃质感，保留原有图标、角标和导航操作。
@@ -183,9 +240,9 @@ Author: Junhong
 Section: Tweaks
 Architecture: iphoneos-arm
 Version: 1.3.1
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=1cd0f78252fe
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=e87250030e11
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
 Homepage: https://tgm.weiaifadian.com/
 Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
 Filename: ./pkg/6caf663f9f78/TGM_1.3.1_rootful.deb
@@ -202,9 +259,9 @@ Author: Junhong
 Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 1.3.1
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=1cd0f78252fe
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=e87250030e11
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
 Homepage: https://tgm.weiaifadian.com/
 Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
 Filename: ./pkg/ae7aa171a3b6/TGM_1.3.1_rootless.deb
@@ -221,9 +278,9 @@ Author: Junhong
 Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 1.3.1
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=27b2e6a7ca20
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=312f452dfeb2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
 Homepage: https://tgm.weiaifadian.com/
 Icon: https://apt.mjh.im/assets/im.mjh.tgm.roothide/icon.png
 Filename: ./pkg/411e5f8d0668/TGM_1.3.1_roothide.deb
@@ -2610,9 +2667,9 @@ Section: Tweaks
 Architecture: iphoneos-arm64
 Version: 1.2.0
 Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=1cd0f78252fe
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=e87250030e11
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
 Homepage: https://tgm.weiaifadian.com/
 Filename: ./pkg/56ed5a096e46/im.mjh.tgm_1.2.0_iphoneos-arm64.deb
 Size: 2157388
@@ -2629,9 +2686,9 @@ Section: Tweaks
 Architecture: iphoneos-arm64e
 Version: 1.2.0
 Icon: https://apt.mjh.im/assets/im.mjh.tgm.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=27b2e6a7ca20
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=312f452dfeb2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
 Homepage: https://tgm.weiaifadian.com/
 Filename: ./pkg/4a1184b35b5e/im.mjh.tgm.roothide_1.2.0_iphoneos-arm64e.deb
 Size: 2152160
@@ -2757,9 +2814,9 @@ SHA256: 5111534ce453db5f9527598a3d2ec51f77bdded1e381e96003724c3caf798a52
 SHA1: 33a10fafd9e17faa4b9e051441f0c8b368246611
 MD5sum: ce8b9872029e91f434c7838078d1edd3
 Icon: https://apt.mjh.im/assets/im.mjh.tgm.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=27b2e6a7ca20
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.roothide.html?v=312f452dfeb2
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.roothide.json?v=db179718e265
 
 Package: im.mjh.tgm
 Name: TGM
@@ -2776,9 +2833,9 @@ SHA256: 5565f136c18bb9f841469a93b7f2de2e09ae7b6af9e8d124b658236b52fcf621
 SHA1: ef1fad28dbe1f2d4629e820b92e69a5b41cc2af1
 MD5sum: ad27857bf814ba2b580efab51f421c6d
 Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=1cd0f78252fe
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=e87250030e11
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
 
 Package: im.mjh.tgm
 Name: TGM
@@ -2795,9 +2852,9 @@ SHA256: 4611c3f606303c9eac4b27dec6c389a73d528e8f862e618e10f2e3b46ea00df2
 SHA1: d79afe2788235e9d575291203a46bf194a0b677f
 MD5sum: 7274b9d43a87c6d44e8640d8282669b6
 Icon: https://apt.mjh.im/assets/im.mjh.tgm/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=1cd0f78252fe
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=4a394782fcee
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.tgm.html?v=e87250030e11
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.tgm.json?v=db179718e265
 
 Package: im.mjh.antitgupdate
 Name: 屏蔽telegram更新
