@@ -1,3 +1,60 @@
+Package: im.mjh.wctabbarglass
+Name: 微信底栏玻璃
+Description: 为微信底栏添加玻璃质感，保留原有图标、角标和导航操作。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0.5
+Installed-Size: 392
+Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=c2206ed7f15b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+Filename: ./pkg/2cf677a57d76/微信底栏玻璃_1.0.5_rootful.deb
+Size: 70520
+SHA256: 2cf677a57d765a67033a70fe2c10d7fca346789a1d200559a18d5fa12693c054
+SHA1: 7c01ab3cd5c7375fee905a6390271e9e9748d39e
+MD5sum: 7c7f97ff96462c9c4f179714763fd310
+
+Package: im.mjh.wctabbarglass.roothide
+Name: 微信底栏玻璃 (Roothide)
+Description: 为微信底栏添加玻璃质感，保留原有图标、角标和导航操作。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.5
+Installed-Size: 392
+Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html?v=c2d8308c615e
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=d11b1a29509b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=d11b1a29509b
+Filename: ./pkg/af6e8f3263e6/微信底栏玻璃_1.0.5_roothide.deb
+Size: 70504
+SHA256: af6e8f3263e60cc298e89b54930ec4c1ca3fa889c78d0fc392dfca9a8775d5df
+SHA1: 0895a01c3c4b6d16ad15cc88c19b07cd2f1fd3a1
+MD5sum: e540c7734039afba12336f921469edc1
+
+Package: im.mjh.wctabbarglass
+Name: 微信底栏玻璃
+Description: 为微信底栏添加玻璃质感，保留原有图标、角标和导航操作。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.5
+Installed-Size: 392
+Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=c2206ed7f15b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+Filename: ./pkg/3987c061086e/微信底栏玻璃_1.0.5_rootless.deb
+Size: 70514
+SHA256: 3987c061086e124dc7ab3280c91e419bf5a7f94e431bf193f1cb9e05f851f090
+SHA1: ee508d1dc11a9bf5a383f96426701ca4c10decf1
+MD5sum: b85ab6cbbae89a7aa93503769833c26d
+
 Package: im.mjh.xianyuadblock
 Name: 闲鱼助手 Rootful
 Description: 闲鱼广告与页面净化、后台原样编辑商品、会员经验领取、任务控制及逐件运行记录。
@@ -1634,9 +1691,9 @@ Size: 667226
 MD5sum: ece459796d0fcf686f46cdfdc9143d77
 SHA1: ee82d2bc6bc444bbaff4be72edbf14d95433d2d4
 SHA256: 1c7c0bc30a8a21e9fea45939080b38a345aeaf7b76a14bbc9be2ef44ac47c51c
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=28f37fcd25ec
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=c2206ed7f15b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
 
 Package: im.mjh.wctabbarglass.roothide
@@ -1660,9 +1717,9 @@ Size: 675962
 MD5sum: 23fbf2c3cf2fd97b74952d718255ee8d
 SHA1: b0d45de845f5cd2518928c480caba18f72298694
 SHA256: 0000516abf5d482aa08b6d795bc82bd1636eec0f41ee72a06da352619d440ad1
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html?v=eb3d97043434
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html?v=c2d8308c615e
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=d11b1a29509b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=d11b1a29509b
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass.roothide/icon.png
 
 Package: im.mjh.wctabbarglass
@@ -1686,9 +1743,9 @@ Size: 1316528
 MD5sum: 238aa1d76b9f7b63ef70adf20f20f690
 SHA1: 09b7a57f4753f76f5ac6f7297ee7d2c8ccfdf9bc
 SHA256: 0b46440502189dd0bb89bf5f8697c7517adfa3df2961d04d91c6420b8ff6ade5
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.rootful.html?v=0709a390e057
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=a34c29256173
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.rootful.json?v=a34c29256173
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=c2206ed7f15b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
 
 Package: com.h4x.threadspulse
@@ -1897,9 +1954,9 @@ Architecture: iphoneos-arm
 Version: 1.0.3
 Installed-Size: 6332
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=c2206ed7f15b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
 Filename: ./pkg/dea6cb7905ae/im.mjh.wctabbarglass_1.0.3_iphoneos-arm.deb
 Size: 3181372
 MD5sum: d21ceeceab9882c3983dd7e699dc5a48
@@ -1923,9 +1980,9 @@ Architecture: iphoneos-arm64e
 Version: 1.0.3
 Installed-Size: 3308
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=089441911a5e
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.roothide.html?v=c2d8308c615e
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=d11b1a29509b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.roothide.json?v=d11b1a29509b
 Filename: ./pkg/cf7fffc0c6ae/im.mjh.wctabbarglass.roothide_1.0.3_iphoneos-arm64e.deb
 Size: 1718530
 MD5sum: 93cb3d6dc2cba146243ed8f6e299ae50
@@ -1949,9 +2006,9 @@ Architecture: iphoneos-arm64
 Version: 1.0.3
 Installed-Size: 3116
 Icon: https://apt.mjh.im/assets/im.mjh.wctabbarglass/icon.png
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=a34c29256173
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.wctabbarglass.html?v=c2206ed7f15b
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.wctabbarglass.json?v=df79e519572b
 Filename: ./pkg/b4dcb0f690ba/im.mjh.wctabbarglass_1.0.3_iphoneos-arm64.deb
 Size: 1575548
 MD5sum: 1aa8eb0e6ff5ca70f293b8e0ae934b4e
