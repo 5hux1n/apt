@@ -42,8 +42,23 @@ function darkMode(isOled) {
     }
 }
 
-detailTabsInit();
-externalize();
-if (navigator.userAgent.toLowerCase().indexOf('dark') !== -1) {
-    darkMode(navigator.userAgent.toLowerCase().indexOf('oled') !== -1 || navigator.userAgent.toLowerCase().indexOf('pure-black') !== -1);
+if (document.querySelector('.nav [role=tab]')) {
+    detailTabsInit();
+    externalize();
+    if (navigator.userAgent.toLowerCase().indexOf('dark') !== -1) {
+        darkMode(navigator.userAgent.toLowerCase().indexOf('oled') !== -1 || navigator.userAgent.toLowerCase().indexOf('pure-black') !== -1);
+    }
 }
+
+// Browser-only enhancement. Native depictions and package-manager webviews stay unchanged.
+(() => {
+    const ua = navigator.userAgent;
+    if (/Sileo|Cydia|Zebra|Saily|Installer\/|Irisin|SileoView/i.test(ua) ||
+        window.Sileo || window.Cydia || window.cydia ||
+        (/(iPhone|iPad|iPod|Macintosh).*AppleWebKit/i.test(ua) &&
+         !/Safari\/|MicroMessenger|CriOS|FxiOS|EdgiOS|GSA\/|Chrome\//i.test(ua))) return;
+    if (!location.pathname.startsWith('/depiction/web/')) return;
+    const script = document.createElement('script');
+    script.src = '/web/downloads.js?v=1';
+    document.head.append(script);
+})();

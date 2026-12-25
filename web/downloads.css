@@ -1,0 +1,14 @@
+#deb-downloads{--ink:#21364a;--blue:#185f9c;--dim:#546778;--line:#dce5ed;background:#f4f8fc;color:var(--ink);border:1px solid var(--line);border-radius:16px;padding:16px 18px 12px;margin:16px 0;font:14px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;text-align:left}
+#deb-downloads .deb-title{display:block;font-size:16px;margin-bottom:3px}
+#deb-downloads .deb-row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:6px 14px;padding:12px 0;border-bottom:1px solid var(--line)}
+#deb-downloads .deb-info{display:grid;gap:3px;overflow-wrap:anywhere}
+#deb-downloads .deb-info span,#deb-downloads p{color:var(--dim);font-size:13px;line-height:1.6}
+#deb-downloads .deb-link,#deb-downloads .deb-file{appearance:none;border:0;background:none;cursor:pointer;font:inherit;font-weight:600;color:var(--blue);text-decoration:none;white-space:nowrap;padding:9px 0;margin:0;min-height:0;width:auto;display:inline-block}
+#deb-downloads .deb-file{background:#195f9d;color:white;border-radius:10px;padding:10px 14px}
+#deb-downloads .deb-file:hover{background:#144e82}
+#deb-downloads .deb-link:hover{text-decoration:underline}
+#deb-downloads summary{cursor:pointer;padding:10px 0;color:var(--blue);font-weight:600}
+#deb-downloads .deb-tools{display:flex;flex-wrap:wrap;gap:0 20px;border-top:1px solid var(--line);padding-top:3px}
+#deb-downloads .deb-help p{margin:0 0 12px}
+@media(max-width:440px){#deb-downloads{padding:13px 14px 8px}#deb-downloads .deb-row{grid-template-columns:1fr auto;gap:0 6px;padding:10px 0 4px}#deb-downloads .deb-info{grid-row:span 2}#deb-downloads .deb-row button{font-size:13px}}
+@media(prefers-color-scheme:dark){#deb-downloads{--ink:#edf5ff;--blue:#a2d1ff;--dim:#b7c6d5;--line:#374b61;background:#1a2837}}
