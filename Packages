@@ -1,3 +1,43 @@
+Package: hongguofn.roothide
+Name: 红果净化 (Roothide)
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 2.3.1
+Installed-Size: 15032
+Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
+Homepage: https://hongguo.weiaifadian.com
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+Filename: ./pkg/01751ecd54a8/红果净化_2.3.1_roothide.deb
+Size: 7652330
+SHA256: 01751ecd54a8780e6281855cf56e2d4fa7f203b0040b5c9cf40353aea56c16a2
+SHA1: ede2a5dd38e3de1771ff5178b8a8580000bb0b68
+MD5sum: a5cf9d6f05d03e5019f9e3fa5eb719a2
+
+Package: hongguofn
+Name: 红果净化
+Maintainer: Junhong
+Author: Junhong
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 2.3.1
+Installed-Size: 15160
+Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
+Homepage: https://hongguo.weiaifadian.com
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+Filename: ./pkg/e4c231296d8e/红果净化_2.3.1_rootless.deb
+Size: 7679604
+SHA256: e4c231296d8e6a1598fd429a8aea9085f90f53856a05bf6f88739a46f4442f6a
+SHA1: a389f1556e6b35364b3b010bb48eb766624c44c7
+MD5sum: d84de67bf265b1236d7fa9ee53e55aaa
+
 Package: fanqiefn.roothide
 Name: 番茄净化 (Roothide)
 Maintainer: junhong
@@ -308,9 +348,9 @@ Version: 2.3.0
 Installed-Size: 14672
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=80e4a8b74891
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
 Filename: ./pkg/08e79dd0a7f4/红果净化_2.3.0_roothide.deb
 Size: 7405408
 SHA256: 08e79dd0a7f42ed9fb68193ebd2c5e2bf20a6430c9cd962e238cd5fec6b18358
@@ -328,9 +368,9 @@ Version: 2.3.0
 Installed-Size: 14608
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=965a4446111a
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
 Filename: ./pkg/92cf33392333/红果净化_2.3.0_rootless.deb
 Size: 7367594
 SHA256: 92cf333923333b66a6ef14a967aa4e03af4b2a5a790542aba692e0ed7dcaf88a
@@ -1886,9 +1926,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=965a4446111a
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1907,9 +1947,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=80e4a8b74891
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
@@ -1928,9 +1968,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=965a4446111a
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1949,9 +1989,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=80e4a8b74891
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
@@ -1971,9 +2011,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=965a4446111a
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1993,9 +2033,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=80e4a8b74891
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: im.mjh.wctabbarglass
@@ -2451,9 +2491,9 @@ Architecture: iphoneos-arm64e
 Version: 2.2.13
 Installed-Size: 16016
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=80e4a8b74891
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=602b5e5ed927
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 Filename: ./pkg/1e961ec6406f/红果净化_2.2.13_roothide.deb
 Size: 8138978
@@ -2471,9 +2511,9 @@ Architecture: iphoneos-arm64
 Version: 2.2.13
 Installed-Size: 16112
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=965a4446111a
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=713b9899f15b
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 Filename: ./pkg/57c21137f468/红果净化_2.2.13_rootless.deb
 Size: 8173782
