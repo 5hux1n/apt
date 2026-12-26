@@ -1,3 +1,60 @@
+Package: uuhelper
+Name: uu 远控增强
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.1.0
+Installed-Size: 392
+Icon: https://apt.mjh.im/assets/uuhelper/icon.png
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=e75c0dc8ac78
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
+Filename: ./pkg/ea4552ad12ee/uu远控增强_1.1.0_rootful.deb
+Size: 66376
+SHA256: ea4552ad12ee0afc0d840e70daf619ace5acb59d451b09cfd40fb9c735ac70b8
+SHA1: bd77e1be4ae6bcad94a292661b3769a5c086c1cd
+MD5sum: 3b94db8e27b560c379f0956642aec81f
+
+Package: uuhelper
+Name: uu 远控增强
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 392
+Icon: https://apt.mjh.im/assets/uuhelper/icon.png
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=e75c0dc8ac78
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
+Filename: ./pkg/e064e046b548/uu远控增强_1.1.0_rootless.deb
+Size: 66106
+SHA256: e064e046b548818de9cfea7cb9fc55226247aa4ed9bf7885d96a66af673da0bd
+SHA1: bf925f9b5df9ef9a4daa21186b9700fb71138a37
+MD5sum: 69bf0cc23dc28ae5a94bc3afd39d9598
+
+Package: uuhelper.roothide
+Name: uu 远控增强 (Roothide)
+Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
+Maintainer: junhong
+Author: junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 392
+Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f74b330c1561
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c284e4c1595
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c284e4c1595
+Filename: ./pkg/0fdb72cde699/uu远控增强_1.1.0_roothide.deb
+Size: 66802
+SHA256: 0fdb72cde69939a76ff81ec1d6e20989782bc7f6e7e60be981bf59b73df3f27d
+SHA1: 63c471a4a89c304bf3538a088e98a59f2b5f3a78
+MD5sum: d4ca2dbeadb6a9b94db5103cbad3416d
+
 Package: fanqiefn.roothide
 Name: 番茄净化 (Roothide)
 Maintainer: junhong
@@ -1231,9 +1288,9 @@ Size: 82390
 MD5sum: dfb8131b635801bec71bb59b36f11ac7
 SHA1: dc27b0cb417b15aae44c7543c6c1982b1ca4e516
 SHA256: 560bf0e5197676b9d87bc82fda7f54f0a6ee914651b029e322de3e509b98e54a
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=dc997b544cce
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=e75c0dc8ac78
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
 
 Package: uuhelper
@@ -1250,9 +1307,9 @@ Size: 59372
 MD5sum: 139633516d87c85f204c823e7097aaea
 SHA1: e3f6ed1311bd30589317aa6f946e4f256f083321
 SHA256: a0a727af4a9834ddaefb6b440bdc68e7c37d8c69efd3192c321bcdfb16969bc6
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=dc997b544cce
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=200ebb959bab
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=e75c0dc8ac78
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=5cbfb9363873
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
 
 Package: uuhelper.roothide
@@ -1269,9 +1326,9 @@ Size: 81956
 MD5sum: 12c60c75a1a40b69a8882f8a56158f75
 SHA1: a9d5c3717bac1d92f0257b564eb02b787b6d96a0
 SHA256: 922b6c2783f067d93dd562bcea86cef4e42982e7af0b283d31b798819293f77e
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=7a2d56b16e11
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f74b330c1561
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c284e4c1595
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c284e4c1595
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
 
 Package: uuhelper.roothide
@@ -1288,9 +1345,9 @@ Size: 59374
 MD5sum: 9bdbac087cd9738a466db75badc258ba
 SHA1: 9b97802a5975b004d2ed1eaada7960430334f447
 SHA256: 488d06cae858e0b3087e67beb934d86558078816235ebf6faaecc9bf020e1607
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=7a2d56b16e11
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c3cc0e77aec
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f74b330c1561
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c284e4c1595
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=5c284e4c1595
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
 
 Package: im.mjh.doleo
