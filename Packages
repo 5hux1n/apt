@@ -1,3 +1,41 @@
+Package: im.mjh.mingcalcunlock
+Name: 小明计算器永久会员
+Description: 为小明计算器启用本机永久会员状态。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 136
+Icon: https://apt.mjh.im/assets/im.mjh.mingcalcunlock/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.mingcalcunlock.html?v=915e12da408f
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.mingcalcunlock.json?v=4eaa46d84ca1
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.mingcalcunlock.json?v=4eaa46d84ca1
+Filename: ./pkg/4f6d582de430/小明计算器永久会员_1.0.0_rootless.deb
+Size: 3070
+SHA256: 4f6d582de430970036f51af025ea5a4736e77d0fc348a8bd1a91e2b1670de177
+SHA1: 979640e42689c46ab8997d671229caa5655c9061
+MD5sum: c8d7d26dfda5c82bbaacdedac53a54de
+
+Package: im.mjh.mingcalcunlock.roothide
+Name: 小明计算器永久会员 (Roothide)
+Description: 为小明计算器启用本机永久会员状态。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 136
+Icon: https://apt.mjh.im/assets/im.mjh.mingcalcunlock.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.mingcalcunlock.roothide.html?v=608dbe63343c
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.mingcalcunlock.roothide.json?v=32dd0520094f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.mingcalcunlock.roothide.json?v=32dd0520094f
+Filename: ./pkg/97dace4c5ae4/小明计算器永久会员_1.0.0_roothide.deb
+Size: 3040
+SHA256: 97dace4c5ae4c924abd86f51ddde5b55ae624106bfb3ab28340abaea9fd3c20d
+SHA1: 4e15943abcea9503933a24325d358763d35cde9d
+MD5sum: c0e673d8ce71e36513b62f0ac2a5399e
+
 Package: uuhelper
 Name: uu 远控增强
 Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
