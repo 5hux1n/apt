@@ -1,3 +1,48 @@
+Package: fanqiefn.roothide
+Name: 番茄净化 (Roothide)
+Maintainer: junhong
+Author: junhong
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Homepage: https://fanqie.weiaifadian.com
+Conflicts: fanqiefn
+Replaces: fanqiefn
+Provides: fanqiefn
+Architecture: iphoneos-arm64e
+Version: 3.6.0
+Installed-Size: 4872
+Icon: https://apt.mjh.im/assets/fanqiefn.roothide/icon.png?v=e02edf92012a
+Depiction: https://apt.mjh.im/depiction/web/fanqiefn.roothide.html?v=4704a7f9bf33
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=1c65b08df4ff
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=1c65b08df4ff
+Filename: ./pkg/a02f6fcb53e6/番茄净化_3.6.0_roothide.deb
+Size: 2119756
+SHA256: a02f6fcb53e6c679c4bc9da1b3cfece0277e3cd740c8df2a6b00f6f30ff9d106
+SHA1: 17be9c2f4dbfe14e83b5629e582b0703e8ea62b2
+MD5sum: 58d86a5a21631975e511430cd9481557
+
+Package: fanqiefn
+Name: 番茄净化
+Maintainer: junhong
+Author: junhong
+Description: 净化阅读、听书及页面推广内容；支持章末入口管理、底部导航玻璃效果与插件配置备份。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate
+Homepage: https://fanqie.weiaifadian.com
+Architecture: iphoneos-arm64
+Version: 3.6.0
+Installed-Size: 4888
+Icon: https://apt.mjh.im/assets/fanqiefn/icon.png?v=e02edf92012a
+Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=26a2c24ddbc1
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=8169f283932d
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=8169f283932d
+Filename: ./pkg/5c6e7d59cd11/番茄净化_3.6.0_rootless.deb
+Size: 2130446
+SHA256: 5c6e7d59cd11b22e92daded3aa27e5af51ea980712e6b398d520eb1674b91630
+SHA1: 52796e9f5c820358d76d318b9c8cafd2eeac1efa
+MD5sum: d48c4365cfa70b585b71843531331382
+
 Package: hongguofn.roothide
 Name: 红果净化 (Roothide)
 Maintainer: Junhong
@@ -1384,9 +1429,9 @@ Size: 2453752
 MD5sum: 3b1ddb9a5b3aa1b13a0a53c88bd8bc24
 SHA1: 9b5a77f3d8ded354bd92f84a518e23b39bdada3a
 SHA256: 80bcffda22fbed65ad1061017aff06ba4dfe0411bff742cd526c9c8d00446f0b
-Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=7b765faec1ac
-SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
-ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=d09ab264a543
+Depiction: https://apt.mjh.im/depiction/web/fanqiefn.html?v=26a2c24ddbc1
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=8169f283932d
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.json?v=8169f283932d
 Icon: https://apt.mjh.im/assets/fanqiefn/icon.png?v=e02edf92012a
 
 Package: fanqiefn.roothide
@@ -1408,9 +1453,9 @@ Size: 2463336
 MD5sum: f4942545ea2f090a178dfea29802c2c1
 SHA1: 12bb3a8cbcae288b5b409346ebde5e307c5d031f
 SHA256: fd818d647c6260ee3ba659f85ec43806994b3c8c54cc39bef59a69ed76b068f4
-Depiction: https://apt.mjh.im/depiction/web/fanqiefn.roothide.html?v=5aa8444443dd
-SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=fd65b8834e3c
-ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=fd65b8834e3c
+Depiction: https://apt.mjh.im/depiction/web/fanqiefn.roothide.html?v=4704a7f9bf33
+SileoDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=1c65b08df4ff
+ModernDepiction: https://apt.mjh.im/depiction/native/fanqiefn.roothide.json?v=1c65b08df4ff
 Icon: https://apt.mjh.im/assets/fanqiefn.roothide/icon.png?v=e02edf92012a
 
 Package: im.mjh.xiaoyingclean
