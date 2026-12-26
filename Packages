@@ -9,9 +9,9 @@ Version: 2.3.1
 Installed-Size: 15032
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=c04e4dc44444
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
 Filename: ./pkg/01751ecd54a8/红果净化_2.3.1_roothide.deb
 Size: 7652330
 SHA256: 01751ecd54a8780e6281855cf56e2d4fa7f203b0040b5c9cf40353aea56c16a2
@@ -29,9 +29,9 @@ Version: 2.3.1
 Installed-Size: 15160
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=cb097d8d97fc
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
 Filename: ./pkg/e4c231296d8e/红果净化_2.3.1_rootless.deb
 Size: 7679604
 SHA256: e4c231296d8e6a1598fd429a8aea9085f90f53856a05bf6f88739a46f4442f6a
@@ -93,9 +93,9 @@ Architecture: iphoneos-arm
 Version: 1.2.0
 Installed-Size: 392
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=0e6fe428f8c1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
 Filename: ./pkg/b0d23f0fb827/uu远控增强_1.2.0_rootful.deb
 Size: 68258
 SHA256: b0d23f0fb827a5d665ca57628b6dffe9db3eea81f093985f57cd6dc092b6543d
@@ -112,9 +112,9 @@ Architecture: iphoneos-arm64e
 Version: 1.2.0
 Installed-Size: 392
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f98b75b819ca
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=a44e81b938d1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
 Filename: ./pkg/d41f4d111538/uu远控增强_1.2.0_roothide.deb
 Size: 67976
 SHA256: d41f4d111538fa924ddfb2e2e744410efc3e86491883426b32909d17e5cf287f
@@ -131,9 +131,9 @@ Architecture: iphoneos-arm64
 Version: 1.2.0
 Installed-Size: 392
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=0e6fe428f8c1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
 Filename: ./pkg/3dc020af0e74/uu远控增强_1.2.0_rootless.deb
 Size: 67550
 SHA256: 3dc020af0e74f0c84ad4dfd2b4bfdb165a224c58d825fc07dcb2f2c5191322d5
@@ -185,69 +185,12 @@ Maintainer: junhong
 Author: junhong
 Section: Tweaks
 Architecture: iphoneos-arm
-Version: 1.1.1
-Installed-Size: 392
-Icon: https://apt.mjh.im/assets/uuhelper/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-Filename: ./pkg/669ffc50fd7e/uu远控增强_1.1.1_rootful.deb
-Size: 66514
-SHA256: 669ffc50fd7e2df882e049cd579b2a6d22eb8e4087d1415c2655f6cbdf876f92
-SHA1: 07e22790e858c2859a89b6a4a83ad15b22c4035b
-MD5sum: 52f5a231c400960b31c45a33d332d190
-
-Package: uuhelper
-Name: uu 远控增强
-Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
-Maintainer: junhong
-Author: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 1.1.1
-Installed-Size: 392
-Icon: https://apt.mjh.im/assets/uuhelper/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-Filename: ./pkg/5d4f3d2b0173/uu远控增强_1.1.1_rootless.deb
-Size: 66566
-SHA256: 5d4f3d2b01733e83591c72cdd30db869eaa0fffd5b5b77d9f76dddca70dde35b
-SHA1: 05b784d28fb951692b83c7062607bf8fca96157e
-MD5sum: c2efb2083548bd5b3fc7f4c1ad6bbac5
-
-Package: uuhelper.roothide
-Name: uu 远控增强 (Roothide)
-Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
-Maintainer: junhong
-Author: junhong
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 1.1.1
-Installed-Size: 392
-Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f98b75b819ca
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
-Filename: ./pkg/8a3ad011e4af/uu远控增强_1.1.1_roothide.deb
-Size: 66430
-SHA256: 8a3ad011e4af4330a18f450778b116bbe84ff562bf0fbe29260a319454eeeab0
-SHA1: e8bd0d6406aba2f97ec3966272a2202c49b7108e
-MD5sum: 9a4b8a8ed512f568c23b937f665a6184
-
-Package: uuhelper
-Name: uu 远控增强
-Description: UU 远控快捷键、圆盘滚轮、快捷切屏与安全风险弹窗屏蔽，支持 App 内独立开关。
-Maintainer: junhong
-Author: junhong
-Section: Tweaks
-Architecture: iphoneos-arm
 Version: 1.1.0
 Installed-Size: 392
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=0e6fe428f8c1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
 Filename: ./pkg/ea4552ad12ee/uu远控增强_1.1.0_rootful.deb
 Size: 66376
 SHA256: ea4552ad12ee0afc0d840e70daf619ace5acb59d451b09cfd40fb9c735ac70b8
@@ -264,9 +207,9 @@ Architecture: iphoneos-arm64
 Version: 1.1.0
 Installed-Size: 392
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=0e6fe428f8c1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
 Filename: ./pkg/e064e046b548/uu远控增强_1.1.0_rootless.deb
 Size: 66106
 SHA256: e064e046b548818de9cfea7cb9fc55226247aa4ed9bf7885d96a66af673da0bd
@@ -283,9 +226,9 @@ Architecture: iphoneos-arm64e
 Version: 1.1.0
 Installed-Size: 392
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f98b75b819ca
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=a44e81b938d1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
 Filename: ./pkg/0fdb72cde699/uu远控增强_1.1.0_roothide.deb
 Size: 66802
 SHA256: 0fdb72cde69939a76ff81ec1d6e20989782bc7f6e7e60be981bf59b73df3f27d
@@ -336,46 +279,6 @@ Size: 2130446
 SHA256: 5c6e7d59cd11b22e92daded3aa27e5af51ea980712e6b398d520eb1674b91630
 SHA1: 52796e9f5c820358d76d318b9c8cafd2eeac1efa
 MD5sum: d48c4365cfa70b585b71843531331382
-
-Package: hongguofn.roothide
-Name: 红果净化 (Roothide)
-Maintainer: Junhong
-Author: Junhong
-Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
-Section: Tweaks
-Architecture: iphoneos-arm64e
-Version: 2.3.0
-Installed-Size: 14672
-Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
-Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
-Filename: ./pkg/08e79dd0a7f4/红果净化_2.3.0_roothide.deb
-Size: 7405408
-SHA256: 08e79dd0a7f42ed9fb68193ebd2c5e2bf20a6430c9cd962e238cd5fec6b18358
-SHA1: fcb9584830856cbe0a912a73f0ab924368b24837
-MD5sum: d615bf10508f27d8af9c82f9e4acaee0
-
-Package: hongguofn
-Name: 红果净化
-Maintainer: Junhong
-Author: Junhong
-Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
-Section: Tweaks
-Architecture: iphoneos-arm64
-Version: 2.3.0
-Installed-Size: 14608
-Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
-Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
-Filename: ./pkg/92cf33392333/红果净化_2.3.0_rootless.deb
-Size: 7367594
-SHA256: 92cf333923333b66a6ef14a967aa4e03af4b2a5a790542aba692e0ed7dcaf88a
-SHA1: 724cb9ddd4f977332ccbf70d5386a911c582e9b5
-MD5sum: 316602178ee05f491b6a3930bfd84d2a
 
 Package: im.mjh.tgm
 Name: TGM
@@ -1525,9 +1428,9 @@ Size: 82390
 MD5sum: dfb8131b635801bec71bb59b36f11ac7
 SHA1: dc27b0cb417b15aae44c7543c6c1982b1ca4e516
 SHA256: 560bf0e5197676b9d87bc82fda7f54f0a6ee914651b029e322de3e509b98e54a
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=0e6fe428f8c1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
 
 Package: uuhelper
@@ -1544,9 +1447,9 @@ Size: 59372
 MD5sum: 139633516d87c85f204c823e7097aaea
 SHA1: e3f6ed1311bd30589317aa6f946e4f256f083321
 SHA256: a0a727af4a9834ddaefb6b440bdc68e7c37d8c69efd3192c321bcdfb16969bc6
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=b4a6866538c3
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=20a4f8615539
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.html?v=0e6fe428f8c1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.json?v=50e115d2e799
 Icon: https://apt.mjh.im/assets/uuhelper/icon.png
 
 Package: uuhelper.roothide
@@ -1563,9 +1466,9 @@ Size: 81956
 MD5sum: 12c60c75a1a40b69a8882f8a56158f75
 SHA1: a9d5c3717bac1d92f0257b564eb02b787b6d96a0
 SHA256: 922b6c2783f067d93dd562bcea86cef4e42982e7af0b283d31b798819293f77e
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f98b75b819ca
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=a44e81b938d1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
 
 Package: uuhelper.roothide
@@ -1582,9 +1485,9 @@ Size: 59374
 MD5sum: 9bdbac087cd9738a466db75badc258ba
 SHA1: 9b97802a5975b004d2ed1eaada7960430334f447
 SHA256: 488d06cae858e0b3087e67beb934d86558078816235ebf6faaecc9bf020e1607
-Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=f98b75b819ca
-SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
-ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=1f7d033fa73f
+Depiction: https://apt.mjh.im/depiction/web/uuhelper.roothide.html?v=a44e81b938d1
+SileoDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
+ModernDepiction: https://apt.mjh.im/depiction/native/uuhelper.roothide.json?v=8c38bc799e78
 Icon: https://apt.mjh.im/assets/uuhelper.roothide/icon.png
 
 Package: im.mjh.doleo
@@ -1926,9 +1829,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=cb097d8d97fc
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1947,9 +1850,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=c04e4dc44444
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
@@ -1968,9 +1871,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=cb097d8d97fc
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -1989,9 +1892,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=c04e4dc44444
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: hongguofn
@@ -2011,9 +1914,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=cb097d8d97fc
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 
 Package: hongguofn.roothide
@@ -2033,9 +1936,9 @@ Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、�
 Author: Junhong
 Name: 红果净化 (Roothide)
 Tags: compatible_min::ios15.0
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=c04e4dc44444
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 
 Package: im.mjh.wctabbarglass
@@ -2491,9 +2394,9 @@ Architecture: iphoneos-arm64e
 Version: 2.2.13
 Installed-Size: 16016
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=135d4cf7603f
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=62746b404855
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.roothide.html?v=c04e4dc44444
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.roothide.json?v=1ada1464e1a1
 Icon: https://apt.mjh.im/assets/hongguofn.roothide/icon.png?v=df8179a2575c
 Filename: ./pkg/1e961ec6406f/红果净化_2.2.13_roothide.deb
 Size: 8138978
@@ -2511,9 +2414,9 @@ Architecture: iphoneos-arm64
 Version: 2.2.13
 Installed-Size: 16112
 Homepage: https://hongguo.weiaifadian.com
-Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=640072d8ebca
-SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
-ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=cfdfd3a493c5
+Depiction: https://apt.mjh.im/depiction/web/hongguofn.html?v=cb097d8d97fc
+SileoDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
+ModernDepiction: https://apt.mjh.im/depiction/native/hongguofn.json?v=d529d9fadb07
 Icon: https://apt.mjh.im/assets/hongguofn/icon.png?v=df8179a2575c
 Filename: ./pkg/57c21137f468/红果净化_2.2.13_rootless.deb
 Size: 8173782
