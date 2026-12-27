@@ -1,3 +1,41 @@
+Package: im.mjh.chatgptencorefix
+Name: ChatGPT Encore 修复
+Description: 修复 Encore 环境下 ChatGPT 的输入框布局、Codex 列表兼容及界面错位问题。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.2.0
+Installed-Size: 204
+Icon: https://apt.mjh.im/assets/im.mjh.chatgptencorefix/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.chatgptencorefix.html?v=a01abb1652db
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.chatgptencorefix.json?v=044e03c56718
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.chatgptencorefix.json?v=044e03c56718
+Filename: ./pkg/a5cbc1f6c516/ChatGPTEncore修复_1.2.0_rootless.deb
+Size: 15888
+SHA256: a5cbc1f6c5160206485d5acc8ddfa28f6cf24d152971e5bc5315f5053ee0d858
+SHA1: 93385b662c8599f13ce60958eb1b75cc08a2791a
+MD5sum: d9491433e5482bb346f2e80b2fd0cb36
+
+Package: im.mjh.chatgptencorefix.roothide
+Name: ChatGPT Encore 修复 (Roothide)
+Description: 修复 Encore 环境下 ChatGPT 的输入框布局、Codex 列表兼容及界面错位问题。
+Maintainer: Junhong
+Author: Junhong
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.2.0
+Installed-Size: 204
+Icon: https://apt.mjh.im/assets/im.mjh.chatgptencorefix.roothide/icon.png
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.chatgptencorefix.roothide.html?v=367d77362506
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.chatgptencorefix.roothide.json?v=374419016808
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.chatgptencorefix.roothide.json?v=374419016808
+Filename: ./pkg/c616c3d0960a/ChatGPTEncore修复_1.2.0_roothide.deb
+Size: 15826
+SHA256: c616c3d0960a3ac68642c3cfb50367e4baf073f3b3ae7a03e529be963860d5fc
+SHA1: 259a6fcf60ee9bad956fb03800757ba5e730da3b
+MD5sum: 618ee542f5c391022f46d015c3d9113a
+
 Package: hongguofn.roothide
 Name: 红果净化 (Roothide)
 Maintainer: Junhong
