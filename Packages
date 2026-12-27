@@ -1,3 +1,43 @@
+Package: com.h4x.threadspulse
+Name: ThreadsPulse
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Maintainer: h4x_0x30vm
+Author: h4x_0x30vm
+Section: Tweaks
+Architecture: iphoneos-arm64
+Version: 1.36.0+2
+Installed-Size: 2732
+Icon: https://apt.mjh.im/assets/com.h4x.threadspulse/icon.png
+Homepage: https://github.com/5hux1n/ThreadsPulse
+Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.html?v=efdfed0eaa96
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=d9f6749f8672
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=d9f6749f8672
+Filename: ./pkg/11eab7eec4c1/ThreadsPulse_1.36.0+2_rootless.deb
+Size: 907476
+SHA256: 11eab7eec4c1cec04ae0aa3c28aa290d6f8bc87173bc08489aedd73ceaeaa879
+SHA1: 2f71376f3349b3623eb302637a089f1c810af2f9
+MD5sum: 2aaf35df77636f07ead087658d1493a3
+
+Package: com.h4x.threadspulse.roothide
+Name: ThreadsPulse (Roothide)
+Description: Threads 增強插件：影片下載、移除網址追蹤碼、去廣告、App 設定選單
+Maintainer: h4x_0x30vm
+Author: h4x_0x30vm
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Version: 1.36.0+2
+Installed-Size: 2780
+Icon: https://apt.mjh.im/assets/com.h4x.threadspulse.roothide/icon.png
+Homepage: https://github.com/5hux1n/ThreadsPulse
+Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.roothide.html?v=d872934e54cf
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=99cf5c44c6f4
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=99cf5c44c6f4
+Filename: ./pkg/efedabf64ee3/ThreadsPulse_1.36.0+2_roothide.deb
+Size: 910856
+SHA256: efedabf64ee384c87cbf5f614d5c48f303c8334667b934ca1b05287719c96aee
+SHA1: 008ed50f641b87e007c9426c4de463af698ed06a
+MD5sum: ba908145973a9074c0aaaddb5a71074f
+
 Package: im.mjh.chatgptencorefix
 Name: ChatGPT Encore 修复
 Description: 修复 Encore 环境下 ChatGPT 的输入框布局、Codex 列表兼容及界面错位问题。
@@ -2068,9 +2108,9 @@ Version: 1.33.0+2
 Installed-Size: 2396
 Homepage: https://github.com/5hux1n/ThreadsPulse
 Icon: https://apt.mjh.im/assets/com.h4x.threadspulse/icon.png
-Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.html
-SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=0fe798efd015
-ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=0fe798efd015
+Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.html?v=efdfed0eaa96
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=d9f6749f8672
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.json?v=d9f6749f8672
 Filename: ./pkg/43e9f57fe09d/ThreadsPulse_1.33.0+2_arm64.deb
 Size: 804614
 MD5sum: 5c952b993d2130acefb801b357377563
@@ -2088,9 +2128,9 @@ Version: 1.33.0+2
 Installed-Size: 2428
 Homepage: https://github.com/5hux1n/ThreadsPulse
 Icon: https://apt.mjh.im/assets/com.h4x.threadspulse.roothide/icon.png
-Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.roothide.html
-SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=3758fb95718c
-ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=3758fb95718c
+Depiction: https://apt.mjh.im/depiction/web/com.h4x.threadspulse.roothide.html?v=d872934e54cf
+SileoDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=99cf5c44c6f4
+ModernDepiction: https://apt.mjh.im/depiction/native/com.h4x.threadspulse.roothide.json?v=99cf5c44c6f4
 Filename: ./pkg/3de293ed5f9a/ThreadsPulse_1.33.0+2_arm64e.deb
 Size: 807404
 MD5sum: 409169519d5946682e865f496548fba4
