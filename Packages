@@ -1,3 +1,60 @@
+Package: im.mjh.pressd
+Name: pressd
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Maintainer: pressd
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Architecture: iphoneos-arm64
+Version: 1.0.0
+Installed-Size: 804
+Icon: https://apt.mjh.im/assets/im.mjh.pressd/icon.png?v=a59a2ba7fdb3
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=ec6a634d89cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
+Filename: ./pkg/6865a6e8bc92/pressd_1.0.0_rootless.deb
+Size: 110092
+SHA256: 6865a6e8bc92e03288b68268d1cbf6bdc40d63bf2a6389d202bf61401192b803
+SHA1: 0a4a0aca6493bf073be6a8252e30134a7ed7cab4
+MD5sum: 403b34819243a9893fe43be4ed70399c
+
+Package: im.mjh.pressd
+Name: pressd
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Maintainer: pressd
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate | com.ex.substitute | ellekit
+Architecture: iphoneos-arm
+Version: 1.0.0
+Installed-Size: 388
+Icon: https://apt.mjh.im/assets/im.mjh.pressd/icon.png?v=a59a2ba7fdb3
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=ec6a634d89cc
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
+Filename: ./pkg/7eb4c79ce195/pressd_1.0.0_rootful.deb
+Size: 74508
+SHA256: 7eb4c79ce195284b354433d663a054fccf5b119ffb0e049afbcdc3e6525b7a1a
+SHA1: 74a526bab6bc93f8326f8abe15f1795af7b2b897
+MD5sum: fa05fbe2f4916ed7b7e3805de1f94c9c
+
+Package: im.mjh.pressd.roothide
+Name: pressd (Roothide)
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Maintainer: pressd
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Architecture: iphoneos-arm64e
+Version: 1.0.0
+Installed-Size: 388
+Icon: https://apt.mjh.im/assets/im.mjh.pressd.roothide/icon.png?v=a59a2ba7fdb3
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.roothide.html?v=c54d83d01e78
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=5029fc10112f
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=5029fc10112f
+Filename: ./pkg/3f5adad12b50/pressd_1.0.0_roothide.deb
+Size: 75268
+SHA256: 3f5adad12b50d8a7b485a5dd2eb404c8db3ec28352b2c9a17359189f9c711f29
+SHA1: dfa7ec744dcac4fb350552419a65bd9379508cef
+MD5sum: 7af8f18892f6a11f6df1ccd786b0cce0
+
 Package: fanqiefn.roothide
 Name: 番茄净化 (Roothide)
 Maintainer: junhong
