@@ -3,14 +3,71 @@ Name: pressd
 Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
 Maintainer: pressd
 Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, mobilesubstrate | com.ex.substitute | ellekit
+Architecture: iphoneos-arm
+Version: 1.1.0
+Installed-Size: 408
+Icon: https://apt.mjh.im/assets/im.mjh.pressd/icon.png?v=a59a2ba7fdb3
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=3c205fd93ded
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
+Filename: ./pkg/ba223970eb79/pressd_1.1.0_rootful.deb
+Size: 80132
+SHA256: ba223970eb79de60b73b6c329ff635b7e7911ae7889fae16acf3d514e96d63a8
+SHA1: def617b1a3bd72e84c64bd343aca8c8e7094d2e0
+MD5sum: 68905b6686b33de50f0c7b54cc7dc0c5
+
+Package: im.mjh.pressd
+Name: pressd
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Maintainer: pressd
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Installed-Size: 856
+Icon: https://apt.mjh.im/assets/im.mjh.pressd/icon.png?v=a59a2ba7fdb3
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=3c205fd93ded
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
+Filename: ./pkg/24031eee2ce7/pressd_1.1.0_rootless.deb
+Size: 121748
+SHA256: 24031eee2ce71399492b394bb2763f33aaa3afe27a0c2d9d69c65c780777fdbf
+SHA1: 1f8008e69da51360a3d9ea7e000958dbe7b9ffb1
+MD5sum: 3e710c65c62d9e001bce5fe05e1aa8a1
+
+Package: im.mjh.pressd.roothide
+Name: pressd (Roothide)
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Maintainer: pressd
+Section: Tweaks
+Depends: firmware (>= 15.0), preferenceloader, ellekit
+Architecture: iphoneos-arm64e
+Version: 1.1.0
+Installed-Size: 424
+Icon: https://apt.mjh.im/assets/im.mjh.pressd.roothide/icon.png?v=a59a2ba7fdb3
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.roothide.html?v=20ac225b155f
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=7212b31992a8
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=7212b31992a8
+Filename: ./pkg/9cf43a807cb8/pressd_1.1.0_roothide.deb
+Size: 80992
+SHA256: 9cf43a807cb8670261c73ef713191eac9a27a57cb291a57880b86a345d64a860
+SHA1: 9ea58ad157e5bdf20ff6484982550be28c39cfe2
+MD5sum: 1177396c60bdbf7bf2f89edb8a3b1130
+
+Package: im.mjh.pressd
+Name: pressd
+Description: 在相册中手动压缩视频，支持多档体积预估与自定义参数。 / Manually compress videos in Photos with preset size estimates and custom settings.
+Maintainer: pressd
+Section: Tweaks
 Depends: firmware (>= 15.0), preferenceloader, ellekit
 Architecture: iphoneos-arm64
 Version: 1.0.0
 Installed-Size: 804
 Icon: https://apt.mjh.im/assets/im.mjh.pressd/icon.png?v=a59a2ba7fdb3
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=ec6a634d89cc
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=3c205fd93ded
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
 Filename: ./pkg/6865a6e8bc92/pressd_1.0.0_rootless.deb
 Size: 110092
 SHA256: 6865a6e8bc92e03288b68268d1cbf6bdc40d63bf2a6389d202bf61401192b803
@@ -27,9 +84,9 @@ Architecture: iphoneos-arm
 Version: 1.0.0
 Installed-Size: 388
 Icon: https://apt.mjh.im/assets/im.mjh.pressd/icon.png?v=a59a2ba7fdb3
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=ec6a634d89cc
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=a9ad514973f8
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.html?v=3c205fd93ded
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.json?v=86d633d305f3
 Filename: ./pkg/7eb4c79ce195/pressd_1.0.0_rootful.deb
 Size: 74508
 SHA256: 7eb4c79ce195284b354433d663a054fccf5b119ffb0e049afbcdc3e6525b7a1a
@@ -46,9 +103,9 @@ Architecture: iphoneos-arm64e
 Version: 1.0.0
 Installed-Size: 388
 Icon: https://apt.mjh.im/assets/im.mjh.pressd.roothide/icon.png?v=a59a2ba7fdb3
-Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.roothide.html?v=c54d83d01e78
-SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=5029fc10112f
-ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=5029fc10112f
+Depiction: https://apt.mjh.im/depiction/web/im.mjh.pressd.roothide.html?v=20ac225b155f
+SileoDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=7212b31992a8
+ModernDepiction: https://apt.mjh.im/depiction/native/im.mjh.pressd.roothide.json?v=7212b31992a8
 Filename: ./pkg/3f5adad12b50/pressd_1.0.0_roothide.deb
 Size: 75268
 SHA256: 3f5adad12b50d8a7b485a5dd2eb404c8db3ec28352b2c9a17359189f9c711f29
