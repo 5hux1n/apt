@@ -499,11 +499,11 @@
     <script src="../../web/index.js?v=20261225" defer></script>
     <meta name="description" content="pressd · 开发者：Junhong">
     <meta property="og:title" content="pressd">
-    <meta property="og:description" content="在相册中手动压缩视频，支持多档体积预估与自定义参数。">
+    <meta property="og:description" content="在「照片」中压缩视频、静态图片、实况照片和动图，支持体积预估与自定义参数。">
     <meta property="og:image" content="https://apt.mjh.im/assets/im.mjh.pressd/banner.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="pressd">
-    <meta name="twitter:description" content="在相册中手动压缩视频，支持多档体积预估与自定义参数。">
+    <meta name="twitter:description" content="在「照片」中压缩视频、静态图片、实况照片和动图，支持体积预估与自定义参数。">
     <meta name="twitter:image" content="https://apt.mjh.im/assets/im.mjh.pressd/banner.png">
     <meta name="theme-color" content="#27BEF5">
 </head>
@@ -515,7 +515,7 @@
             <div class="package_info">
                 <h1 class="package_name">pressd</h1>
                 <div class="detail-tags" aria-label="版本与适配信息">
-                    <span class="detail-tag">v1.1.0</span>
+                    <span class="detail-tag">v1.2.0</span>
                     <span class="detail-tag">Rootless / Rootful</span>
                     <span class="detail-tag">iOS 15+</span>
                 </div>
@@ -535,22 +535,26 @@
             <a href="https://t.me/junhongdevchat" class="resource-button" target="_blank" rel="noopener noreferrer">加入 TG 群组</a>
         </div>
         <div class="tweak_info" id="details-panel" role="tabpanel" aria-labelledby="details-tab" tabindex="0">
-            <div class="summary-box">在相册中手动压缩视频，支持多档体积预估与自定义参数。</div>
-            <div class="md_view"><p>在系统「照片」中直接对选中的视频进行硬件压缩，提供清晰的档位梯度与即时体积预估，无需额外导出或依赖后台常驻服务。</p>
+            <div class="summary-box">在「照片」中压缩视频、静态图片、实况照片和动图，支持体积预估与自定义参数。</div>
+            <div class="md_view"><p>在系统「照片」中直接压缩视频和图片，提供清晰的档位梯度与即时体积预估，无需额外导出或依赖后台常驻服务。</p>
 <h2>功能</h2>
 <ul>
-<li><strong>统一档位与实时预估</strong>：提供高画质（1080p · 60 fps · 8 Mbps）、均衡（1080p · 30 fps · 4 Mbps）、省空间（720p · 30 fps · 2 Mbps）、极限压缩（540p · 24 fps · 1 Mbps）及自定义档位，打开即在每档右侧显示预估体积</li>
+<li>静态图片可选四档预设，也可按画质或目标大小压缩，调整长边上限，选择 HEIC 或 JPEG 格式，并清除拍摄与位置信息。</li>
+<li>实况照片可同时压缩照片和视频，保留实况效果，也可转为静态图片。</li>
+<li>GIF、APNG 和动态 WebP 可降低分辨率和帧率，输出为动态 GIF。</li>
+<li><strong>视频档位与实时预估</strong>：提供高画质（1080p · 60 fps · 8 Mbps）、均衡（1080p · 30 fps · 4 Mbps）、省空间（720p · 30 fps · 2 Mbps）、极限压缩（540p · 24 fps · 1 Mbps）及自定义档位，打开即在每档右侧显示预估体积</li>
 <li><strong>内置自定义参数</strong>：插件页内即可调整分辨率上限、帧率上限、视频码率（Mbps）、编码格式（HEVC / H.264）与音频码率，且只降不升</li>
 <li><strong>灵活的原片处理</strong>：支持保留原片、移至最近删除或永久删除（切换永久删除前需二次确认，且仅在压缩副本保存并校验无误后处理原片）</li>
 <li><strong>状态提示清晰</strong>：HDR 或慢动作视频在预览页以红字提示可能的变化，无打断式弹窗；支持中英文自动跟随系统语言</li>
 </ul>
 <h2>使用说明</h2>
-<p>安装后在系统「照片」中打开任意视频，点击右上角「…」选择 <code>pressd</code> 即可预览并开始压缩；也可在系统「设置」的 pressd 面板中调整默认档位、自定义参数与原片处理方式。</p>
+<p>安装后在系统「照片」中打开一张图片或一段视频，点击右上角「…」选择 <code>pressd</code> 即可预览并开始压缩；也可在系统「设置」的 pressd 面板中调整默认档位、自定义参数与原片处理方式。</p>
 <h2>兼容</h2>
 <p>适用于 iOS 15 及以上系统；提供 Rootful、Rootless 与 RootHide 版本。</p></div>
         </div>
         <div class="changelog" id="changelog-panel" role="tabpanel" aria-labelledby="changelog-tab" tabindex="0" hidden>
-            <div class="changelog_entry"><h4><span class="changelog_version">1.1.0</span><span class="changelog_date">2026-12-31</span></h4><div class="md_view"><p>重构压缩页交互：主按钮内嵌平滑进度填充条，结果改为顶部毛玻璃 Toast 提示，压缩完成或取消后留在当前页可直接换档继续压缩。<br>优化录屏与可变帧率（VFR）视频的压缩兼容性，精简冗余校验，避免录屏或静音音轨误报校验失败。<br>优化原片处理选择器样式，移除白底卡片与动态提示文字，切换选项时页面不再抖动。<br>压缩期间自动申请系统后台保活时间，短暂切换应用不再立即中断任务。</p></div></div>
+            <div class="changelog_entry"><h4><span class="changelog_version">1.2.0</span><span class="changelog_date">2026-12-31</span></h4><div class="md_view"><p>静态图片可选四档预设，也可按画质或目标大小压缩，调整长边上限，选择 HEIC 或 JPEG 格式，并清除拍摄与位置信息。<br>实况照片可同时压缩照片和视频，保留实况效果，也可转为静态图片。<br>GIF、APNG 和动态 WebP 可降低分辨率和帧率，输出为动态 GIF。<br>修复了在 iOS 15 上可能触发指针异常的问题。</p></div></div>
+<div class="changelog_entry"><h4><span class="changelog_version">1.1.0</span><span class="changelog_date">2026-12-31</span></h4><div class="md_view"><p>重构压缩页交互：主按钮内嵌平滑进度填充条，结果改为顶部毛玻璃 Toast 提示，压缩完成或取消后留在当前页可直接换档继续压缩。<br>优化录屏与可变帧率（VFR）视频的压缩兼容性，精简冗余校验，避免录屏或静音音轨误报校验失败。<br>优化原片处理选择器样式，移除白底卡片与动态提示文字，切换选项时页面不再抖动。<br>压缩期间自动申请系统后台保活时间，短暂切换应用不再立即中断任务。</p></div></div>
 <div class="changelog_entry"><h4><span class="changelog_version">1.0.0</span><span class="changelog_date">2026-12-30</span></h4><div class="md_view"><p>首次上架。支持在系统相册视频右上角菜单直接打开 pressd，实时对比高画质、均衡、省空间、极限压缩与自定义档位的预估体积，支持内置自定义分辨率/帧率/码率/编码/音频参数，并提供保留原片、最近删除与永久删除三种原片处理方式。</p></div></div>
         </div>
         <div class="caption center footer">junhong&#x27;s repo</div>
